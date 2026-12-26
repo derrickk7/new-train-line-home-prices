@@ -1,0 +1,2773 @@
+neighbourhood,kind,lat,lon,blocks,half,sales,price_line
+Woodlands,new station,1.4298,103.79571,26,0,59,0.028163
+Woodlands,new station,1.4298,103.79571,26,1,43,0.009366
+Woodlands,new station,1.4298,103.79571,26,2,55,-0.010392
+Woodlands,new station,1.4298,103.79571,26,3,49,-0.052315
+Woodlands,new station,1.4298,103.79571,26,4,57,-0.061271
+Woodlands,new station,1.4298,103.79571,26,5,64,-0.075007
+Woodlands,new station,1.4298,103.79571,26,6,60,-0.041338
+Woodlands,new station,1.4298,103.79571,26,7,86,-0.052868
+Woodlands,new station,1.4298,103.79571,26,8,102,-0.042888
+Woodlands,new station,1.4298,103.79571,26,9,65,-0.038562
+Woodlands,new station,1.4298,103.79571,26,10,67,-0.034587
+Woodlands,new station,1.4298,103.79571,26,11,53,-0.035759
+Woodlands,new station,1.4298,103.79571,26,12,57,-0.03752
+Woodlands,new station,1.4298,103.79571,26,13,54,-0.059128
+Woodlands,new station,1.4298,103.79571,26,14,26,-0.040042
+Woodlands,new station,1.4298,103.79571,26,15,28,-0.020577
+Woodlands,new station,1.4298,103.79571,26,16,33,-0.0231
+Woodlands,new station,1.4298,103.79571,26,17,30,-0.018004
+Woodlands,new station,1.4298,103.79571,26,18,24,-0.004084
+Woodlands,new station,1.4298,103.79571,26,19,34,-0.008253
+Woodlands,new station,1.4298,103.79571,26,20,37,9.2e-05
+Woodlands,new station,1.4298,103.79571,26,21,40,-0.008652
+Woodlands,new station,1.4298,103.79571,26,22,38,0.002145
+Woodlands,new station,1.4298,103.79571,26,23,35,-0.001629
+Woodlands,new station,1.4298,103.79571,26,24,23,-0.010015
+Woodlands,new station,1.4298,103.79571,26,25,31,-0.022925
+Woodlands,new station,1.4298,103.79571,26,26,34,-0.040786
+Woodlands,new station,1.4298,103.79571,26,27,32,-0.016739
+Woodlands,new station,1.4298,103.79571,26,28,16,0.004003
+Woodlands,new station,1.4298,103.79571,26,29,29,0.029343
+Woodlands,new station,1.4298,103.79571,26,30,30,0.053632
+Woodlands,new station,1.4298,103.79571,26,31,32,0.054502
+Woodlands,new station,1.4298,103.79571,26,32,37,0.061425
+Woodlands,new station,1.4298,103.79571,26,33,102,0.051782
+Woodlands,new station,1.4298,103.79571,26,34,90,0.046997
+Woodlands,new station,1.4298,103.79571,26,35,70,0.048016
+Woodlands,new station,1.4298,103.79571,26,36,64,0.05276
+Woodlands,new station,1.4298,103.79571,26,37,54,0.044837
+Woodlands,new station,1.4298,103.79571,26,38,58,0.056004
+Woodlands,new station,1.4298,103.79571,26,39,47,0.070179
+Woodlands,new station,1.4298,103.79571,26,40,51,0.078463
+Woodlands,new station,1.4298,103.79571,26,41,53,0.06672
+Ang Mo Kio,new station,1.37237,103.83766,81,0,177,9e-06
+Ang Mo Kio,new station,1.37237,103.83766,81,1,196,-0.002529
+Ang Mo Kio,new station,1.37237,103.83766,81,2,147,-0.026654
+Ang Mo Kio,new station,1.37237,103.83766,81,3,174,-0.02028
+Ang Mo Kio,new station,1.37237,103.83766,81,4,147,-0.013865
+Ang Mo Kio,new station,1.37237,103.83766,81,5,149,-0.021792
+Ang Mo Kio,new station,1.37237,103.83766,81,6,155,-0.032025
+Ang Mo Kio,new station,1.37237,103.83766,81,7,190,-0.018934
+Ang Mo Kio,new station,1.37237,103.83766,81,8,181,-0.032608
+Ang Mo Kio,new station,1.37237,103.83766,81,9,199,-0.020778
+Ang Mo Kio,new station,1.37237,103.83766,81,10,127,-0.013162
+Ang Mo Kio,new station,1.37237,103.83766,81,11,117,-0.010393
+Ang Mo Kio,new station,1.37237,103.83766,81,12,136,-0.007847
+Ang Mo Kio,new station,1.37237,103.83766,81,13,132,0.000951
+Ang Mo Kio,new station,1.37237,103.83766,81,14,86,0.006229
+Ang Mo Kio,new station,1.37237,103.83766,81,15,87,0.014734
+Ang Mo Kio,new station,1.37237,103.83766,81,16,86,0.000379
+Ang Mo Kio,new station,1.37237,103.83766,81,17,82,0.004422
+Ang Mo Kio,new station,1.37237,103.83766,81,18,93,0.004259
+Ang Mo Kio,new station,1.37237,103.83766,81,19,77,0.006761
+Ang Mo Kio,new station,1.37237,103.83766,81,20,95,0.020238
+Ang Mo Kio,new station,1.37237,103.83766,81,21,108,0.009347
+Ang Mo Kio,new station,1.37237,103.83766,81,22,78,0.00924
+Ang Mo Kio,new station,1.37237,103.83766,81,23,102,-0.012366
+Ang Mo Kio,new station,1.37237,103.83766,81,24,85,0.004851
+Ang Mo Kio,new station,1.37237,103.83766,81,25,93,-0.015655
+Ang Mo Kio,new station,1.37237,103.83766,81,26,103,-0.013644
+Ang Mo Kio,new station,1.37237,103.83766,81,27,92,-0.012409
+Ang Mo Kio,new station,1.37237,103.83766,81,28,72,-0.016876
+Ang Mo Kio,new station,1.37237,103.83766,81,29,104,0.015111
+Ang Mo Kio,new station,1.37237,103.83766,81,30,115,0.008547
+Ang Mo Kio,new station,1.37237,103.83766,81,31,107,0.024309
+Ang Mo Kio,new station,1.37237,103.83766,81,32,124,0.030489
+Ang Mo Kio,new station,1.37237,103.83766,81,33,107,0.020168
+Ang Mo Kio,new station,1.37237,103.83766,81,34,106,0.015601
+Ang Mo Kio,new station,1.37237,103.83766,81,35,109,0.012319
+Ang Mo Kio,new station,1.37237,103.83766,81,36,106,0.02309
+Ang Mo Kio,new station,1.37237,103.83766,81,37,114,0.025646
+Ang Mo Kio,new station,1.37237,103.83766,81,38,99,0.034816
+Ang Mo Kio,new station,1.37237,103.83766,81,39,100,0.038113
+Ang Mo Kio,new station,1.37237,103.83766,81,40,141,0.035597
+Ang Mo Kio,new station,1.37237,103.83766,81,41,108,0.029622
+Bishan and Thomson,new station,1.36191,103.83291,30,0,52,-0.082803
+Bishan and Thomson,new station,1.36191,103.83291,30,1,54,-0.073545
+Bishan and Thomson,new station,1.36191,103.83291,30,2,44,-0.072442
+Bishan and Thomson,new station,1.36191,103.83291,30,3,49,-0.028017
+Bishan and Thomson,new station,1.36191,103.83291,30,4,41,-0.053289
+Bishan and Thomson,new station,1.36191,103.83291,30,5,46,-0.06036
+Bishan and Thomson,new station,1.36191,103.83291,30,6,38,-0.073454
+Bishan and Thomson,new station,1.36191,103.83291,30,7,56,-0.062332
+Bishan and Thomson,new station,1.36191,103.83291,30,8,48,-0.071939
+Bishan and Thomson,new station,1.36191,103.83291,30,9,71,-0.075667
+Bishan and Thomson,new station,1.36191,103.83291,30,10,36,-0.091975
+Bishan and Thomson,new station,1.36191,103.83291,30,11,28,-0.087952
+Bishan and Thomson,new station,1.36191,103.83291,30,12,35,-0.128766
+Bishan and Thomson,new station,1.36191,103.83291,30,13,26,-0.087004
+Bishan and Thomson,new station,1.36191,103.83291,30,14,25,-0.07346
+Bishan and Thomson,new station,1.36191,103.83291,30,15,22,-0.060897
+Bishan and Thomson,new station,1.36191,103.83291,30,16,24,-0.061119
+Bishan and Thomson,new station,1.36191,103.83291,30,17,21,-0.045296
+Bishan and Thomson,new station,1.36191,103.83291,30,18,25,0.008666
+Bishan and Thomson,new station,1.36191,103.83291,30,19,26,-0.003587
+Bishan and Thomson,new station,1.36191,103.83291,30,20,27,0.024133
+Bishan and Thomson,new station,1.36191,103.83291,30,21,35,0.017135
+Bishan and Thomson,new station,1.36191,103.83291,30,22,27,0.051184
+Bishan and Thomson,new station,1.36191,103.83291,30,23,31,0.077761
+Bishan and Thomson,new station,1.36191,103.83291,30,24,24,0.104931
+Bishan and Thomson,new station,1.36191,103.83291,30,25,25,0.109079
+Bishan and Thomson,new station,1.36191,103.83291,30,26,27,0.107169
+Bishan and Thomson,new station,1.36191,103.83291,30,27,32,0.109363
+Bishan and Thomson,new station,1.36191,103.83291,30,28,26,0.071486
+Bishan and Thomson,new station,1.36191,103.83291,30,29,27,0.064998
+Bishan and Thomson,new station,1.36191,103.83291,30,30,39,0.043063
+Bishan and Thomson,new station,1.36191,103.83291,30,31,48,0.028053
+Bishan and Thomson,new station,1.36191,103.83291,30,32,63,0.070131
+Bishan and Thomson,new station,1.36191,103.83291,30,33,46,0.060378
+Bishan and Thomson,new station,1.36191,103.83291,30,34,31,0.049615
+Bishan and Thomson,new station,1.36191,103.83291,30,35,39,0.071196
+Bishan and Thomson,new station,1.36191,103.83291,30,36,37,0.06907
+Bishan and Thomson,new station,1.36191,103.83291,30,37,39,0.079852
+Bishan and Thomson,new station,1.36191,103.83291,30,38,34,0.083226
+Bishan and Thomson,new station,1.36191,103.83291,30,39,20,0.082222
+Bishan and Thomson,new station,1.36191,103.83291,30,40,27,0.065068
+Bishan and Thomson,new station,1.36191,103.83291,30,41,43,0.097364
+Marine Parade,new station,1.30392,103.91241,55,0,125,0.009495
+Marine Parade,new station,1.30392,103.91241,55,1,104,0.015522
+Marine Parade,new station,1.30392,103.91241,55,2,115,0.022213
+Marine Parade,new station,1.30392,103.91241,55,3,116,0.07916
+Marine Parade,new station,1.30392,103.91241,55,4,131,0.048277
+Marine Parade,new station,1.30392,103.91241,55,5,119,0.031201
+Marine Parade,new station,1.30392,103.91241,55,6,96,0.01391
+Marine Parade,new station,1.30392,103.91241,55,7,144,-0.000483
+Marine Parade,new station,1.30392,103.91241,55,8,141,0.004342
+Marine Parade,new station,1.30392,103.91241,55,9,128,-0.006344
+Marine Parade,new station,1.30392,103.91241,55,10,78,-0.010023
+Marine Parade,new station,1.30392,103.91241,55,11,85,-0.03548
+Marine Parade,new station,1.30392,103.91241,55,12,66,-0.036495
+Marine Parade,new station,1.30392,103.91241,55,13,88,-0.03597
+Marine Parade,new station,1.30392,103.91241,55,14,58,-0.034174
+Marine Parade,new station,1.30392,103.91241,55,15,52,-0.025111
+Marine Parade,new station,1.30392,103.91241,55,16,79,-0.044962
+Marine Parade,new station,1.30392,103.91241,55,17,72,-0.024514
+Marine Parade,new station,1.30392,103.91241,55,18,51,0.000148
+Marine Parade,new station,1.30392,103.91241,55,19,59,-0.000418
+Marine Parade,new station,1.30392,103.91241,55,20,69,0.018711
+Marine Parade,new station,1.30392,103.91241,55,21,46,0.004118
+Marine Parade,new station,1.30392,103.91241,55,22,67,0.024084
+Marine Parade,new station,1.30392,103.91241,55,23,57,0.044868
+Marine Parade,new station,1.30392,103.91241,55,24,67,0.057287
+Marine Parade,new station,1.30392,103.91241,55,25,73,0.059454
+Marine Parade,new station,1.30392,103.91241,55,26,57,0.05523
+Marine Parade,new station,1.30392,103.91241,55,27,68,0.043999
+Marine Parade,new station,1.30392,103.91241,55,28,41,0.035617
+Marine Parade,new station,1.30392,103.91241,55,29,91,0.01868
+Marine Parade,new station,1.30392,103.91241,55,30,94,0.003376
+Marine Parade,new station,1.30392,103.91241,55,31,110,-0.016997
+Marine Parade,new station,1.30392,103.91241,55,32,87,-0.045894
+Marine Parade,new station,1.30392,103.91241,55,33,107,-0.036689
+Marine Parade,new station,1.30392,103.91241,55,34,77,-0.035133
+Marine Parade,new station,1.30392,103.91241,55,35,67,-0.044359
+Marine Parade,new station,1.30392,103.91241,55,36,62,-0.057133
+Marine Parade,new station,1.30392,103.91241,55,37,80,-0.048242
+Marine Parade,new station,1.30392,103.91241,55,38,81,-0.029335
+Marine Parade,new station,1.30392,103.91241,55,39,81,-0.035656
+Marine Parade,new station,1.30392,103.91241,55,40,57,-0.019283
+Marine Parade,new station,1.30392,103.91241,55,41,83,-0.022471
+Punggol 1,never had a station,1.39492,103.90775,148,0,80,0.034117
+Punggol 1,never had a station,1.39492,103.90775,148,1,231,0.035096
+Punggol 1,never had a station,1.39492,103.90775,148,2,343,0.024413
+Punggol 1,never had a station,1.39492,103.90775,148,3,422,0.012404
+Punggol 1,never had a station,1.39492,103.90775,148,4,275,0.026895
+Punggol 1,never had a station,1.39492,103.90775,148,5,334,0.004229
+Punggol 1,never had a station,1.39492,103.90775,148,6,272,0.022356
+Punggol 1,never had a station,1.39492,103.90775,148,7,438,0.006367
+Punggol 1,never had a station,1.39492,103.90775,148,8,369,0.017634
+Punggol 1,never had a station,1.39492,103.90775,148,9,367,0.022844
+Punggol 1,never had a station,1.39492,103.90775,148,10,260,0.043432
+Punggol 1,never had a station,1.39492,103.90775,148,11,232,0.038603
+Punggol 1,never had a station,1.39492,103.90775,148,12,290,0.041291
+Punggol 1,never had a station,1.39492,103.90775,148,13,240,0.039156
+Punggol 1,never had a station,1.39492,103.90775,148,14,134,0.036658
+Punggol 1,never had a station,1.39492,103.90775,148,15,133,0.027375
+Punggol 1,never had a station,1.39492,103.90775,148,16,149,0.019587
+Punggol 1,never had a station,1.39492,103.90775,148,17,153,-0.003391
+Punggol 1,never had a station,1.39492,103.90775,148,18,170,-0.017512
+Punggol 1,never had a station,1.39492,103.90775,148,19,202,-0.020735
+Punggol 1,never had a station,1.39492,103.90775,148,20,216,-0.026498
+Punggol 1,never had a station,1.39492,103.90775,148,21,186,-0.030709
+Punggol 1,never had a station,1.39492,103.90775,148,22,178,-0.047144
+Punggol 1,never had a station,1.39492,103.90775,148,23,241,-0.045827
+Punggol 1,never had a station,1.39492,103.90775,148,24,191,-0.053148
+Punggol 1,never had a station,1.39492,103.90775,148,25,215,-0.036278
+Punggol 1,never had a station,1.39492,103.90775,148,26,158,-0.037562
+Punggol 1,never had a station,1.39492,103.90775,148,27,160,-0.036269
+Punggol 1,never had a station,1.39492,103.90775,148,28,103,-0.035873
+Punggol 1,never had a station,1.39492,103.90775,148,29,261,-0.046934
+Punggol 1,never had a station,1.39492,103.90775,148,30,308,-0.038288
+Punggol 1,never had a station,1.39492,103.90775,148,31,349,-0.03218
+Punggol 1,never had a station,1.39492,103.90775,148,32,273,-0.024121
+Punggol 1,never had a station,1.39492,103.90775,148,33,249,-0.008481
+Punggol 1,never had a station,1.39492,103.90775,148,34,215,-0.007548
+Punggol 1,never had a station,1.39492,103.90775,148,35,206,0.001786
+Punggol 1,never had a station,1.39492,103.90775,148,36,228,0.005
+Punggol 1,never had a station,1.39492,103.90775,148,37,249,0.005483
+Punggol 1,never had a station,1.39492,103.90775,148,38,184,0.008875
+Punggol 1,never had a station,1.39492,103.90775,148,39,190,0.010157
+Punggol 1,never had a station,1.39492,103.90775,148,40,156,0.000791
+Punggol 1,never had a station,1.39492,103.90775,148,41,192,0.00452
+Hougang 2,never had a station,1.37452,103.88113,140,0,195,-0.003641
+Hougang 2,never had a station,1.37452,103.88113,140,1,205,-0.004588
+Hougang 2,never had a station,1.37452,103.88113,140,2,177,0.007235
+Hougang 2,never had a station,1.37452,103.88113,140,3,183,0.004907
+Hougang 2,never had a station,1.37452,103.88113,140,4,192,0.009618
+Hougang 2,never had a station,1.37452,103.88113,140,5,201,-0.000953
+Hougang 2,never had a station,1.37452,103.88113,140,6,180,0.001511
+Hougang 2,never had a station,1.37452,103.88113,140,7,257,-0.008636
+Hougang 2,never had a station,1.37452,103.88113,140,8,250,0.000578
+Hougang 2,never had a station,1.37452,103.88113,140,9,248,-0.000698
+Hougang 2,never had a station,1.37452,103.88113,140,10,176,0.003676
+Hougang 2,never had a station,1.37452,103.88113,140,11,167,0.002709
+Hougang 2,never had a station,1.37452,103.88113,140,12,171,0.005921
+Hougang 2,never had a station,1.37452,103.88113,140,13,156,0.009007
+Hougang 2,never had a station,1.37452,103.88113,140,14,123,-0.002369
+Hougang 2,never had a station,1.37452,103.88113,140,15,110,0.012357
+Hougang 2,never had a station,1.37452,103.88113,140,16,103,0.010064
+Hougang 2,never had a station,1.37452,103.88113,140,17,118,0.000494
+Hougang 2,never had a station,1.37452,103.88113,140,18,108,-0.011091
+Hougang 2,never had a station,1.37452,103.88113,140,19,107,-0.007536
+Hougang 2,never had a station,1.37452,103.88113,140,20,117,-0.029914
+Hougang 2,never had a station,1.37452,103.88113,140,21,141,-0.025925
+Hougang 2,never had a station,1.37452,103.88113,140,22,142,-0.028935
+Hougang 2,never had a station,1.37452,103.88113,140,23,133,-0.025996
+Hougang 2,never had a station,1.37452,103.88113,140,24,114,-0.025673
+Hougang 2,never had a station,1.37452,103.88113,140,25,146,-0.011617
+Hougang 2,never had a station,1.37452,103.88113,140,26,90,-0.015244
+Hougang 2,never had a station,1.37452,103.88113,140,27,107,-0.002476
+Hougang 2,never had a station,1.37452,103.88113,140,28,93,-0.007353
+Hougang 2,never had a station,1.37452,103.88113,140,29,164,-0.012991
+Hougang 2,never had a station,1.37452,103.88113,140,30,134,-0.018987
+Hougang 2,never had a station,1.37452,103.88113,140,31,175,-0.00514
+Hougang 2,never had a station,1.37452,103.88113,140,32,160,-0.00686
+Hougang 2,never had a station,1.37452,103.88113,140,33,144,0.005814
+Hougang 2,never had a station,1.37452,103.88113,140,34,132,0.005623
+Hougang 2,never had a station,1.37452,103.88113,140,35,151,0.010916
+Hougang 2,never had a station,1.37452,103.88113,140,36,128,0.015766
+Hougang 2,never had a station,1.37452,103.88113,140,37,138,0.028379
+Hougang 2,never had a station,1.37452,103.88113,140,38,122,0.033276
+Hougang 2,never had a station,1.37452,103.88113,140,39,126,0.026509
+Hougang 2,never had a station,1.37452,103.88113,140,40,126,0.030782
+Hougang 2,never had a station,1.37452,103.88113,140,41,136,0.029512
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,0,103,0.023795
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,1,149,-3e-06
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,2,151,0.004059
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,3,193,-0.030998
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,4,136,-0.042667
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,5,140,-0.044155
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,6,130,-0.01901
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,7,200,-0.016897
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,8,180,-0.010697
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,9,176,0.00091
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,10,146,0.007202
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,11,146,0.010651
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,12,132,0.014323
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,13,134,0.007402
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,14,84,0.015163
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,15,64,0.008314
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,16,77,0.001925
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,17,84,-0.01911
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,18,97,-0.0307
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,19,94,-0.043088
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,20,124,-0.042883
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,21,118,-0.038157
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,22,77,-0.024344
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,23,99,-0.009886
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,24,103,-0.004069
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,25,128,-0.010335
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,26,184,-0.00783
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,27,244,-0.001368
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,28,206,0.001235
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,29,341,0.006405
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,30,214,0.02144
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,31,233,0.031924
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,32,188,0.01955
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,33,198,0.017178
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,34,146,0.011847
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,35,137,0.019734
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,36,140,0.016707
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,37,164,0.017024
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,38,159,0.016999
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,39,159,0.024047
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,40,156,0.006255
+Bukit Panjang 3,never had a station,1.38634,103.7698,118,41,167,0.007736
+Yishun 4,never had a station,1.42445,103.8461,115,0,92,-0.009905
+Yishun 4,never had a station,1.42445,103.8461,115,1,112,-0.023764
+Yishun 4,never had a station,1.42445,103.8461,115,2,86,-0.031797
+Yishun 4,never had a station,1.42445,103.8461,115,3,116,-0.064818
+Yishun 4,never had a station,1.42445,103.8461,115,4,105,-0.099221
+Yishun 4,never had a station,1.42445,103.8461,115,5,102,-0.081005
+Yishun 4,never had a station,1.42445,103.8461,115,6,105,-0.051628
+Yishun 4,never had a station,1.42445,103.8461,115,7,100,-0.039377
+Yishun 4,never had a station,1.42445,103.8461,115,8,138,-0.040317
+Yishun 4,never had a station,1.42445,103.8461,115,9,130,-0.014522
+Yishun 4,never had a station,1.42445,103.8461,115,10,101,-0.016283
+Yishun 4,never had a station,1.42445,103.8461,115,11,95,-0.010999
+Yishun 4,never had a station,1.42445,103.8461,115,12,112,-0.004759
+Yishun 4,never had a station,1.42445,103.8461,115,13,99,-0.005552
+Yishun 4,never had a station,1.42445,103.8461,115,14,62,-0.001774
+Yishun 4,never had a station,1.42445,103.8461,115,15,77,0.008529
+Yishun 4,never had a station,1.42445,103.8461,115,16,73,-0.009139
+Yishun 4,never had a station,1.42445,103.8461,115,17,66,-0.012915
+Yishun 4,never had a station,1.42445,103.8461,115,18,84,-0.010992
+Yishun 4,never had a station,1.42445,103.8461,115,19,74,0.002327
+Yishun 4,never had a station,1.42445,103.8461,115,20,113,-0.008814
+Yishun 4,never had a station,1.42445,103.8461,115,21,135,-0.00211
+Yishun 4,never had a station,1.42445,103.8461,115,22,158,-0.003533
+Yishun 4,never had a station,1.42445,103.8461,115,23,153,-0.014242
+Yishun 4,never had a station,1.42445,103.8461,115,24,130,-0.039361
+Yishun 4,never had a station,1.42445,103.8461,115,25,191,-0.024926
+Yishun 4,never had a station,1.42445,103.8461,115,26,188,-0.017695
+Yishun 4,never had a station,1.42445,103.8461,115,27,285,-0.021205
+Yishun 4,never had a station,1.42445,103.8461,115,28,208,-0.014393
+Yishun 4,never had a station,1.42445,103.8461,115,29,238,-0.001967
+Yishun 4,never had a station,1.42445,103.8461,115,30,191,0.02385
+Yishun 4,never had a station,1.42445,103.8461,115,31,215,0.030766
+Yishun 4,never had a station,1.42445,103.8461,115,32,169,0.035424
+Yishun 4,never had a station,1.42445,103.8461,115,33,225,0.034885
+Yishun 4,never had a station,1.42445,103.8461,115,34,276,0.034881
+Yishun 4,never had a station,1.42445,103.8461,115,35,213,0.034325
+Yishun 4,never had a station,1.42445,103.8461,115,36,218,0.040894
+Yishun 4,never had a station,1.42445,103.8461,115,37,210,0.044206
+Yishun 4,never had a station,1.42445,103.8461,115,38,207,0.037075
+Yishun 4,never had a station,1.42445,103.8461,115,39,172,0.036428
+Yishun 4,never had a station,1.42445,103.8461,115,40,178,0.024639
+Yishun 4,never had a station,1.42445,103.8461,115,41,159,0.019329
+Sengkang 5,never had a station,1.39214,103.87978,79,0,37,0.047083
+Sengkang 5,never had a station,1.39214,103.87978,79,1,26,0.05094
+Sengkang 5,never had a station,1.39214,103.87978,79,2,27,0.045609
+Sengkang 5,never had a station,1.39214,103.87978,79,3,42,0.02655
+Sengkang 5,never had a station,1.39214,103.87978,79,4,50,0.047858
+Sengkang 5,never had a station,1.39214,103.87978,79,5,64,0.011961
+Sengkang 5,never had a station,1.39214,103.87978,79,6,50,0.029129
+Sengkang 5,never had a station,1.39214,103.87978,79,7,86,0.020848
+Sengkang 5,never had a station,1.39214,103.87978,79,8,76,0.029036
+Sengkang 5,never had a station,1.39214,103.87978,79,9,66,0.031495
+Sengkang 5,never had a station,1.39214,103.87978,79,10,53,0.043402
+Sengkang 5,never had a station,1.39214,103.87978,79,11,56,0.040944
+Sengkang 5,never had a station,1.39214,103.87978,79,12,60,0.051511
+Sengkang 5,never had a station,1.39214,103.87978,79,13,59,0.050483
+Sengkang 5,never had a station,1.39214,103.87978,79,14,71,0.058359
+Sengkang 5,never had a station,1.39214,103.87978,79,15,29,0.051649
+Sengkang 5,never had a station,1.39214,103.87978,79,16,36,0.035254
+Sengkang 5,never had a station,1.39214,103.87978,79,17,62,0.027496
+Sengkang 5,never had a station,1.39214,103.87978,79,18,62,0.000743
+Sengkang 5,never had a station,1.39214,103.87978,79,19,53,0.004855
+Sengkang 5,never had a station,1.39214,103.87978,79,20,95,-0.014454
+Sengkang 5,never had a station,1.39214,103.87978,79,21,85,-0.025075
+Sengkang 5,never had a station,1.39214,103.87978,79,22,108,-0.044412
+Sengkang 5,never had a station,1.39214,103.87978,79,23,131,-0.033302
+Sengkang 5,never had a station,1.39214,103.87978,79,24,106,-0.034386
+Sengkang 5,never had a station,1.39214,103.87978,79,25,191,-0.020339
+Sengkang 5,never had a station,1.39214,103.87978,79,26,108,-0.031245
+Sengkang 5,never had a station,1.39214,103.87978,79,27,171,-0.029714
+Sengkang 5,never had a station,1.39214,103.87978,79,28,193,-0.033198
+Sengkang 5,never had a station,1.39214,103.87978,79,29,372,-0.037489
+Sengkang 5,never had a station,1.39214,103.87978,79,30,254,-0.028585
+Sengkang 5,never had a station,1.39214,103.87978,79,31,236,-0.017826
+Sengkang 5,never had a station,1.39214,103.87978,79,32,171,-0.005427
+Sengkang 5,never had a station,1.39214,103.87978,79,33,209,0.009944
+Sengkang 5,never had a station,1.39214,103.87978,79,34,172,0.013365
+Sengkang 5,never had a station,1.39214,103.87978,79,35,189,0.010324
+Sengkang 5,never had a station,1.39214,103.87978,79,36,163,0.021316
+Sengkang 5,never had a station,1.39214,103.87978,79,37,231,0.020665
+Sengkang 5,never had a station,1.39214,103.87978,79,38,203,0.013753
+Sengkang 5,never had a station,1.39214,103.87978,79,39,172,0.019517
+Sengkang 5,never had a station,1.39214,103.87978,79,40,159,0.01259
+Sengkang 5,never had a station,1.39214,103.87978,79,41,183,0.0163
+Pasir Ris 6,never had a station,1.36879,103.95931,133,0,149,0.005635
+Pasir Ris 6,never had a station,1.36879,103.95931,133,1,155,-0.006673
+Pasir Ris 6,never had a station,1.36879,103.95931,133,2,138,-0.008843
+Pasir Ris 6,never had a station,1.36879,103.95931,133,3,140,-0.010207
+Pasir Ris 6,never had a station,1.36879,103.95931,133,4,125,-0.00891
+Pasir Ris 6,never had a station,1.36879,103.95931,133,5,131,-0.015273
+Pasir Ris 6,never had a station,1.36879,103.95931,133,6,114,0.002349
+Pasir Ris 6,never had a station,1.36879,103.95931,133,7,187,-0.008332
+Pasir Ris 6,never had a station,1.36879,103.95931,133,8,223,-0.00948
+Pasir Ris 6,never had a station,1.36879,103.95931,133,9,202,-0.016857
+Pasir Ris 6,never had a station,1.36879,103.95931,133,10,131,-0.008966
+Pasir Ris 6,never had a station,1.36879,103.95931,133,11,111,-0.006094
+Pasir Ris 6,never had a station,1.36879,103.95931,133,12,135,-0.017655
+Pasir Ris 6,never had a station,1.36879,103.95931,133,13,112,-0.007646
+Pasir Ris 6,never had a station,1.36879,103.95931,133,14,76,-0.017366
+Pasir Ris 6,never had a station,1.36879,103.95931,133,15,96,-0.01391
+Pasir Ris 6,never had a station,1.36879,103.95931,133,16,79,-0.020804
+Pasir Ris 6,never had a station,1.36879,103.95931,133,17,96,-0.013411
+Pasir Ris 6,never had a station,1.36879,103.95931,133,18,100,-0.019363
+Pasir Ris 6,never had a station,1.36879,103.95931,133,19,96,-0.021293
+Pasir Ris 6,never had a station,1.36879,103.95931,133,20,85,-0.012668
+Pasir Ris 6,never had a station,1.36879,103.95931,133,21,96,-0.007212
+Pasir Ris 6,never had a station,1.36879,103.95931,133,22,90,-0.004471
+Pasir Ris 6,never had a station,1.36879,103.95931,133,23,96,0.000143
+Pasir Ris 6,never had a station,1.36879,103.95931,133,24,105,0.015334
+Pasir Ris 6,never had a station,1.36879,103.95931,133,25,101,0.015956
+Pasir Ris 6,never had a station,1.36879,103.95931,133,26,102,0.02327
+Pasir Ris 6,never had a station,1.36879,103.95931,133,27,100,0.017043
+Pasir Ris 6,never had a station,1.36879,103.95931,133,28,80,0.012117
+Pasir Ris 6,never had a station,1.36879,103.95931,133,29,150,0.008452
+Pasir Ris 6,never had a station,1.36879,103.95931,133,30,105,-0.007764
+Pasir Ris 6,never had a station,1.36879,103.95931,133,31,132,0.017095
+Pasir Ris 6,never had a station,1.36879,103.95931,133,32,108,0.011285
+Pasir Ris 6,never had a station,1.36879,103.95931,133,33,129,0.017742
+Pasir Ris 6,never had a station,1.36879,103.95931,133,34,102,0.014105
+Pasir Ris 6,never had a station,1.36879,103.95931,133,35,84,0.023232
+Pasir Ris 6,never had a station,1.36879,103.95931,133,36,99,0.013929
+Pasir Ris 6,never had a station,1.36879,103.95931,133,37,105,0.011697
+Pasir Ris 6,never had a station,1.36879,103.95931,133,38,95,0.024374
+Pasir Ris 6,never had a station,1.36879,103.95931,133,39,84,0.017399
+Pasir Ris 6,never had a station,1.36879,103.95931,133,40,101,0.024029
+Pasir Ris 6,never had a station,1.36879,103.95931,133,41,112,0.025859
+Sengkang 7,never had a station,1.38751,103.90473,87,0,121,0.032093
+Sengkang 7,never had a station,1.38751,103.90473,87,1,107,0.01788
+Sengkang 7,never had a station,1.38751,103.90473,87,2,135,0.020901
+Sengkang 7,never had a station,1.38751,103.90473,87,3,169,0.009409
+Sengkang 7,never had a station,1.38751,103.90473,87,4,131,0.027113
+Sengkang 7,never had a station,1.38751,103.90473,87,5,128,0.001743
+Sengkang 7,never had a station,1.38751,103.90473,87,6,96,0.02028
+Sengkang 7,never had a station,1.38751,103.90473,87,7,193,0.013779
+Sengkang 7,never had a station,1.38751,103.90473,87,8,179,0.02362
+Sengkang 7,never had a station,1.38751,103.90473,87,9,179,0.018375
+Sengkang 7,never had a station,1.38751,103.90473,87,10,136,0.033375
+Sengkang 7,never had a station,1.38751,103.90473,87,11,117,0.032618
+Sengkang 7,never had a station,1.38751,103.90473,87,12,111,0.025718
+Sengkang 7,never had a station,1.38751,103.90473,87,13,107,0.024971
+Sengkang 7,never had a station,1.38751,103.90473,87,14,78,0.028289
+Sengkang 7,never had a station,1.38751,103.90473,87,15,59,0.012137
+Sengkang 7,never had a station,1.38751,103.90473,87,16,61,0.007164
+Sengkang 7,never had a station,1.38751,103.90473,87,17,67,-0.007255
+Sengkang 7,never had a station,1.38751,103.90473,87,18,100,-0.013903
+Sengkang 7,never had a station,1.38751,103.90473,87,19,63,-0.015592
+Sengkang 7,never had a station,1.38751,103.90473,87,20,78,-0.023607
+Sengkang 7,never had a station,1.38751,103.90473,87,21,97,-0.029709
+Sengkang 7,never had a station,1.38751,103.90473,87,22,89,-0.035342
+Sengkang 7,never had a station,1.38751,103.90473,87,23,94,-0.032225
+Sengkang 7,never had a station,1.38751,103.90473,87,24,84,-0.041375
+Sengkang 7,never had a station,1.38751,103.90473,87,25,121,-0.025849
+Sengkang 7,never had a station,1.38751,103.90473,87,26,86,-0.039063
+Sengkang 7,never had a station,1.38751,103.90473,87,27,74,-0.041274
+Sengkang 7,never had a station,1.38751,103.90473,87,28,66,-0.039816
+Sengkang 7,never had a station,1.38751,103.90473,87,29,139,-0.035028
+Sengkang 7,never had a station,1.38751,103.90473,87,30,161,-0.029884
+Sengkang 7,never had a station,1.38751,103.90473,87,31,164,-0.027544
+Sengkang 7,never had a station,1.38751,103.90473,87,32,118,-0.015357
+Sengkang 7,never had a station,1.38751,103.90473,87,33,137,-0.008009
+Sengkang 7,never had a station,1.38751,103.90473,87,34,109,-0.003674
+Sengkang 7,never had a station,1.38751,103.90473,87,35,130,0.00187
+Sengkang 7,never had a station,1.38751,103.90473,87,36,129,0.004951
+Sengkang 7,never had a station,1.38751,103.90473,87,37,125,0.011378
+Sengkang 7,never had a station,1.38751,103.90473,87,38,98,0.009556
+Sengkang 7,never had a station,1.38751,103.90473,87,39,76,0.007109
+Sengkang 7,never had a station,1.38751,103.90473,87,40,95,-0.003567
+Sengkang 7,never had a station,1.38751,103.90473,87,41,104,0.001141
+Pasir Ris 8,never had a station,1.37809,103.93749,107,0,147,0.008387
+Pasir Ris 8,never had a station,1.37809,103.93749,107,1,117,-0.001233
+Pasir Ris 8,never had a station,1.37809,103.93749,107,2,118,0.001138
+Pasir Ris 8,never had a station,1.37809,103.93749,107,3,159,0.008724
+Pasir Ris 8,never had a station,1.37809,103.93749,107,4,134,0.023571
+Pasir Ris 8,never had a station,1.37809,103.93749,107,5,123,0.01432
+Pasir Ris 8,never had a station,1.37809,103.93749,107,6,141,0.018822
+Pasir Ris 8,never had a station,1.37809,103.93749,107,7,177,0.001074
+Pasir Ris 8,never had a station,1.37809,103.93749,107,8,193,0.005698
+Pasir Ris 8,never had a station,1.37809,103.93749,107,9,182,-0.006347
+Pasir Ris 8,never had a station,1.37809,103.93749,107,10,113,0.006953
+Pasir Ris 8,never had a station,1.37809,103.93749,107,11,110,0.000522
+Pasir Ris 8,never had a station,1.37809,103.93749,107,12,124,-0.003782
+Pasir Ris 8,never had a station,1.37809,103.93749,107,13,136,-0.008777
+Pasir Ris 8,never had a station,1.37809,103.93749,107,14,98,-0.013544
+Pasir Ris 8,never had a station,1.37809,103.93749,107,15,87,-0.016734
+Pasir Ris 8,never had a station,1.37809,103.93749,107,16,61,-0.007212
+Pasir Ris 8,never had a station,1.37809,103.93749,107,17,77,-0.006019
+Pasir Ris 8,never had a station,1.37809,103.93749,107,18,90,-0.01542
+Pasir Ris 8,never had a station,1.37809,103.93749,107,19,98,-0.027515
+Pasir Ris 8,never had a station,1.37809,103.93749,107,20,86,-0.015017
+Pasir Ris 8,never had a station,1.37809,103.93749,107,21,93,-0.027178
+Pasir Ris 8,never had a station,1.37809,103.93749,107,22,104,-0.026323
+Pasir Ris 8,never had a station,1.37809,103.93749,107,23,105,-0.014275
+Pasir Ris 8,never had a station,1.37809,103.93749,107,24,72,-0.014696
+Pasir Ris 8,never had a station,1.37809,103.93749,107,25,107,0.000498
+Pasir Ris 8,never had a station,1.37809,103.93749,107,26,75,0.005759
+Pasir Ris 8,never had a station,1.37809,103.93749,107,27,65,0.015995
+Pasir Ris 8,never had a station,1.37809,103.93749,107,28,58,-0.001098
+Pasir Ris 8,never had a station,1.37809,103.93749,107,29,109,0.000567
+Pasir Ris 8,never had a station,1.37809,103.93749,107,30,100,-0.00387
+Pasir Ris 8,never had a station,1.37809,103.93749,107,31,119,0.001721
+Pasir Ris 8,never had a station,1.37809,103.93749,107,32,104,0.008228
+Pasir Ris 8,never had a station,1.37809,103.93749,107,33,92,0.012339
+Pasir Ris 8,never had a station,1.37809,103.93749,107,34,84,0.01625
+Pasir Ris 8,never had a station,1.37809,103.93749,107,35,77,0.007843
+Pasir Ris 8,never had a station,1.37809,103.93749,107,36,89,0.011856
+Pasir Ris 8,never had a station,1.37809,103.93749,107,37,78,0.009301
+Pasir Ris 8,never had a station,1.37809,103.93749,107,38,77,0.001831
+Pasir Ris 8,never had a station,1.37809,103.93749,107,39,85,-0.007131
+Pasir Ris 8,never had a station,1.37809,103.93749,107,40,103,-0.00205
+Pasir Ris 8,never had a station,1.37809,103.93749,107,41,102,0.009611
+Serangoon 9,never had a station,1.37094,103.87306,102,0,138,-0.029386
+Serangoon 9,never had a station,1.37094,103.87306,102,1,147,-0.027568
+Serangoon 9,never had a station,1.37094,103.87306,102,2,129,-0.033736
+Serangoon 9,never had a station,1.37094,103.87306,102,3,154,-0.036819
+Serangoon 9,never had a station,1.37094,103.87306,102,4,136,-0.023664
+Serangoon 9,never had a station,1.37094,103.87306,102,5,130,-0.011997
+Serangoon 9,never had a station,1.37094,103.87306,102,6,117,-0.023211
+Serangoon 9,never had a station,1.37094,103.87306,102,7,179,-0.022359
+Serangoon 9,never had a station,1.37094,103.87306,102,8,157,-0.018189
+Serangoon 9,never had a station,1.37094,103.87306,102,9,182,-0.020801
+Serangoon 9,never had a station,1.37094,103.87306,102,10,119,-0.018123
+Serangoon 9,never had a station,1.37094,103.87306,102,11,114,-0.01062
+Serangoon 9,never had a station,1.37094,103.87306,102,12,103,-0.011348
+Serangoon 9,never had a station,1.37094,103.87306,102,13,99,-0.007721
+Serangoon 9,never had a station,1.37094,103.87306,102,14,98,-0.024202
+Serangoon 9,never had a station,1.37094,103.87306,102,15,69,-0.008362
+Serangoon 9,never had a station,1.37094,103.87306,102,16,71,-0.012273
+Serangoon 9,never had a station,1.37094,103.87306,102,17,73,-0.002133
+Serangoon 9,never had a station,1.37094,103.87306,102,18,79,-0.00465
+Serangoon 9,never had a station,1.37094,103.87306,102,19,91,0.00456
+Serangoon 9,never had a station,1.37094,103.87306,102,20,76,-0.011068
+Serangoon 9,never had a station,1.37094,103.87306,102,21,90,-0.00191
+Serangoon 9,never had a station,1.37094,103.87306,102,22,93,-0.000736
+Serangoon 9,never had a station,1.37094,103.87306,102,23,104,0.015333
+Serangoon 9,never had a station,1.37094,103.87306,102,24,114,0.015395
+Serangoon 9,never had a station,1.37094,103.87306,102,25,110,0.009466
+Serangoon 9,never had a station,1.37094,103.87306,102,26,89,0.012183
+Serangoon 9,never had a station,1.37094,103.87306,102,27,105,0.019526
+Serangoon 9,never had a station,1.37094,103.87306,102,28,69,0.01285
+Serangoon 9,never had a station,1.37094,103.87306,102,29,109,0.012394
+Serangoon 9,never had a station,1.37094,103.87306,102,30,96,0.005608
+Serangoon 9,never had a station,1.37094,103.87306,102,31,120,0.016591
+Serangoon 9,never had a station,1.37094,103.87306,102,32,78,0.022458
+Serangoon 9,never had a station,1.37094,103.87306,102,33,81,0.011945
+Serangoon 9,never had a station,1.37094,103.87306,102,34,87,0.023713
+Serangoon 9,never had a station,1.37094,103.87306,102,35,85,0.033611
+Serangoon 9,never had a station,1.37094,103.87306,102,36,86,0.038458
+Serangoon 9,never had a station,1.37094,103.87306,102,37,87,0.044477
+Serangoon 9,never had a station,1.37094,103.87306,102,38,80,0.056535
+Serangoon 9,never had a station,1.37094,103.87306,102,39,82,0.047149
+Serangoon 9,never had a station,1.37094,103.87306,102,40,66,0.06334
+Serangoon 9,never had a station,1.37094,103.87306,102,41,97,0.07113
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,0,105,0.044761
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,1,114,0.026736
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,2,93,0.021845
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,3,106,-0.000832
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,4,96,0.003368
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,5,94,0.002151
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,6,95,0.017141
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,7,132,0.019383
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,8,135,0.024305
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,9,113,0.012167
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,10,75,0.016937
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,11,67,0.015759
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,12,98,0.018583
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,13,74,0.022413
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,14,35,0.030258
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,15,37,0.013627
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,16,29,0.0183
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,17,38,-0.001752
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,18,45,-0.017359
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,19,79,-0.042491
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,20,77,-0.039384
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,21,66,-0.046389
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,22,68,-0.039917
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,23,81,-0.030585
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,24,67,-0.039881
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,25,66,-0.04436
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,26,56,-0.054918
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,27,75,-0.049721
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,28,89,-0.020423
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,29,220,0.000623
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,30,161,0.021069
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,31,170,0.025646
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,32,187,0.022069
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,33,148,0.005492
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,34,134,0.006741
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,35,124,-0.009506
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,36,133,-0.01826
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,37,141,-0.012318
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,38,108,-0.009853
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,39,101,-0.00936
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,40,125,-0.013504
+Choa Chu Kang 10,never had a station,1.37713,103.73906,89,41,96,-0.020183
+Woodlands 11,never had a station,1.44282,103.77488,48,0,127,0.02332
+Woodlands 11,never had a station,1.44282,103.77488,48,1,122,0.000701
+Woodlands 11,never had a station,1.44282,103.77488,48,2,94,-0.034628
+Woodlands 11,never had a station,1.44282,103.77488,48,3,124,-0.049149
+Woodlands 11,never had a station,1.44282,103.77488,48,4,141,-0.085175
+Woodlands 11,never had a station,1.44282,103.77488,48,5,147,-0.049258
+Woodlands 11,never had a station,1.44282,103.77488,48,6,131,-0.033727
+Woodlands 11,never had a station,1.44282,103.77488,48,7,140,-0.018832
+Woodlands 11,never had a station,1.44282,103.77488,48,8,185,-0.013884
+Woodlands 11,never had a station,1.44282,103.77488,48,9,175,0.000208
+Woodlands 11,never had a station,1.44282,103.77488,48,10,132,0.016231
+Woodlands 11,never had a station,1.44282,103.77488,48,11,96,0.040392
+Woodlands 11,never had a station,1.44282,103.77488,48,12,145,0.036882
+Woodlands 11,never had a station,1.44282,103.77488,48,13,109,0.03858
+Woodlands 11,never had a station,1.44282,103.77488,48,14,79,0.046101
+Woodlands 11,never had a station,1.44282,103.77488,48,15,94,0.044976
+Woodlands 11,never had a station,1.44282,103.77488,48,16,68,0.036271
+Woodlands 11,never had a station,1.44282,103.77488,48,17,72,0.020647
+Woodlands 11,never had a station,1.44282,103.77488,48,18,60,0.002361
+Woodlands 11,never had a station,1.44282,103.77488,48,19,77,0.003745
+Woodlands 11,never had a station,1.44282,103.77488,48,20,66,-0.008938
+Woodlands 11,never had a station,1.44282,103.77488,48,21,63,-0.019105
+Woodlands 11,never had a station,1.44282,103.77488,48,22,89,-0.018954
+Woodlands 11,never had a station,1.44282,103.77488,48,23,84,-0.03628
+Woodlands 11,never had a station,1.44282,103.77488,48,24,72,-0.052862
+Woodlands 11,never had a station,1.44282,103.77488,48,25,106,-0.075697
+Woodlands 11,never had a station,1.44282,103.77488,48,26,89,-0.074345
+Woodlands 11,never had a station,1.44282,103.77488,48,27,102,-0.078983
+Woodlands 11,never had a station,1.44282,103.77488,48,28,59,-0.068614
+Woodlands 11,never had a station,1.44282,103.77488,48,29,85,-0.037241
+Woodlands 11,never had a station,1.44282,103.77488,48,30,71,-0.000111
+Woodlands 11,never had a station,1.44282,103.77488,48,31,82,0.023901
+Woodlands 11,never had a station,1.44282,103.77488,48,32,81,0.047609
+Woodlands 11,never had a station,1.44282,103.77488,48,33,81,0.051644
+Woodlands 11,never had a station,1.44282,103.77488,48,34,101,0.063745
+Woodlands 11,never had a station,1.44282,103.77488,48,35,81,0.048507
+Woodlands 11,never had a station,1.44282,103.77488,48,36,81,0.069314
+Woodlands 11,never had a station,1.44282,103.77488,48,37,95,0.061317
+Woodlands 11,never had a station,1.44282,103.77488,48,38,67,0.067504
+Woodlands 11,never had a station,1.44282,103.77488,48,39,63,0.045207
+Woodlands 11,never had a station,1.44282,103.77488,48,40,80,0.060479
+Woodlands 11,never had a station,1.44282,103.77488,48,41,86,0.041287
+Jurong West 12,never had a station,1.34864,103.69977,79,0,101,-0.001806
+Jurong West 12,never had a station,1.34864,103.69977,79,1,112,-0.01609
+Jurong West 12,never had a station,1.34864,103.69977,79,2,108,-0.013331
+Jurong West 12,never had a station,1.34864,103.69977,79,3,121,-0.046269
+Jurong West 12,never had a station,1.34864,103.69977,79,4,116,-0.039447
+Jurong West 12,never had a station,1.34864,103.69977,79,5,132,-0.023461
+Jurong West 12,never had a station,1.34864,103.69977,79,6,158,0.008055
+Jurong West 12,never had a station,1.34864,103.69977,79,7,125,0.010354
+Jurong West 12,never had a station,1.34864,103.69977,79,8,175,0.030429
+Jurong West 12,never had a station,1.34864,103.69977,79,9,169,0.024754
+Jurong West 12,never had a station,1.34864,103.69977,79,10,125,0.031625
+Jurong West 12,never had a station,1.34864,103.69977,79,11,114,0.032378
+Jurong West 12,never had a station,1.34864,103.69977,79,12,122,0.037828
+Jurong West 12,never had a station,1.34864,103.69977,79,13,120,0.03494
+Jurong West 12,never had a station,1.34864,103.69977,79,14,85,0.027679
+Jurong West 12,never had a station,1.34864,103.69977,79,15,59,0.024743
+Jurong West 12,never had a station,1.34864,103.69977,79,16,74,0.023052
+Jurong West 12,never had a station,1.34864,103.69977,79,17,76,0.020204
+Jurong West 12,never had a station,1.34864,103.69977,79,18,86,0.004424
+Jurong West 12,never had a station,1.34864,103.69977,79,19,67,0.012988
+Jurong West 12,never had a station,1.34864,103.69977,79,20,77,0.001598
+Jurong West 12,never had a station,1.34864,103.69977,79,21,71,0.011556
+Jurong West 12,never had a station,1.34864,103.69977,79,22,108,-0.000353
+Jurong West 12,never had a station,1.34864,103.69977,79,23,105,-0.015547
+Jurong West 12,never had a station,1.34864,103.69977,79,24,83,-0.029796
+Jurong West 12,never had a station,1.34864,103.69977,79,25,103,-0.03153
+Jurong West 12,never had a station,1.34864,103.69977,79,26,77,-0.046092
+Jurong West 12,never had a station,1.34864,103.69977,79,27,83,-0.032433
+Jurong West 12,never had a station,1.34864,103.69977,79,28,52,-0.025939
+Jurong West 12,never had a station,1.34864,103.69977,79,29,68,-0.026361
+Jurong West 12,never had a station,1.34864,103.69977,79,30,75,-0.008038
+Jurong West 12,never had a station,1.34864,103.69977,79,31,74,0.015887
+Jurong West 12,never had a station,1.34864,103.69977,79,32,60,0.010489
+Jurong West 12,never had a station,1.34864,103.69977,79,33,69,0.007971
+Jurong West 12,never had a station,1.34864,103.69977,79,34,70,0.013243
+Jurong West 12,never had a station,1.34864,103.69977,79,35,65,0.008033
+Jurong West 12,never had a station,1.34864,103.69977,79,36,91,-0.008853
+Jurong West 12,never had a station,1.34864,103.69977,79,37,80,-0.014124
+Jurong West 12,never had a station,1.34864,103.69977,79,38,68,-0.018676
+Jurong West 12,never had a station,1.34864,103.69977,79,39,69,-0.01009
+Jurong West 12,never had a station,1.34864,103.69977,79,40,82,-0.019087
+Jurong West 12,never had a station,1.34864,103.69977,79,41,75,-0.027213
+Toa Payoh 13,never had a station,1.33484,103.85696,64,0,142,0.042217
+Toa Payoh 13,never had a station,1.33484,103.85696,64,1,151,0.045122
+Toa Payoh 13,never had a station,1.33484,103.85696,64,2,129,0.034599
+Toa Payoh 13,never had a station,1.33484,103.85696,64,3,112,0.057115
+Toa Payoh 13,never had a station,1.33484,103.85696,64,4,122,0.016749
+Toa Payoh 13,never had a station,1.33484,103.85696,64,5,127,0.022371
+Toa Payoh 13,never had a station,1.33484,103.85696,64,6,100,0.034359
+Toa Payoh 13,never had a station,1.33484,103.85696,64,7,135,0.026938
+Toa Payoh 13,never had a station,1.33484,103.85696,64,8,160,0.018847
+Toa Payoh 13,never had a station,1.33484,103.85696,64,9,132,0.013451
+Toa Payoh 13,never had a station,1.33484,103.85696,64,10,114,0.005332
+Toa Payoh 13,never had a station,1.33484,103.85696,64,11,69,0.011108
+Toa Payoh 13,never had a station,1.33484,103.85696,64,12,97,-0.00462
+Toa Payoh 13,never had a station,1.33484,103.85696,64,13,74,-0.012003
+Toa Payoh 13,never had a station,1.33484,103.85696,64,14,60,-0.008019
+Toa Payoh 13,never had a station,1.33484,103.85696,64,15,51,-0.001816
+Toa Payoh 13,never had a station,1.33484,103.85696,64,16,61,-0.00168
+Toa Payoh 13,never had a station,1.33484,103.85696,64,17,54,0.005793
+Toa Payoh 13,never had a station,1.33484,103.85696,64,18,76,-0.001576
+Toa Payoh 13,never had a station,1.33484,103.85696,64,19,67,-0.020431
+Toa Payoh 13,never had a station,1.33484,103.85696,64,20,65,0.008371
+Toa Payoh 13,never had a station,1.33484,103.85696,64,21,72,-0.003034
+Toa Payoh 13,never had a station,1.33484,103.85696,64,22,68,0.005645
+Toa Payoh 13,never had a station,1.33484,103.85696,64,23,88,-0.002021
+Toa Payoh 13,never had a station,1.33484,103.85696,64,24,73,-0.022262
+Toa Payoh 13,never had a station,1.33484,103.85696,64,25,93,-0.060534
+Toa Payoh 13,never had a station,1.33484,103.85696,64,26,77,-0.045274
+Toa Payoh 13,never had a station,1.33484,103.85696,64,27,88,-0.044777
+Toa Payoh 13,never had a station,1.33484,103.85696,64,28,45,-0.03661
+Toa Payoh 13,never had a station,1.33484,103.85696,64,29,89,-0.038078
+Toa Payoh 13,never had a station,1.33484,103.85696,64,30,103,-0.035759
+Toa Payoh 13,never had a station,1.33484,103.85696,64,31,98,-0.028183
+Toa Payoh 13,never had a station,1.33484,103.85696,64,32,70,-0.011111
+Toa Payoh 13,never had a station,1.33484,103.85696,64,33,93,0.003042
+Toa Payoh 13,never had a station,1.33484,103.85696,64,34,55,-0.025009
+Toa Payoh 13,never had a station,1.33484,103.85696,64,35,99,0.001224
+Toa Payoh 13,never had a station,1.33484,103.85696,64,36,106,0.006518
+Toa Payoh 13,never had a station,1.33484,103.85696,64,37,99,-0.012309
+Toa Payoh 13,never had a station,1.33484,103.85696,64,38,124,-0.01738
+Toa Payoh 13,never had a station,1.33484,103.85696,64,39,112,-0.030135
+Toa Payoh 13,never had a station,1.33484,103.85696,64,40,99,-0.027617
+Toa Payoh 13,never had a station,1.33484,103.85696,64,41,79,-0.03076
+Tampines 14,never had a station,1.35453,103.93289,80,0,96,0.023503
+Tampines 14,never had a station,1.35453,103.93289,80,1,81,0.017522
+Tampines 14,never had a station,1.35453,103.93289,80,2,86,0.020631
+Tampines 14,never had a station,1.35453,103.93289,80,3,79,0.027031
+Tampines 14,never had a station,1.35453,103.93289,80,4,94,0.019471
+Tampines 14,never had a station,1.35453,103.93289,80,5,96,0.019931
+Tampines 14,never had a station,1.35453,103.93289,80,6,106,0.008355
+Tampines 14,never had a station,1.35453,103.93289,80,7,143,0.00718
+Tampines 14,never had a station,1.35453,103.93289,80,8,107,0.003634
+Tampines 14,never had a station,1.35453,103.93289,80,9,98,-0.003403
+Tampines 14,never had a station,1.35453,103.93289,80,10,71,-0.020849
+Tampines 14,never had a station,1.35453,103.93289,80,11,67,-0.009917
+Tampines 14,never had a station,1.35453,103.93289,80,12,97,-0.020663
+Tampines 14,never had a station,1.35453,103.93289,80,13,87,-0.017668
+Tampines 14,never had a station,1.35453,103.93289,80,14,43,-0.027223
+Tampines 14,never had a station,1.35453,103.93289,80,15,55,-0.022755
+Tampines 14,never had a station,1.35453,103.93289,80,16,65,-0.029423
+Tampines 14,never had a station,1.35453,103.93289,80,17,71,-0.030274
+Tampines 14,never had a station,1.35453,103.93289,80,18,74,-0.034264
+Tampines 14,never had a station,1.35453,103.93289,80,19,72,-0.04124
+Tampines 14,never had a station,1.35453,103.93289,80,20,57,-0.02488
+Tampines 14,never had a station,1.35453,103.93289,80,21,57,-0.012226
+Tampines 14,never had a station,1.35453,103.93289,80,22,61,-0.014999
+Tampines 14,never had a station,1.35453,103.93289,80,23,79,0.002926
+Tampines 14,never had a station,1.35453,103.93289,80,24,41,0.012755
+Tampines 14,never had a station,1.35453,103.93289,80,25,81,0.020355
+Tampines 14,never had a station,1.35453,103.93289,80,26,70,0.029623
+Tampines 14,never had a station,1.35453,103.93289,80,27,92,0.015723
+Tampines 14,never had a station,1.35453,103.93289,80,28,72,0.005734
+Tampines 14,never had a station,1.35453,103.93289,80,29,141,0.001412
+Tampines 14,never had a station,1.35453,103.93289,80,30,152,-0.007811
+Tampines 14,never had a station,1.35453,103.93289,80,31,166,-0.019841
+Tampines 14,never had a station,1.35453,103.93289,80,32,114,-0.012768
+Tampines 14,never had a station,1.35453,103.93289,80,33,117,-0.012117
+Tampines 14,never had a station,1.35453,103.93289,80,34,88,-0.000192
+Tampines 14,never had a station,1.35453,103.93289,80,35,101,0.001523
+Tampines 14,never had a station,1.35453,103.93289,80,36,89,0.006846
+Tampines 14,never had a station,1.35453,103.93289,80,37,90,0.005627
+Tampines 14,never had a station,1.35453,103.93289,80,38,80,0.005657
+Tampines 14,never had a station,1.35453,103.93289,80,39,94,0.005169
+Tampines 14,never had a station,1.35453,103.93289,80,40,151,0.01548
+Tampines 14,never had a station,1.35453,103.93289,80,41,148,0.024992
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,0,99,-0.027527
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,1,113,-0.023465
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,2,100,-0.032647
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,3,90,-0.071998
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,4,81,-0.06604
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,5,104,-0.05297
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,6,106,-0.037599
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,7,126,-0.023723
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,8,140,-0.007027
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,9,142,0.005172
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,10,90,0.012687
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,11,89,0.016021
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,12,89,0.011495
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,13,109,0.01309
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,14,64,0.019228
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,15,52,0.017923
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,16,75,0.015688
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,17,69,0.001249
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,18,78,-0.035724
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,19,76,-0.039377
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,20,83,-0.046423
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,21,78,-0.042349
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,22,68,-0.045162
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,23,65,-0.029271
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,24,61,-0.028528
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,25,88,0.00128
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,26,61,-0.014767
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,27,81,0.001327
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,28,67,0.019574
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,29,162,0.032568
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,30,121,0.032441
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,31,107,0.04434
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,32,104,0.03799
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,33,106,0.030798
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,34,80,0.026093
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,35,86,0.041142
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,36,87,0.031956
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,37,100,0.036492
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,38,60,0.031895
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,39,89,0.026902
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,40,85,0.041556
+Bukit Panjang 15,never had a station,1.37699,103.77238,93,41,93,0.029276
+Jurong West 16,never had a station,1.3484,103.70911,52,0,87,0.042263
+Jurong West 16,never had a station,1.3484,103.70911,52,1,95,0.027609
+Jurong West 16,never had a station,1.3484,103.70911,52,2,99,-0.009681
+Jurong West 16,never had a station,1.3484,103.70911,52,3,124,-0.026175
+Jurong West 16,never had a station,1.3484,103.70911,52,4,107,-0.04791
+Jurong West 16,never had a station,1.3484,103.70911,52,5,113,-0.027083
+Jurong West 16,never had a station,1.3484,103.70911,52,6,134,-0.008452
+Jurong West 16,never had a station,1.3484,103.70911,52,7,127,0.003044
+Jurong West 16,never had a station,1.3484,103.70911,52,8,119,0.007658
+Jurong West 16,never had a station,1.3484,103.70911,52,9,113,0.020827
+Jurong West 16,never had a station,1.3484,103.70911,52,10,92,0.016547
+Jurong West 16,never had a station,1.3484,103.70911,52,11,65,0.030212
+Jurong West 16,never had a station,1.3484,103.70911,52,12,79,0.033303
+Jurong West 16,never had a station,1.3484,103.70911,52,13,68,0.032726
+Jurong West 16,never had a station,1.3484,103.70911,52,14,74,0.030686
+Jurong West 16,never had a station,1.3484,103.70911,52,15,58,0.031128
+Jurong West 16,never had a station,1.3484,103.70911,52,16,68,0.030556
+Jurong West 16,never had a station,1.3484,103.70911,52,17,64,0.017356
+Jurong West 16,never had a station,1.3484,103.70911,52,18,55,0.006628
+Jurong West 16,never had a station,1.3484,103.70911,52,19,53,-0.004023
+Jurong West 16,never had a station,1.3484,103.70911,52,20,67,-0.002938
+Jurong West 16,never had a station,1.3484,103.70911,52,21,61,-0.009021
+Jurong West 16,never had a station,1.3484,103.70911,52,22,71,-0.028894
+Jurong West 16,never had a station,1.3484,103.70911,52,23,81,-0.030527
+Jurong West 16,never had a station,1.3484,103.70911,52,24,88,-0.041972
+Jurong West 16,never had a station,1.3484,103.70911,52,25,120,-0.049625
+Jurong West 16,never had a station,1.3484,103.70911,52,26,107,-0.053291
+Jurong West 16,never had a station,1.3484,103.70911,52,27,142,-0.04482
+Jurong West 16,never had a station,1.3484,103.70911,52,28,62,-0.017945
+Jurong West 16,never had a station,1.3484,103.70911,52,29,79,-0.005257
+Jurong West 16,never had a station,1.3484,103.70911,52,30,72,0.015048
+Jurong West 16,never had a station,1.3484,103.70911,52,31,95,0.038096
+Jurong West 16,never had a station,1.3484,103.70911,52,32,124,0.031536
+Jurong West 16,never had a station,1.3484,103.70911,52,33,84,0.031741
+Jurong West 16,never had a station,1.3484,103.70911,52,34,82,0.025997
+Jurong West 16,never had a station,1.3484,103.70911,52,35,104,0.016136
+Jurong West 16,never had a station,1.3484,103.70911,52,36,101,-0.007693
+Jurong West 16,never had a station,1.3484,103.70911,52,37,105,-0.002781
+Jurong West 16,never had a station,1.3484,103.70911,52,38,103,0.011806
+Jurong West 16,never had a station,1.3484,103.70911,52,39,88,0.010677
+Jurong West 16,never had a station,1.3484,103.70911,52,40,88,0.005707
+Jurong West 16,never had a station,1.3484,103.70911,52,41,81,-0.004319
+Jurong West 17,never had a station,1.34371,103.69124,76,0,71,0.00711
+Jurong West 17,never had a station,1.34371,103.69124,76,1,106,-0.011281
+Jurong West 17,never had a station,1.34371,103.69124,76,2,87,-0.029551
+Jurong West 17,never had a station,1.34371,103.69124,76,3,76,-0.055597
+Jurong West 17,never had a station,1.34371,103.69124,76,4,84,-0.071
+Jurong West 17,never had a station,1.34371,103.69124,76,5,98,-0.037724
+Jurong West 17,never had a station,1.34371,103.69124,76,6,106,-0.005907
+Jurong West 17,never had a station,1.34371,103.69124,76,7,128,0.015107
+Jurong West 17,never had a station,1.34371,103.69124,76,8,162,0.015633
+Jurong West 17,never had a station,1.34371,103.69124,76,9,165,0.022793
+Jurong West 17,never had a station,1.34371,103.69124,76,10,98,0.031101
+Jurong West 17,never had a station,1.34371,103.69124,76,11,102,0.037302
+Jurong West 17,never had a station,1.34371,103.69124,76,12,101,0.053822
+Jurong West 17,never had a station,1.34371,103.69124,76,13,86,0.052122
+Jurong West 17,never had a station,1.34371,103.69124,76,14,63,0.03437
+Jurong West 17,never had a station,1.34371,103.69124,76,15,71,0.030103
+Jurong West 17,never had a station,1.34371,103.69124,76,16,61,0.032382
+Jurong West 17,never had a station,1.34371,103.69124,76,17,65,0.027818
+Jurong West 17,never had a station,1.34371,103.69124,76,18,57,0.017576
+Jurong West 17,never had a station,1.34371,103.69124,76,19,75,0.02132
+Jurong West 17,never had a station,1.34371,103.69124,76,20,65,0.016143
+Jurong West 17,never had a station,1.34371,103.69124,76,21,55,-0.014219
+Jurong West 17,never had a station,1.34371,103.69124,76,22,73,-0.016154
+Jurong West 17,never had a station,1.34371,103.69124,76,23,87,-0.022405
+Jurong West 17,never had a station,1.34371,103.69124,76,24,53,-0.046352
+Jurong West 17,never had a station,1.34371,103.69124,76,25,88,-0.053681
+Jurong West 17,never had a station,1.34371,103.69124,76,26,79,-0.045897
+Jurong West 17,never had a station,1.34371,103.69124,76,27,57,-0.049886
+Jurong West 17,never had a station,1.34371,103.69124,76,28,61,-0.032803
+Jurong West 17,never had a station,1.34371,103.69124,76,29,53,-0.017375
+Jurong West 17,never had a station,1.34371,103.69124,76,30,55,-0.001469
+Jurong West 17,never had a station,1.34371,103.69124,76,31,50,-0.000895
+Jurong West 17,never had a station,1.34371,103.69124,76,32,59,0.003014
+Jurong West 17,never had a station,1.34371,103.69124,76,33,57,0.014899
+Jurong West 17,never had a station,1.34371,103.69124,76,34,63,0.017498
+Jurong West 17,never had a station,1.34371,103.69124,76,35,68,0.015825
+Jurong West 17,never had a station,1.34371,103.69124,76,36,86,-0.0094
+Jurong West 17,never had a station,1.34371,103.69124,76,37,77,0.002282
+Jurong West 17,never had a station,1.34371,103.69124,76,38,81,0.006482
+Jurong West 17,never had a station,1.34371,103.69124,76,39,51,0.00623
+Jurong West 17,never had a station,1.34371,103.69124,76,40,64,-0.007345
+Jurong West 17,never had a station,1.34371,103.69124,76,41,71,-0.018284
+Yishun 18,never had a station,1.4328,103.84315,61,0,52,-0.010664
+Yishun 18,never had a station,1.4328,103.84315,61,1,69,-0.006878
+Yishun 18,never had a station,1.4328,103.84315,61,2,46,-0.03947
+Yishun 18,never had a station,1.4328,103.84315,61,3,61,-0.064752
+Yishun 18,never had a station,1.4328,103.84315,61,4,50,-0.073197
+Yishun 18,never had a station,1.4328,103.84315,61,5,57,-0.060864
+Yishun 18,never had a station,1.4328,103.84315,61,6,59,-0.042142
+Yishun 18,never had a station,1.4328,103.84315,61,7,54,-0.015199
+Yishun 18,never had a station,1.4328,103.84315,61,8,86,-0.021394
+Yishun 18,never had a station,1.4328,103.84315,61,9,73,-0.005063
+Yishun 18,never had a station,1.4328,103.84315,61,10,61,-0.009916
+Yishun 18,never had a station,1.4328,103.84315,61,11,50,-0.003338
+Yishun 18,never had a station,1.4328,103.84315,61,12,47,0.004721
+Yishun 18,never had a station,1.4328,103.84315,61,13,44,0.005823
+Yishun 18,never had a station,1.4328,103.84315,61,14,46,0.004015
+Yishun 18,never had a station,1.4328,103.84315,61,15,33,0.004856
+Yishun 18,never had a station,1.4328,103.84315,61,16,39,-0.01592
+Yishun 18,never had a station,1.4328,103.84315,61,17,37,-0.034458
+Yishun 18,never had a station,1.4328,103.84315,61,18,37,-0.015078
+Yishun 18,never had a station,1.4328,103.84315,61,19,29,-0.01115
+Yishun 18,never had a station,1.4328,103.84315,61,20,37,-0.004183
+Yishun 18,never had a station,1.4328,103.84315,61,21,35,-0.008722
+Yishun 18,never had a station,1.4328,103.84315,61,22,30,-0.023703
+Yishun 18,never had a station,1.4328,103.84315,61,23,29,-0.02037
+Yishun 18,never had a station,1.4328,103.84315,61,24,29,-0.064506
+Yishun 18,never had a station,1.4328,103.84315,61,25,60,-0.046134
+Yishun 18,never had a station,1.4328,103.84315,61,26,112,-0.013956
+Yishun 18,never had a station,1.4328,103.84315,61,27,225,0.000633
+Yishun 18,never had a station,1.4328,103.84315,61,28,154,-0.002027
+Yishun 18,never had a station,1.4328,103.84315,61,29,183,0.004255
+Yishun 18,never had a station,1.4328,103.84315,61,30,138,0.027485
+Yishun 18,never had a station,1.4328,103.84315,61,31,129,0.030008
+Yishun 18,never had a station,1.4328,103.84315,61,32,100,0.02907
+Yishun 18,never had a station,1.4328,103.84315,61,33,119,0.023168
+Yishun 18,never had a station,1.4328,103.84315,61,34,102,0.011775
+Yishun 18,never had a station,1.4328,103.84315,61,35,82,0.021603
+Yishun 18,never had a station,1.4328,103.84315,61,36,66,0.03399
+Yishun 18,never had a station,1.4328,103.84315,61,37,81,0.03736
+Yishun 18,never had a station,1.4328,103.84315,61,38,91,0.027491
+Yishun 18,never had a station,1.4328,103.84315,61,39,102,0.019221
+Yishun 18,never had a station,1.4328,103.84315,61,40,95,0.022157
+Yishun 18,never had a station,1.4328,103.84315,61,41,92,0.015041
+Bukit Batok 19,never had a station,1.34712,103.75828,59,0,120,0.019595
+Bukit Batok 19,never had a station,1.34712,103.75828,59,1,119,0.027493
+Bukit Batok 19,never had a station,1.34712,103.75828,59,2,84,0.021487
+Bukit Batok 19,never had a station,1.34712,103.75828,59,3,87,0.047437
+Bukit Batok 19,never had a station,1.34712,103.75828,59,4,88,0.050337
+Bukit Batok 19,never had a station,1.34712,103.75828,59,5,100,0.062529
+Bukit Batok 19,never had a station,1.34712,103.75828,59,6,78,0.05269
+Bukit Batok 19,never had a station,1.34712,103.75828,59,7,159,0.035971
+Bukit Batok 19,never had a station,1.34712,103.75828,59,8,141,0.031731
+Bukit Batok 19,never had a station,1.34712,103.75828,59,9,117,0.023355
+Bukit Batok 19,never had a station,1.34712,103.75828,59,10,79,0.009844
+Bukit Batok 19,never had a station,1.34712,103.75828,59,11,67,0.002481
+Bukit Batok 19,never had a station,1.34712,103.75828,59,12,65,0.005272
+Bukit Batok 19,never had a station,1.34712,103.75828,59,13,70,0.000491
+Bukit Batok 19,never had a station,1.34712,103.75828,59,14,50,0.01343
+Bukit Batok 19,never had a station,1.34712,103.75828,59,15,54,0.01791
+Bukit Batok 19,never had a station,1.34712,103.75828,59,16,42,0.007033
+Bukit Batok 19,never had a station,1.34712,103.75828,59,17,49,-0.003132
+Bukit Batok 19,never had a station,1.34712,103.75828,59,18,52,0.005487
+Bukit Batok 19,never had a station,1.34712,103.75828,59,19,54,0.003284
+Bukit Batok 19,never had a station,1.34712,103.75828,59,20,48,-0.004379
+Bukit Batok 19,never had a station,1.34712,103.75828,59,21,62,-0.010471
+Bukit Batok 19,never had a station,1.34712,103.75828,59,22,57,-0.02206
+Bukit Batok 19,never had a station,1.34712,103.75828,59,23,69,-0.020899
+Bukit Batok 19,never had a station,1.34712,103.75828,59,24,72,-0.018608
+Bukit Batok 19,never had a station,1.34712,103.75828,59,25,67,-0.029787
+Bukit Batok 19,never had a station,1.34712,103.75828,59,26,77,-0.031441
+Bukit Batok 19,never had a station,1.34712,103.75828,59,27,67,-0.038363
+Bukit Batok 19,never had a station,1.34712,103.75828,59,28,42,-0.043205
+Bukit Batok 19,never had a station,1.34712,103.75828,59,29,73,-0.025195
+Bukit Batok 19,never had a station,1.34712,103.75828,59,30,68,-0.032901
+Bukit Batok 19,never had a station,1.34712,103.75828,59,31,69,-0.019219
+Bukit Batok 19,never had a station,1.34712,103.75828,59,32,56,-0.016483
+Bukit Batok 19,never had a station,1.34712,103.75828,59,33,72,-0.038349
+Bukit Batok 19,never had a station,1.34712,103.75828,59,34,44,-0.024349
+Bukit Batok 19,never had a station,1.34712,103.75828,59,35,49,-0.034133
+Bukit Batok 19,never had a station,1.34712,103.75828,59,36,69,-0.04836
+Bukit Batok 19,never had a station,1.34712,103.75828,59,37,67,-0.042176
+Bukit Batok 19,never had a station,1.34712,103.75828,59,38,64,-0.045723
+Bukit Batok 19,never had a station,1.34712,103.75828,59,39,40,-0.060321
+Bukit Batok 19,never had a station,1.34712,103.75828,59,40,42,-0.052276
+Bukit Batok 19,never had a station,1.34712,103.75828,59,41,60,-0.060149
+Clementi 20,never had a station,1.30473,103.76404,40,0,117,0.023445
+Clementi 20,never had a station,1.30473,103.76404,40,1,94,0.031337
+Clementi 20,never had a station,1.30473,103.76404,40,2,103,0.038145
+Clementi 20,never had a station,1.30473,103.76404,40,3,87,0.02724
+Clementi 20,never had a station,1.30473,103.76404,40,4,89,-0.011795
+Clementi 20,never had a station,1.30473,103.76404,40,5,84,0.008254
+Clementi 20,never had a station,1.30473,103.76404,40,6,91,-0.012805
+Clementi 20,never had a station,1.30473,103.76404,40,7,87,0.002044
+Clementi 20,never had a station,1.30473,103.76404,40,8,131,0.008455
+Clementi 20,never had a station,1.30473,103.76404,40,9,128,0.02795
+Clementi 20,never had a station,1.30473,103.76404,40,10,71,0.011395
+Clementi 20,never had a station,1.30473,103.76404,40,11,76,0.029534
+Clementi 20,never had a station,1.30473,103.76404,40,12,89,0.015677
+Clementi 20,never had a station,1.30473,103.76404,40,13,77,0.022383
+Clementi 20,never had a station,1.30473,103.76404,40,14,58,0.010966
+Clementi 20,never had a station,1.30473,103.76404,40,15,72,0.019217
+Clementi 20,never had a station,1.30473,103.76404,40,16,54,0.025933
+Clementi 20,never had a station,1.30473,103.76404,40,17,50,0.045412
+Clementi 20,never had a station,1.30473,103.76404,40,18,52,0.023437
+Clementi 20,never had a station,1.30473,103.76404,40,19,55,0.013861
+Clementi 20,never had a station,1.30473,103.76404,40,20,80,0.010518
+Clementi 20,never had a station,1.30473,103.76404,40,21,66,0.010683
+Clementi 20,never had a station,1.30473,103.76404,40,22,58,0.011875
+Clementi 20,never had a station,1.30473,103.76404,40,23,54,0.009373
+Clementi 20,never had a station,1.30473,103.76404,40,24,48,0.019832
+Clementi 20,never had a station,1.30473,103.76404,40,25,68,-0.007467
+Clementi 20,never had a station,1.30473,103.76404,40,26,63,-0.009404
+Clementi 20,never had a station,1.30473,103.76404,40,27,64,-0.02404
+Clementi 20,never had a station,1.30473,103.76404,40,28,36,-0.021835
+Clementi 20,never had a station,1.30473,103.76404,40,29,74,-0.004754
+Clementi 20,never had a station,1.30473,103.76404,40,30,69,-0.00369
+Clementi 20,never had a station,1.30473,103.76404,40,31,60,-0.012903
+Clementi 20,never had a station,1.30473,103.76404,40,32,65,-0.021789
+Clementi 20,never had a station,1.30473,103.76404,40,33,54,-0.021953
+Clementi 20,never had a station,1.30473,103.76404,40,34,64,-0.024876
+Clementi 20,never had a station,1.30473,103.76404,40,35,60,-0.043947
+Clementi 20,never had a station,1.30473,103.76404,40,36,61,-0.065626
+Clementi 20,never had a station,1.30473,103.76404,40,37,52,-0.060333
+Clementi 20,never had a station,1.30473,103.76404,40,38,55,-0.063978
+Clementi 20,never had a station,1.30473,103.76404,40,39,73,-0.076129
+Clementi 20,never had a station,1.30473,103.76404,40,40,42,-0.066702
+Clementi 20,never had a station,1.30473,103.76404,40,41,47,-0.047066
+Jurong West 21,never had a station,1.33204,103.72238,58,0,52,0.021696
+Jurong West 21,never had a station,1.33204,103.72238,58,1,70,0.019363
+Jurong West 21,never had a station,1.33204,103.72238,58,2,64,0.008938
+Jurong West 21,never had a station,1.33204,103.72238,58,3,68,-0.014928
+Jurong West 21,never had a station,1.33204,103.72238,58,4,52,-0.020969
+Jurong West 21,never had a station,1.33204,103.72238,58,5,68,0.004241
+Jurong West 21,never had a station,1.33204,103.72238,58,6,57,0.017708
+Jurong West 21,never had a station,1.33204,103.72238,58,7,73,0.01445
+Jurong West 21,never had a station,1.33204,103.72238,58,8,81,0.025899
+Jurong West 21,never had a station,1.33204,103.72238,58,9,93,0.01581
+Jurong West 21,never had a station,1.33204,103.72238,58,10,61,0.008135
+Jurong West 21,never had a station,1.33204,103.72238,58,11,41,0.016192
+Jurong West 21,never had a station,1.33204,103.72238,58,12,47,0.013575
+Jurong West 21,never had a station,1.33204,103.72238,58,13,45,0.036597
+Jurong West 21,never had a station,1.33204,103.72238,58,14,51,0.016568
+Jurong West 21,never had a station,1.33204,103.72238,58,15,48,0.020957
+Jurong West 21,never had a station,1.33204,103.72238,58,16,32,0.029351
+Jurong West 21,never had a station,1.33204,103.72238,58,17,43,0.00517
+Jurong West 21,never had a station,1.33204,103.72238,58,18,41,0.009243
+Jurong West 21,never had a station,1.33204,103.72238,58,19,42,0.019575
+Jurong West 21,never had a station,1.33204,103.72238,58,20,30,0.02757
+Jurong West 21,never had a station,1.33204,103.72238,58,21,38,0.021347
+Jurong West 21,never had a station,1.33204,103.72238,58,22,42,0.006742
+Jurong West 21,never had a station,1.33204,103.72238,58,23,53,-0.003047
+Jurong West 21,never had a station,1.33204,103.72238,58,24,50,-0.016299
+Jurong West 21,never had a station,1.33204,103.72238,58,25,42,-0.04377
+Jurong West 21,never had a station,1.33204,103.72238,58,26,47,-0.041889
+Jurong West 21,never had a station,1.33204,103.72238,58,27,74,-0.012605
+Jurong West 21,never had a station,1.33204,103.72238,58,28,53,0.018078
+Jurong West 21,never had a station,1.33204,103.72238,58,29,101,0.018275
+Jurong West 21,never had a station,1.33204,103.72238,58,30,83,0.020699
+Jurong West 21,never had a station,1.33204,103.72238,58,31,65,0.015451
+Jurong West 21,never had a station,1.33204,103.72238,58,32,65,-0.004748
+Jurong West 21,never had a station,1.33204,103.72238,58,33,102,-0.008796
+Jurong West 21,never had a station,1.33204,103.72238,58,34,97,-0.001678
+Jurong West 21,never had a station,1.33204,103.72238,58,35,114,-0.017166
+Jurong West 21,never had a station,1.33204,103.72238,58,36,124,-0.017251
+Jurong West 21,never had a station,1.33204,103.72238,58,37,114,-0.027812
+Jurong West 21,never had a station,1.33204,103.72238,58,38,98,-0.023349
+Jurong West 21,never had a station,1.33204,103.72238,58,39,85,-0.016404
+Jurong West 21,never had a station,1.33204,103.72238,58,40,77,-0.021983
+Jurong West 21,never had a station,1.33204,103.72238,58,41,87,-0.025867
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,0,85,0.029646
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,1,86,0.032313
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,2,89,0.026848
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,3,70,0.003782
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,4,63,0.020754
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,5,85,0.042627
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,6,74,0.031293
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,7,118,0.031984
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,8,98,0.000686
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,9,98,0.009699
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,10,72,0.00709
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,11,64,0.018545
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,12,79,0.018214
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,13,71,0.013629
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,14,54,0.017752
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,15,47,0.02779
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,16,56,0.01063
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,17,39,0.025943
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,18,52,-0.002524
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,19,64,0.020164
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,20,50,0.037553
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,21,44,0.009464
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,22,53,0.002967
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,23,51,-0.015646
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,24,57,-0.03162
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,25,64,-0.025662
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,26,48,-0.035797
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,27,57,-0.042878
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,28,43,-0.043376
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,29,79,-0.036675
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,30,57,-0.028593
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,31,59,-0.015892
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,32,80,-0.010162
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,33,81,-0.018261
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,34,60,-0.024468
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,35,71,-0.023566
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,36,56,-0.04202
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,37,68,-0.038176
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,38,62,-0.033192
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,39,55,-0.031738
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,40,43,-0.013295
+Ang Mo Kio 22,never had a station,1.36751,103.85772,39,41,33,-0.032881
+Jurong West 23,never had a station,1.35248,103.72018,66,0,85,0.033999
+Jurong West 23,never had a station,1.35248,103.72018,66,1,63,0.025681
+Jurong West 23,never had a station,1.35248,103.72018,66,2,84,0.017094
+Jurong West 23,never had a station,1.35248,103.72018,66,3,66,-0.014601
+Jurong West 23,never had a station,1.35248,103.72018,66,4,82,-0.035282
+Jurong West 23,never had a station,1.35248,103.72018,66,5,62,-0.019809
+Jurong West 23,never had a station,1.35248,103.72018,66,6,82,-0.002816
+Jurong West 23,never had a station,1.35248,103.72018,66,7,84,0.00727
+Jurong West 23,never had a station,1.35248,103.72018,66,8,113,0.011626
+Jurong West 23,never had a station,1.35248,103.72018,66,9,110,0.022719
+Jurong West 23,never had a station,1.35248,103.72018,66,10,67,0.011686
+Jurong West 23,never had a station,1.35248,103.72018,66,11,70,0.032045
+Jurong West 23,never had a station,1.35248,103.72018,66,12,69,0.010381
+Jurong West 23,never had a station,1.35248,103.72018,66,13,76,0.01643
+Jurong West 23,never had a station,1.35248,103.72018,66,14,42,0.022024
+Jurong West 23,never had a station,1.35248,103.72018,66,15,40,0.019388
+Jurong West 23,never had a station,1.35248,103.72018,66,16,39,0.013755
+Jurong West 23,never had a station,1.35248,103.72018,66,17,47,0.015155
+Jurong West 23,never had a station,1.35248,103.72018,66,18,51,0.031342
+Jurong West 23,never had a station,1.35248,103.72018,66,19,53,0.017668
+Jurong West 23,never had a station,1.35248,103.72018,66,20,49,0.028959
+Jurong West 23,never had a station,1.35248,103.72018,66,21,58,0.014218
+Jurong West 23,never had a station,1.35248,103.72018,66,22,54,0.010709
+Jurong West 23,never had a station,1.35248,103.72018,66,23,57,-0.018683
+Jurong West 23,never had a station,1.35248,103.72018,66,24,50,-0.031568
+Jurong West 23,never had a station,1.35248,103.72018,66,25,66,-0.059216
+Jurong West 23,never had a station,1.35248,103.72018,66,26,53,-0.04989
+Jurong West 23,never had a station,1.35248,103.72018,66,27,58,-0.040778
+Jurong West 23,never had a station,1.35248,103.72018,66,28,47,-0.032566
+Jurong West 23,never had a station,1.35248,103.72018,66,29,58,-0.028012
+Jurong West 23,never had a station,1.35248,103.72018,66,30,39,-0.025681
+Jurong West 23,never had a station,1.35248,103.72018,66,31,47,0.004594
+Jurong West 23,never had a station,1.35248,103.72018,66,32,80,0.018827
+Jurong West 23,never had a station,1.35248,103.72018,66,33,95,0.023682
+Jurong West 23,never had a station,1.35248,103.72018,66,34,60,0.015262
+Jurong West 23,never had a station,1.35248,103.72018,66,35,67,0.00277
+Jurong West 23,never had a station,1.35248,103.72018,66,36,78,-0.023212
+Jurong West 23,never had a station,1.35248,103.72018,66,37,80,-0.019039
+Jurong West 23,never had a station,1.35248,103.72018,66,38,63,-0.016891
+Jurong West 23,never had a station,1.35248,103.72018,66,39,48,-0.001955
+Jurong West 23,never had a station,1.35248,103.72018,66,40,61,-0.016343
+Jurong West 23,never had a station,1.35248,103.72018,66,41,73,-0.030348
+Bishan 24,never had a station,1.35963,103.84462,52,0,74,-0.065765
+Bishan 24,never had a station,1.35963,103.84462,52,1,54,-0.062551
+Bishan 24,never had a station,1.35963,103.84462,52,2,59,-0.024545
+Bishan 24,never had a station,1.35963,103.84462,52,3,71,-0.013144
+Bishan 24,never had a station,1.35963,103.84462,52,4,71,0.010042
+Bishan 24,never had a station,1.35963,103.84462,52,5,80,-0.013023
+Bishan 24,never had a station,1.35963,103.84462,52,6,59,-0.004742
+Bishan 24,never had a station,1.35963,103.84462,52,7,81,-0.032587
+Bishan 24,never had a station,1.35963,103.84462,52,8,92,-0.023985
+Bishan 24,never had a station,1.35963,103.84462,52,9,85,-0.035868
+Bishan 24,never had a station,1.35963,103.84462,52,10,62,-0.055568
+Bishan 24,never had a station,1.35963,103.84462,52,11,51,-0.056837
+Bishan 24,never had a station,1.35963,103.84462,52,12,59,-0.086719
+Bishan 24,never had a station,1.35963,103.84462,52,13,39,-0.058225
+Bishan 24,never had a station,1.35963,103.84462,52,14,31,-0.046696
+Bishan 24,never had a station,1.35963,103.84462,52,15,27,-0.06001
+Bishan 24,never had a station,1.35963,103.84462,52,16,41,-0.039981
+Bishan 24,never had a station,1.35963,103.84462,52,17,25,-0.013518
+Bishan 24,never had a station,1.35963,103.84462,52,18,44,-0.000573
+Bishan 24,never had a station,1.35963,103.84462,52,19,37,0.050169
+Bishan 24,never had a station,1.35963,103.84462,52,20,34,0.052085
+Bishan 24,never had a station,1.35963,103.84462,52,21,43,0.048597
+Bishan 24,never had a station,1.35963,103.84462,52,22,39,0.066785
+Bishan 24,never had a station,1.35963,103.84462,52,23,55,0.080939
+Bishan 24,never had a station,1.35963,103.84462,52,24,45,0.061652
+Bishan 24,never had a station,1.35963,103.84462,52,25,44,0.086656
+Bishan 24,never had a station,1.35963,103.84462,52,26,54,0.057442
+Bishan 24,never had a station,1.35963,103.84462,52,27,54,0.091523
+Bishan 24,never had a station,1.35963,103.84462,52,28,49,0.040661
+Bishan 24,never had a station,1.35963,103.84462,52,29,79,0.037081
+Bishan 24,never had a station,1.35963,103.84462,52,30,58,0.018831
+Bishan 24,never had a station,1.35963,103.84462,52,31,71,0.018711
+Bishan 24,never had a station,1.35963,103.84462,52,32,49,-0.005561
+Bishan 24,never had a station,1.35963,103.84462,52,33,43,0.0006
+Bishan 24,never had a station,1.35963,103.84462,52,34,38,-0.0024
+Bishan 24,never had a station,1.35963,103.84462,52,35,48,0.002225
+Bishan 24,never had a station,1.35963,103.84462,52,36,42,0.00992
+Bishan 24,never had a station,1.35963,103.84462,52,37,49,0.008879
+Bishan 24,never had a station,1.35963,103.84462,52,38,40,0.008749
+Bishan 24,never had a station,1.35963,103.84462,52,39,41,0.012043
+Bishan 24,never had a station,1.35963,103.84462,52,40,49,0.023639
+Bishan 24,never had a station,1.35963,103.84462,52,41,44,0.01275
+Jurong East 25,never had a station,1.34295,103.74364,35,0,85,0.0196
+Jurong East 25,never had a station,1.34295,103.74364,35,1,80,0.021656
+Jurong East 25,never had a station,1.34295,103.74364,35,2,82,0.019805
+Jurong East 25,never had a station,1.34295,103.74364,35,3,76,0.022723
+Jurong East 25,never had a station,1.34295,103.74364,35,4,69,0.047298
+Jurong East 25,never had a station,1.34295,103.74364,35,5,77,0.049927
+Jurong East 25,never had a station,1.34295,103.74364,35,6,67,0.041505
+Jurong East 25,never had a station,1.34295,103.74364,35,7,108,0.032991
+Jurong East 25,never had a station,1.34295,103.74364,35,8,101,0.027997
+Jurong East 25,never had a station,1.34295,103.74364,35,9,79,0.017132
+Jurong East 25,never had a station,1.34295,103.74364,35,10,42,0.00802
+Jurong East 25,never had a station,1.34295,103.74364,35,11,48,0.000516
+Jurong East 25,never had a station,1.34295,103.74364,35,12,57,0.003785
+Jurong East 25,never had a station,1.34295,103.74364,35,13,43,-0.011911
+Jurong East 25,never had a station,1.34295,103.74364,35,14,36,-0.018938
+Jurong East 25,never had a station,1.34295,103.74364,35,15,30,-0.004311
+Jurong East 25,never had a station,1.34295,103.74364,35,16,31,0.011255
+Jurong East 25,never had a station,1.34295,103.74364,35,17,38,-0.010128
+Jurong East 25,never had a station,1.34295,103.74364,35,18,43,0.006377
+Jurong East 25,never had a station,1.34295,103.74364,35,19,38,0.020033
+Jurong East 25,never had a station,1.34295,103.74364,35,20,55,0.023898
+Jurong East 25,never had a station,1.34295,103.74364,35,21,44,0.035041
+Jurong East 25,never had a station,1.34295,103.74364,35,22,38,0.006069
+Jurong East 25,never had a station,1.34295,103.74364,35,23,52,0.018919
+Jurong East 25,never had a station,1.34295,103.74364,35,24,49,0.009579
+Jurong East 25,never had a station,1.34295,103.74364,35,25,45,-0.015888
+Jurong East 25,never had a station,1.34295,103.74364,35,26,50,-0.012117
+Jurong East 25,never had a station,1.34295,103.74364,35,27,50,-0.022561
+Jurong East 25,never had a station,1.34295,103.74364,35,28,35,-0.016469
+Jurong East 25,never had a station,1.34295,103.74364,35,29,51,-0.012248
+Jurong East 25,never had a station,1.34295,103.74364,35,30,51,-0.007494
+Jurong East 25,never had a station,1.34295,103.74364,35,31,39,-0.026252
+Jurong East 25,never had a station,1.34295,103.74364,35,32,32,-0.040528
+Jurong East 25,never had a station,1.34295,103.74364,35,33,50,-0.036892
+Jurong East 25,never had a station,1.34295,103.74364,35,34,37,-0.043418
+Jurong East 25,never had a station,1.34295,103.74364,35,35,32,-0.045411
+Jurong East 25,never had a station,1.34295,103.74364,35,36,48,-0.051328
+Jurong East 25,never had a station,1.34295,103.74364,35,37,49,-0.073326
+Jurong East 25,never had a station,1.34295,103.74364,35,38,39,-0.06218
+Jurong East 25,never had a station,1.34295,103.74364,35,39,41,-0.06026
+Jurong East 25,never had a station,1.34295,103.74364,35,40,35,-0.076854
+Jurong East 25,never had a station,1.34295,103.74364,35,41,54,-0.079197
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,0,21,-0.037084
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,1,25,-0.026058
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,2,31,-0.031833
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,3,31,-0.073872
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,4,23,-0.064869
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,5,18,-0.070874
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,6,24,-0.069232
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,7,34,-0.052483
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,8,27,-0.069375
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,9,32,-0.029489
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,10,26,-0.007927
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,11,21,0.008249
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,12,30,0.00575
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,13,33,-0.005087
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,14,18,0.010489
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,15,14,-0.012898
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,16,13,-0.028962
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,17,8,-0.01629
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,18,16,-0.076274
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,19,25,-0.062398
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,20,25,-0.078666
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,21,21,-0.083025
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,22,16,-0.086714
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,23,17,-0.075832
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,24,17,-0.099776
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,25,26,-0.077656
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,26,12,-0.044553
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,27,24,-0.047838
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,28,17,-0.046335
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,29,40,0.014578
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,30,196,0.040582
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,31,291,0.034648
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,32,175,0.034531
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,33,137,0.027076
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,34,87,0.017765
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,35,87,0.007776
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,36,106,-0.000369
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,37,109,0.002471
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,38,74,-0.001656
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,39,85,-0.002657
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,40,83,-0.003905
+Choa Chu Kang 26,never had a station,1.37723,103.74891,51,41,87,-0.006141
+Jurong East 27,never had a station,1.32127,103.74026,41,0,49,-0.06887
+Jurong East 27,never had a station,1.32127,103.74026,41,1,45,-0.0639
+Jurong East 27,never had a station,1.32127,103.74026,41,2,65,-0.069297
+Jurong East 27,never had a station,1.32127,103.74026,41,3,57,-0.0505
+Jurong East 27,never had a station,1.32127,103.74026,41,4,39,-0.048973
+Jurong East 27,never had a station,1.32127,103.74026,41,5,54,-0.029733
+Jurong East 27,never had a station,1.32127,103.74026,41,6,60,-0.026271
+Jurong East 27,never had a station,1.32127,103.74026,41,7,53,-0.020543
+Jurong East 27,never had a station,1.32127,103.74026,41,8,78,-0.027001
+Jurong East 27,never had a station,1.32127,103.74026,41,9,63,0.001445
+Jurong East 27,never had a station,1.32127,103.74026,41,10,46,0.009193
+Jurong East 27,never had a station,1.32127,103.74026,41,11,37,-0.004592
+Jurong East 27,never had a station,1.32127,103.74026,41,12,43,0.007894
+Jurong East 27,never had a station,1.32127,103.74026,41,13,43,0.004044
+Jurong East 27,never had a station,1.32127,103.74026,41,14,33,-0.001009
+Jurong East 27,never had a station,1.32127,103.74026,41,15,22,0.008478
+Jurong East 27,never had a station,1.32127,103.74026,41,16,30,0.013599
+Jurong East 27,never had a station,1.32127,103.74026,41,17,40,0.039049
+Jurong East 27,never had a station,1.32127,103.74026,41,18,29,0.047452
+Jurong East 27,never had a station,1.32127,103.74026,41,19,35,0.037139
+Jurong East 27,never had a station,1.32127,103.74026,41,20,37,0.009114
+Jurong East 27,never had a station,1.32127,103.74026,41,21,38,0.02043
+Jurong East 27,never had a station,1.32127,103.74026,41,22,42,0.032105
+Jurong East 27,never had a station,1.32127,103.74026,41,23,59,0.020103
+Jurong East 27,never had a station,1.32127,103.74026,41,24,38,0.031172
+Jurong East 27,never had a station,1.32127,103.74026,41,25,62,0.004085
+Jurong East 27,never had a station,1.32127,103.74026,41,26,45,0.003379
+Jurong East 27,never had a station,1.32127,103.74026,41,27,51,-0.007655
+Jurong East 27,never had a station,1.32127,103.74026,41,28,45,0.004316
+Jurong East 27,never had a station,1.32127,103.74026,41,29,63,0.014866
+Jurong East 27,never had a station,1.32127,103.74026,41,30,73,0.022096
+Jurong East 27,never had a station,1.32127,103.74026,41,31,72,0.026455
+Jurong East 27,never had a station,1.32127,103.74026,41,32,58,0.021298
+Jurong East 27,never had a station,1.32127,103.74026,41,33,55,0.006575
+Jurong East 27,never had a station,1.32127,103.74026,41,34,53,0.024171
+Jurong East 27,never had a station,1.32127,103.74026,41,35,52,0.017479
+Jurong East 27,never had a station,1.32127,103.74026,41,36,54,0.018957
+Jurong East 27,never had a station,1.32127,103.74026,41,37,61,0.000667
+Jurong East 27,never had a station,1.32127,103.74026,41,38,58,0.009601
+Jurong East 27,never had a station,1.32127,103.74026,41,39,51,0.008851
+Jurong East 27,never had a station,1.32127,103.74026,41,40,50,0.008734
+Jurong East 27,never had a station,1.32127,103.74026,41,41,63,0.007474
+Bukit Merah 28,never had a station,1.27704,103.82116,29,0,64,-0.049476
+Bukit Merah 28,never had a station,1.27704,103.82116,29,1,49,-0.03253
+Bukit Merah 28,never had a station,1.27704,103.82116,29,2,71,-0.009886
+Bukit Merah 28,never had a station,1.27704,103.82116,29,3,58,0.029792
+Bukit Merah 28,never had a station,1.27704,103.82116,29,4,72,0.009821
+Bukit Merah 28,never had a station,1.27704,103.82116,29,5,52,0.03825
+Bukit Merah 28,never had a station,1.27704,103.82116,29,6,77,0.024012
+Bukit Merah 28,never had a station,1.27704,103.82116,29,7,75,0.024294
+Bukit Merah 28,never had a station,1.27704,103.82116,29,8,85,0.012403
+Bukit Merah 28,never had a station,1.27704,103.82116,29,9,77,0.015679
+Bukit Merah 28,never had a station,1.27704,103.82116,29,10,63,0.008485
+Bukit Merah 28,never had a station,1.27704,103.82116,29,11,51,0.005505
+Bukit Merah 28,never had a station,1.27704,103.82116,29,12,56,0.009548
+Bukit Merah 28,never had a station,1.27704,103.82116,29,13,60,-0.006104
+Bukit Merah 28,never had a station,1.27704,103.82116,29,14,31,0.000167
+Bukit Merah 28,never had a station,1.27704,103.82116,29,15,37,0.010006
+Bukit Merah 28,never had a station,1.27704,103.82116,29,16,32,0.013352
+Bukit Merah 28,never had a station,1.27704,103.82116,29,17,52,0.028098
+Bukit Merah 28,never had a station,1.27704,103.82116,29,18,43,0.033513
+Bukit Merah 28,never had a station,1.27704,103.82116,29,19,42,0.014632
+Bukit Merah 28,never had a station,1.27704,103.82116,29,20,40,0.011917
+Bukit Merah 28,never had a station,1.27704,103.82116,29,21,38,0.027786
+Bukit Merah 28,never had a station,1.27704,103.82116,29,22,30,0.041513
+Bukit Merah 28,never had a station,1.27704,103.82116,29,23,47,0.014362
+Bukit Merah 28,never had a station,1.27704,103.82116,29,24,39,0.033664
+Bukit Merah 28,never had a station,1.27704,103.82116,29,25,50,-0.029664
+Bukit Merah 28,never had a station,1.27704,103.82116,29,26,40,0.000469
+Bukit Merah 28,never had a station,1.27704,103.82116,29,27,40,0.002117
+Bukit Merah 28,never had a station,1.27704,103.82116,29,28,28,0.017958
+Bukit Merah 28,never had a station,1.27704,103.82116,29,29,51,0.009792
+Bukit Merah 28,never had a station,1.27704,103.82116,29,30,43,-0.014331
+Bukit Merah 28,never had a station,1.27704,103.82116,29,31,43,0.001179
+Bukit Merah 28,never had a station,1.27704,103.82116,29,32,52,-0.023359
+Bukit Merah 28,never had a station,1.27704,103.82116,29,33,40,-0.021534
+Bukit Merah 28,never had a station,1.27704,103.82116,29,34,42,-0.025579
+Bukit Merah 28,never had a station,1.27704,103.82116,29,35,36,-0.04256
+Bukit Merah 28,never had a station,1.27704,103.82116,29,36,37,-0.002345
+Bukit Merah 28,never had a station,1.27704,103.82116,29,37,45,-0.027534
+Bukit Merah 28,never had a station,1.27704,103.82116,29,38,38,-0.054814
+Bukit Merah 28,never had a station,1.27704,103.82116,29,39,33,-0.057227
+Bukit Merah 28,never had a station,1.27704,103.82116,29,40,43,-0.048516
+Bukit Merah 28,never had a station,1.27704,103.82116,29,41,27,-0.07238
+Tampines 29,never had a station,1.36203,103.936,49,0,23,0.022105
+Tampines 29,never had a station,1.36203,103.936,49,1,19,0.030093
+Tampines 29,never had a station,1.36203,103.936,49,2,30,0.02618
+Tampines 29,never had a station,1.36203,103.936,49,3,19,0.052525
+Tampines 29,never had a station,1.36203,103.936,49,4,20,0.054197
+Tampines 29,never had a station,1.36203,103.936,49,5,21,0.036038
+Tampines 29,never had a station,1.36203,103.936,49,6,17,0.044528
+Tampines 29,never had a station,1.36203,103.936,49,7,39,0.021299
+Tampines 29,never had a station,1.36203,103.936,49,8,30,0.025325
+Tampines 29,never had a station,1.36203,103.936,49,9,29,0.00736
+Tampines 29,never had a station,1.36203,103.936,49,10,17,0.004251
+Tampines 29,never had a station,1.36203,103.936,49,11,18,0.008407
+Tampines 29,never had a station,1.36203,103.936,49,12,29,-0.017267
+Tampines 29,never had a station,1.36203,103.936,49,13,24,-0.008908
+Tampines 29,never had a station,1.36203,103.936,49,14,14,-0.010598
+Tampines 29,never had a station,1.36203,103.936,49,15,12,-0.006183
+Tampines 29,never had a station,1.36203,103.936,49,16,17,0.00011
+Tampines 29,never had a station,1.36203,103.936,49,17,20,-0.011103
+Tampines 29,never had a station,1.36203,103.936,49,18,14,-0.023269
+Tampines 29,never had a station,1.36203,103.936,49,19,20,-0.033359
+Tampines 29,never had a station,1.36203,103.936,49,20,14,-0.04023
+Tampines 29,never had a station,1.36203,103.936,49,21,17,0.001645
+Tampines 29,never had a station,1.36203,103.936,49,22,14,-0.015525
+Tampines 29,never had a station,1.36203,103.936,49,23,17,0.012771
+Tampines 29,never had a station,1.36203,103.936,49,24,16,0.030467
+Tampines 29,never had a station,1.36203,103.936,49,25,18,0.032326
+Tampines 29,never had a station,1.36203,103.936,49,26,13,0.025639
+Tampines 29,never had a station,1.36203,103.936,49,27,11,0.009267
+Tampines 29,never had a station,1.36203,103.936,49,28,18,0.000151
+Tampines 29,never had a station,1.36203,103.936,49,29,23,0.002618
+Tampines 29,never had a station,1.36203,103.936,49,30,13,-0.029974
+Tampines 29,never had a station,1.36203,103.936,49,31,20,-0.028782
+Tampines 29,never had a station,1.36203,103.936,49,32,19,-0.036307
+Tampines 29,never had a station,1.36203,103.936,49,33,20,-0.023304
+Tampines 29,never had a station,1.36203,103.936,49,34,9,-0.021641
+Tampines 29,never had a station,1.36203,103.936,49,35,20,-0.010295
+Tampines 29,never had a station,1.36203,103.936,49,36,181,0.006872
+Tampines 29,never had a station,1.36203,103.936,49,37,169,0.000862
+Tampines 29,never had a station,1.36203,103.936,49,38,300,-0.008698
+Tampines 29,never had a station,1.36203,103.936,49,39,145,-0.007372
+Tampines 29,never had a station,1.36203,103.936,49,40,136,-0.009829
+Tampines 29,never had a station,1.36203,103.936,49,41,159,-0.001403
+Hougang 30,never had a station,1.35159,103.88754,34,0,54,-0.021709
+Hougang 30,never had a station,1.35159,103.88754,34,1,62,-0.0194
+Hougang 30,never had a station,1.35159,103.88754,34,2,60,-0.02512
+Hougang 30,never had a station,1.35159,103.88754,34,3,74,-0.007592
+Hougang 30,never had a station,1.35159,103.88754,34,4,44,-0.005198
+Hougang 30,never had a station,1.35159,103.88754,34,5,66,0.005455
+Hougang 30,never had a station,1.35159,103.88754,34,6,51,0.00113
+Hougang 30,never had a station,1.35159,103.88754,34,7,61,0.014219
+Hougang 30,never had a station,1.35159,103.88754,34,8,87,-0.008319
+Hougang 30,never had a station,1.35159,103.88754,34,9,71,-0.00258
+Hougang 30,never had a station,1.35159,103.88754,34,10,62,-0.012395
+Hougang 30,never had a station,1.35159,103.88754,34,11,51,0.009331
+Hougang 30,never had a station,1.35159,103.88754,34,12,37,-0.004924
+Hougang 30,never had a station,1.35159,103.88754,34,13,31,0.001792
+Hougang 30,never had a station,1.35159,103.88754,34,14,29,0.027055
+Hougang 30,never had a station,1.35159,103.88754,34,15,23,0.015381
+Hougang 30,never had a station,1.35159,103.88754,34,16,33,0.034523
+Hougang 30,never had a station,1.35159,103.88754,34,17,26,0.010628
+Hougang 30,never had a station,1.35159,103.88754,34,18,23,-0.007686
+Hougang 30,never had a station,1.35159,103.88754,34,19,25,0.001553
+Hougang 30,never had a station,1.35159,103.88754,34,20,35,-0.007257
+Hougang 30,never had a station,1.35159,103.88754,34,21,39,-0.001575
+Hougang 30,never had a station,1.35159,103.88754,34,22,36,-0.00265
+Hougang 30,never had a station,1.35159,103.88754,34,23,32,0.013029
+Hougang 30,never had a station,1.35159,103.88754,34,24,26,0.024324
+Hougang 30,never had a station,1.35159,103.88754,34,25,33,0.024779
+Hougang 30,never had a station,1.35159,103.88754,34,26,30,0.01212
+Hougang 30,never had a station,1.35159,103.88754,34,27,30,-0.017491
+Hougang 30,never had a station,1.35159,103.88754,34,28,26,-0.005662
+Hougang 30,never had a station,1.35159,103.88754,34,29,45,-0.021641
+Hougang 30,never had a station,1.35159,103.88754,34,30,40,-0.026502
+Hougang 30,never had a station,1.35159,103.88754,34,31,49,-0.008063
+Hougang 30,never had a station,1.35159,103.88754,34,32,32,-0.002308
+Hougang 30,never had a station,1.35159,103.88754,34,33,38,0.006759
+Hougang 30,never had a station,1.35159,103.88754,34,34,45,-0.013053
+Hougang 30,never had a station,1.35159,103.88754,34,35,41,0.002716
+Hougang 30,never had a station,1.35159,103.88754,34,36,32,0.008933
+Hougang 30,never had a station,1.35159,103.88754,34,37,32,0.022901
+Hougang 30,never had a station,1.35159,103.88754,34,38,31,0.011365
+Hougang 30,never had a station,1.35159,103.88754,34,39,40,0.023909
+Hougang 30,never had a station,1.35159,103.88754,34,40,38,0.012399
+Hougang 30,never had a station,1.35159,103.88754,34,41,44,0.024404
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,0,30,-0.048446
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,1,51,0.008483
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,2,53,-0.011475
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,3,51,-0.002623
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,4,45,-0.006392
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,5,56,-0.010514
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,6,61,-0.040855
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,7,62,-0.02594
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,8,73,-0.041748
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,9,71,-0.034727
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,10,36,-0.043582
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,11,43,-0.026636
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,12,44,-0.001508
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,13,43,-0.003677
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,14,40,-0.033834
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,15,29,-0.020306
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,16,34,0.031294
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,17,27,0.018581
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,18,27,-0.02224
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,19,24,0.035378
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,20,31,0.055649
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,21,38,0.007813
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,22,33,-0.009196
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,23,40,0.020493
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,24,42,0.021287
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,25,47,0.004823
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,26,32,0.080101
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,27,24,0.069693
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,28,25,0.008379
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,29,52,0.037677
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,30,44,0.020695
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,31,40,0.033007
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,32,27,0.03718
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,33,57,0.036174
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,34,42,0.007622
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,35,33,0.025211
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,36,46,-0.011995
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,37,45,-0.00758
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,38,42,-0.015701
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,39,38,0.009027
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,40,31,0.001066
+Kallang/Whampoa 31,never had a station,1.32715,103.85645,50,41,49,-0.000337
+Bedok 32,never had a station,1.32866,103.93785,25,0,56,0.007594
+Bedok 32,never had a station,1.32866,103.93785,25,1,72,0.008564
+Bedok 32,never had a station,1.32866,103.93785,25,2,49,-0.005549
+Bedok 32,never had a station,1.32866,103.93785,25,3,51,0.016789
+Bedok 32,never had a station,1.32866,103.93785,25,4,42,0.004876
+Bedok 32,never had a station,1.32866,103.93785,25,5,58,0.003038
+Bedok 32,never had a station,1.32866,103.93785,25,6,60,-0.003863
+Bedok 32,never had a station,1.32866,103.93785,25,7,78,0.000585
+Bedok 32,never had a station,1.32866,103.93785,25,8,74,-0.019899
+Bedok 32,never had a station,1.32866,103.93785,25,9,54,-0.021612
+Bedok 32,never had a station,1.32866,103.93785,25,10,48,-0.015552
+Bedok 32,never had a station,1.32866,103.93785,25,11,35,-0.003934
+Bedok 32,never had a station,1.32866,103.93785,25,12,47,-0.006831
+Bedok 32,never had a station,1.32866,103.93785,25,13,37,-0.012679
+Bedok 32,never had a station,1.32866,103.93785,25,14,43,-0.017782
+Bedok 32,never had a station,1.32866,103.93785,25,15,34,-0.028323
+Bedok 32,never had a station,1.32866,103.93785,25,16,33,-0.018019
+Bedok 32,never had a station,1.32866,103.93785,25,17,34,0.002163
+Bedok 32,never had a station,1.32866,103.93785,25,18,34,-0.02209
+Bedok 32,never had a station,1.32866,103.93785,25,19,30,-0.021317
+Bedok 32,never had a station,1.32866,103.93785,25,20,38,-0.021041
+Bedok 32,never had a station,1.32866,103.93785,25,21,34,0.017361
+Bedok 32,never had a station,1.32866,103.93785,25,22,24,0.030119
+Bedok 32,never had a station,1.32866,103.93785,25,23,39,-0.001575
+Bedok 32,never had a station,1.32866,103.93785,25,24,28,0.014607
+Bedok 32,never had a station,1.32866,103.93785,25,25,30,-0.016745
+Bedok 32,never had a station,1.32866,103.93785,25,26,28,0.015687
+Bedok 32,never had a station,1.32866,103.93785,25,27,43,-0.018822
+Bedok 32,never had a station,1.32866,103.93785,25,28,19,-0.009207
+Bedok 32,never had a station,1.32866,103.93785,25,29,38,0.008179
+Bedok 32,never had a station,1.32866,103.93785,25,30,40,0.01463
+Bedok 32,never had a station,1.32866,103.93785,25,31,34,0.006041
+Bedok 32,never had a station,1.32866,103.93785,25,32,29,0.000237
+Bedok 32,never had a station,1.32866,103.93785,25,33,50,-0.011048
+Bedok 32,never had a station,1.32866,103.93785,25,34,37,0.015439
+Bedok 32,never had a station,1.32866,103.93785,25,35,42,-0.01172
+Bedok 32,never had a station,1.32866,103.93785,25,36,35,0.001204
+Bedok 32,never had a station,1.32866,103.93785,25,37,38,0.02973
+Bedok 32,never had a station,1.32866,103.93785,25,38,30,0.045326
+Bedok 32,never had a station,1.32866,103.93785,25,39,33,0.025086
+Bedok 32,never had a station,1.32866,103.93785,25,40,30,0.048462
+Bedok 32,never had a station,1.32866,103.93785,25,41,37,0.023518
+Yishun 33,never had a station,1.43173,103.82783,22,0,62,0.010962
+Yishun 33,never had a station,1.43173,103.82783,22,1,55,-0.004659
+Yishun 33,never had a station,1.43173,103.82783,22,2,43,0.000424
+Yishun 33,never had a station,1.43173,103.82783,22,3,65,-0.03658
+Yishun 33,never had a station,1.43173,103.82783,22,4,45,-0.044136
+Yishun 33,never had a station,1.43173,103.82783,22,5,48,-0.043963
+Yishun 33,never had a station,1.43173,103.82783,22,6,46,-0.03437
+Yishun 33,never had a station,1.43173,103.82783,22,7,54,-0.008999
+Yishun 33,never had a station,1.43173,103.82783,22,8,70,-0.011551
+Yishun 33,never had a station,1.43173,103.82783,22,9,74,0.004114
+Yishun 33,never had a station,1.43173,103.82783,22,10,48,0.005438
+Yishun 33,never had a station,1.43173,103.82783,22,11,44,0.014763
+Yishun 33,never had a station,1.43173,103.82783,22,12,49,0.018149
+Yishun 33,never had a station,1.43173,103.82783,22,13,43,0.016228
+Yishun 33,never had a station,1.43173,103.82783,22,14,40,0.02672
+Yishun 33,never had a station,1.43173,103.82783,22,15,29,0.026659
+Yishun 33,never had a station,1.43173,103.82783,22,16,36,0.01971
+Yishun 33,never had a station,1.43173,103.82783,22,17,44,-0.001679
+Yishun 33,never had a station,1.43173,103.82783,22,18,27,0.008985
+Yishun 33,never had a station,1.43173,103.82783,22,19,34,0.011988
+Yishun 33,never had a station,1.43173,103.82783,22,20,37,0.015892
+Yishun 33,never had a station,1.43173,103.82783,22,21,31,-0.001461
+Yishun 33,never had a station,1.43173,103.82783,22,22,23,-0.012958
+Yishun 33,never had a station,1.43173,103.82783,22,23,36,-0.026851
+Yishun 33,never had a station,1.43173,103.82783,22,24,36,-0.040819
+Yishun 33,never had a station,1.43173,103.82783,22,25,43,-0.059615
+Yishun 33,never had a station,1.43173,103.82783,22,26,32,-0.014307
+Yishun 33,never had a station,1.43173,103.82783,22,27,39,-0.048121
+Yishun 33,never had a station,1.43173,103.82783,22,28,33,-0.030632
+Yishun 33,never had a station,1.43173,103.82783,22,29,23,-0.02467
+Yishun 33,never had a station,1.43173,103.82783,22,30,18,0.00947
+Yishun 33,never had a station,1.43173,103.82783,22,31,29,0.010504
+Yishun 33,never had a station,1.43173,103.82783,22,32,29,0.067436
+Yishun 33,never had a station,1.43173,103.82783,22,33,43,0.03805
+Yishun 33,never had a station,1.43173,103.82783,22,34,36,0.048847
+Yishun 33,never had a station,1.43173,103.82783,22,35,32,0.027891
+Yishun 33,never had a station,1.43173,103.82783,22,36,27,0.069125
+Yishun 33,never had a station,1.43173,103.82783,22,37,27,0.035989
+Yishun 33,never had a station,1.43173,103.82783,22,38,34,0.028865
+Yishun 33,never had a station,1.43173,103.82783,22,39,17,0.00698
+Yishun 33,never had a station,1.43173,103.82783,22,40,24,0.033694
+Yishun 33,never had a station,1.43173,103.82783,22,41,27,0.006701
+Woodlands 34,never had a station,1.44714,103.79813,21,0,34,0.063003
+Woodlands 34,never had a station,1.44714,103.79813,21,1,28,0.049495
+Woodlands 34,never had a station,1.44714,103.79813,21,2,32,0.037226
+Woodlands 34,never had a station,1.44714,103.79813,21,3,50,-0.007339
+Woodlands 34,never had a station,1.44714,103.79813,21,4,40,-0.00532
+Woodlands 34,never had a station,1.44714,103.79813,21,5,47,-0.013143
+Woodlands 34,never had a station,1.44714,103.79813,21,6,28,-0.002472
+Woodlands 34,never had a station,1.44714,103.79813,21,7,46,-0.000834
+Woodlands 34,never had a station,1.44714,103.79813,21,8,40,0.005113
+Woodlands 34,never had a station,1.44714,103.79813,21,9,62,-0.000391
+Woodlands 34,never had a station,1.44714,103.79813,21,10,29,0.002052
+Woodlands 34,never had a station,1.44714,103.79813,21,11,33,0.00788
+Woodlands 34,never had a station,1.44714,103.79813,21,12,32,-0.002851
+Woodlands 34,never had a station,1.44714,103.79813,21,13,35,0.009511
+Woodlands 34,never had a station,1.44714,103.79813,21,14,17,0.015834
+Woodlands 34,never had a station,1.44714,103.79813,21,15,19,0.011384
+Woodlands 34,never had a station,1.44714,103.79813,21,16,17,0.020834
+Woodlands 34,never had a station,1.44714,103.79813,21,17,10,0.01846
+Woodlands 34,never had a station,1.44714,103.79813,21,18,18,-0.008866
+Woodlands 34,never had a station,1.44714,103.79813,21,19,13,0.004663
+Woodlands 34,never had a station,1.44714,103.79813,21,20,13,-0.027204
+Woodlands 34,never had a station,1.44714,103.79813,21,21,15,-0.021462
+Woodlands 34,never had a station,1.44714,103.79813,21,22,15,-0.024172
+Woodlands 34,never had a station,1.44714,103.79813,21,23,23,-0.063168
+Woodlands 34,never had a station,1.44714,103.79813,21,24,19,-0.08167
+Woodlands 34,never had a station,1.44714,103.79813,21,25,27,-0.078353
+Woodlands 34,never had a station,1.44714,103.79813,21,26,69,-0.043189
+Woodlands 34,never had a station,1.44714,103.79813,21,27,95,-0.032785
+Woodlands 34,never had a station,1.44714,103.79813,21,28,50,-0.035828
+Woodlands 34,never had a station,1.44714,103.79813,21,29,63,-0.021245
+Woodlands 34,never had a station,1.44714,103.79813,21,30,33,0.003764
+Woodlands 34,never had a station,1.44714,103.79813,21,31,42,0.021249
+Woodlands 34,never had a station,1.44714,103.79813,21,32,40,0.029904
+Woodlands 34,never had a station,1.44714,103.79813,21,33,47,0.020617
+Woodlands 34,never had a station,1.44714,103.79813,21,34,39,0.018498
+Woodlands 34,never had a station,1.44714,103.79813,21,35,44,0.017823
+Woodlands 34,never had a station,1.44714,103.79813,21,36,35,0.018111
+Woodlands 34,never had a station,1.44714,103.79813,21,37,47,0.023351
+Woodlands 34,never had a station,1.44714,103.79813,21,38,49,0.026588
+Woodlands 34,never had a station,1.44714,103.79813,21,39,34,0.032028
+Woodlands 34,never had a station,1.44714,103.79813,21,40,33,0.034653
+Woodlands 34,never had a station,1.44714,103.79813,21,41,33,0.010538
+Jurong East 35,never had a station,1.35099,103.7279,33,0,49,-0.000503
+Jurong East 35,never had a station,1.35099,103.7279,33,1,42,0.014826
+Jurong East 35,never had a station,1.35099,103.7279,33,2,35,0.008288
+Jurong East 35,never had a station,1.35099,103.7279,33,3,40,-7.3e-05
+Jurong East 35,never had a station,1.35099,103.7279,33,4,55,-0.005353
+Jurong East 35,never had a station,1.35099,103.7279,33,5,46,0.013144
+Jurong East 35,never had a station,1.35099,103.7279,33,6,45,0.019925
+Jurong East 35,never had a station,1.35099,103.7279,33,7,50,0.036844
+Jurong East 35,never had a station,1.35099,103.7279,33,8,50,0.016752
+Jurong East 35,never had a station,1.35099,103.7279,33,9,51,0.033867
+Jurong East 35,never had a station,1.35099,103.7279,33,10,35,0.007268
+Jurong East 35,never had a station,1.35099,103.7279,33,11,32,0.015278
+Jurong East 35,never had a station,1.35099,103.7279,33,12,36,0.023904
+Jurong East 35,never had a station,1.35099,103.7279,33,13,39,0.024701
+Jurong East 35,never had a station,1.35099,103.7279,33,14,34,0.012035
+Jurong East 35,never had a station,1.35099,103.7279,33,15,27,0.01708
+Jurong East 35,never had a station,1.35099,103.7279,33,16,28,0.017802
+Jurong East 35,never had a station,1.35099,103.7279,33,17,25,0.030663
+Jurong East 35,never had a station,1.35099,103.7279,33,18,38,0.010901
+Jurong East 35,never had a station,1.35099,103.7279,33,19,39,0.033586
+Jurong East 35,never had a station,1.35099,103.7279,33,20,18,0.022339
+Jurong East 35,never had a station,1.35099,103.7279,33,21,26,0.028047
+Jurong East 35,never had a station,1.35099,103.7279,33,22,32,-0.009629
+Jurong East 35,never had a station,1.35099,103.7279,33,23,21,-0.005065
+Jurong East 35,never had a station,1.35099,103.7279,33,24,26,-0.005876
+Jurong East 35,never had a station,1.35099,103.7279,33,25,44,-0.058618
+Jurong East 35,never had a station,1.35099,103.7279,33,26,41,-0.04246
+Jurong East 35,never had a station,1.35099,103.7279,33,27,29,-0.016791
+Jurong East 35,never had a station,1.35099,103.7279,33,28,20,-0.035964
+Jurong East 35,never had a station,1.35099,103.7279,33,29,35,-0.026584
+Jurong East 35,never had a station,1.35099,103.7279,33,30,38,-0.005036
+Jurong East 35,never had a station,1.35099,103.7279,33,31,29,0.00753
+Jurong East 35,never had a station,1.35099,103.7279,33,32,33,-0.006412
+Jurong East 35,never had a station,1.35099,103.7279,33,33,32,-0.00379
+Jurong East 35,never had a station,1.35099,103.7279,33,34,23,-0.015593
+Jurong East 35,never had a station,1.35099,103.7279,33,35,29,-0.015963
+Jurong East 35,never had a station,1.35099,103.7279,33,36,38,-0.024901
+Jurong East 35,never had a station,1.35099,103.7279,33,37,36,-0.031274
+Jurong East 35,never had a station,1.35099,103.7279,33,38,32,-0.030517
+Jurong East 35,never had a station,1.35099,103.7279,33,39,30,-0.027621
+Jurong East 35,never had a station,1.35099,103.7279,33,40,33,-0.021996
+Jurong East 35,never had a station,1.35099,103.7279,33,41,29,-0.044909
+Bishan 36,never had a station,1.34294,103.85579,28,0,40,0.002443
+Bishan 36,never had a station,1.34294,103.85579,28,1,45,0.027137
+Bishan 36,never had a station,1.34294,103.85579,28,2,37,0.022552
+Bishan 36,never had a station,1.34294,103.85579,28,3,33,0.078006
+Bishan 36,never had a station,1.34294,103.85579,28,4,49,0.048187
+Bishan 36,never had a station,1.34294,103.85579,28,5,45,0.01348
+Bishan 36,never had a station,1.34294,103.85579,28,6,37,0.035903
+Bishan 36,never had a station,1.34294,103.85579,28,7,59,0.010314
+Bishan 36,never had a station,1.34294,103.85579,28,8,41,0.009437
+Bishan 36,never had a station,1.34294,103.85579,28,9,55,-0.002103
+Bishan 36,never had a station,1.34294,103.85579,28,10,35,-0.015859
+Bishan 36,never had a station,1.34294,103.85579,28,11,23,-0.027574
+Bishan 36,never had a station,1.34294,103.85579,28,12,46,-0.017389
+Bishan 36,never had a station,1.34294,103.85579,28,13,39,-0.010804
+Bishan 36,never had a station,1.34294,103.85579,28,14,26,-0.01459
+Bishan 36,never had a station,1.34294,103.85579,28,15,22,-0.007609
+Bishan 36,never had a station,1.34294,103.85579,28,16,18,-0.023587
+Bishan 36,never had a station,1.34294,103.85579,28,17,28,-0.003036
+Bishan 36,never had a station,1.34294,103.85579,28,18,17,-0.011488
+Bishan 36,never had a station,1.34294,103.85579,28,19,25,-0.022433
+Bishan 36,never had a station,1.34294,103.85579,28,20,23,-0.009204
+Bishan 36,never had a station,1.34294,103.85579,28,21,26,-0.010825
+Bishan 36,never had a station,1.34294,103.85579,28,22,21,-0.008816
+Bishan 36,never had a station,1.34294,103.85579,28,23,41,-0.012918
+Bishan 36,never had a station,1.34294,103.85579,28,24,30,0.012428
+Bishan 36,never had a station,1.34294,103.85579,28,25,25,-0.049094
+Bishan 36,never had a station,1.34294,103.85579,28,26,31,-0.036425
+Bishan 36,never had a station,1.34294,103.85579,28,27,32,-0.045526
+Bishan 36,never had a station,1.34294,103.85579,28,28,23,-0.008366
+Bishan 36,never had a station,1.34294,103.85579,28,29,42,-0.014183
+Bishan 36,never had a station,1.34294,103.85579,28,30,33,-0.020247
+Bishan 36,never had a station,1.34294,103.85579,28,31,30,-0.042311
+Bishan 36,never had a station,1.34294,103.85579,28,32,22,-0.014354
+Bishan 36,never had a station,1.34294,103.85579,28,33,33,0.010017
+Bishan 36,never had a station,1.34294,103.85579,28,34,18,-0.019727
+Bishan 36,never had a station,1.34294,103.85579,28,35,27,0.006048
+Bishan 36,never had a station,1.34294,103.85579,28,36,38,0.016685
+Bishan 36,never had a station,1.34294,103.85579,28,37,35,0.014349
+Bishan 36,never had a station,1.34294,103.85579,28,38,37,0.016508
+Bishan 36,never had a station,1.34294,103.85579,28,39,30,0.006866
+Bishan 36,never had a station,1.34294,103.85579,28,40,22,0.016595
+Bishan 36,never had a station,1.34294,103.85579,28,41,34,-0.013164
+Bukit Merah 37,never had a station,1.28194,103.80954,21,0,36,-0.019389
+Bukit Merah 37,never had a station,1.28194,103.80954,21,1,20,0.006662
+Bukit Merah 37,never had a station,1.28194,103.80954,21,2,33,-0.008439
+Bukit Merah 37,never had a station,1.28194,103.80954,21,3,38,0.070134
+Bukit Merah 37,never had a station,1.28194,103.80954,21,4,29,0.080639
+Bukit Merah 37,never had a station,1.28194,103.80954,21,5,25,0.03523
+Bukit Merah 37,never had a station,1.28194,103.80954,21,6,15,0.017734
+Bukit Merah 37,never had a station,1.28194,103.80954,21,7,41,0.016977
+Bukit Merah 37,never had a station,1.28194,103.80954,21,8,39,0.02576
+Bukit Merah 37,never had a station,1.28194,103.80954,21,9,39,0.019621
+Bukit Merah 37,never had a station,1.28194,103.80954,21,10,35,0.009982
+Bukit Merah 37,never had a station,1.28194,103.80954,21,11,27,-0.003351
+Bukit Merah 37,never had a station,1.28194,103.80954,21,12,30,-0.01825
+Bukit Merah 37,never had a station,1.28194,103.80954,21,13,30,-0.015047
+Bukit Merah 37,never had a station,1.28194,103.80954,21,14,19,0.002824
+Bukit Merah 37,never had a station,1.28194,103.80954,21,15,14,0.024783
+Bukit Merah 37,never had a station,1.28194,103.80954,21,16,19,0.0239
+Bukit Merah 37,never had a station,1.28194,103.80954,21,17,15,0.025706
+Bukit Merah 37,never had a station,1.28194,103.80954,21,18,14,0.041568
+Bukit Merah 37,never had a station,1.28194,103.80954,21,19,21,0.059336
+Bukit Merah 37,never had a station,1.28194,103.80954,21,20,25,0.033097
+Bukit Merah 37,never had a station,1.28194,103.80954,21,21,23,0.021733
+Bukit Merah 37,never had a station,1.28194,103.80954,21,22,20,0.046427
+Bukit Merah 37,never had a station,1.28194,103.80954,21,23,22,0.035462
+Bukit Merah 37,never had a station,1.28194,103.80954,21,24,18,0.051446
+Bukit Merah 37,never had a station,1.28194,103.80954,21,25,21,0.059866
+Bukit Merah 37,never had a station,1.28194,103.80954,21,26,26,0.032134
+Bukit Merah 37,never had a station,1.28194,103.80954,21,27,19,0.025134
+Bukit Merah 37,never had a station,1.28194,103.80954,21,28,18,-0.005841
+Bukit Merah 37,never had a station,1.28194,103.80954,21,29,21,0.016887
+Bukit Merah 37,never had a station,1.28194,103.80954,21,30,21,-0.00641
+Bukit Merah 37,never had a station,1.28194,103.80954,21,31,28,-0.036781
+Bukit Merah 37,never had a station,1.28194,103.80954,21,32,48,-0.014091
+Bukit Merah 37,never had a station,1.28194,103.80954,21,33,26,-0.032883
+Bukit Merah 37,never had a station,1.28194,103.80954,21,34,40,-0.021062
+Bukit Merah 37,never had a station,1.28194,103.80954,21,35,44,-0.021773
+Bukit Merah 37,never had a station,1.28194,103.80954,21,36,42,-0.036903
+Bukit Merah 37,never had a station,1.28194,103.80954,21,37,33,-0.043195
+Bukit Merah 37,never had a station,1.28194,103.80954,21,38,43,-0.066561
+Bukit Merah 37,never had a station,1.28194,103.80954,21,39,35,-0.062643
+Bukit Merah 37,never had a station,1.28194,103.80954,21,40,39,-0.057999
+Bukit Merah 37,never had a station,1.28194,103.80954,21,41,38,-0.055128
+Sembawang 38,always had a station,1.45025,103.81851,136,0,375,0.028635
+Sembawang 38,always had a station,1.45025,103.81851,136,1,291,0.032626
+Sembawang 38,always had a station,1.45025,103.81851,136,2,276,0.024258
+Sembawang 38,always had a station,1.45025,103.81851,136,3,272,0.004235
+Sembawang 38,always had a station,1.45025,103.81851,136,4,242,0.01566
+Sembawang 38,always had a station,1.45025,103.81851,136,5,294,0.021475
+Sembawang 38,always had a station,1.45025,103.81851,136,6,278,0.027941
+Sembawang 38,always had a station,1.45025,103.81851,136,7,430,0.019049
+Sembawang 38,always had a station,1.45025,103.81851,136,8,329,0.024623
+Sembawang 38,always had a station,1.45025,103.81851,136,9,272,0.017932
+Sembawang 38,always had a station,1.45025,103.81851,136,10,231,0.008065
+Sembawang 38,always had a station,1.45025,103.81851,136,11,186,0.003609
+Sembawang 38,always had a station,1.45025,103.81851,136,12,184,0.007138
+Sembawang 38,always had a station,1.45025,103.81851,136,13,239,-0.003571
+Sembawang 38,always had a station,1.45025,103.81851,136,14,150,0.003665
+Sembawang 38,always had a station,1.45025,103.81851,136,15,122,0.006063
+Sembawang 38,always had a station,1.45025,103.81851,136,16,117,-0.001411
+Sembawang 38,always had a station,1.45025,103.81851,136,17,149,-0.007945
+Sembawang 38,always had a station,1.45025,103.81851,136,18,163,-0.018755
+Sembawang 38,always had a station,1.45025,103.81851,136,19,198,-0.017927
+Sembawang 38,always had a station,1.45025,103.81851,136,20,186,-0.020317
+Sembawang 38,always had a station,1.45025,103.81851,136,21,203,-0.029924
+Sembawang 38,always had a station,1.45025,103.81851,136,22,190,-0.034946
+Sembawang 38,always had a station,1.45025,103.81851,136,23,186,-0.034309
+Sembawang 38,always had a station,1.45025,103.81851,136,24,176,-0.053204
+Sembawang 38,always had a station,1.45025,103.81851,136,25,263,-0.050222
+Sembawang 38,always had a station,1.45025,103.81851,136,26,176,-0.06019
+Sembawang 38,always had a station,1.45025,103.81851,136,27,181,-0.046461
+Sembawang 38,always had a station,1.45025,103.81851,136,28,109,-0.037181
+Sembawang 38,always had a station,1.45025,103.81851,136,29,171,-0.036899
+Sembawang 38,always had a station,1.45025,103.81851,136,30,138,0.000899
+Sembawang 38,always had a station,1.45025,103.81851,136,31,190,0.006862
+Sembawang 38,always had a station,1.45025,103.81851,136,32,159,0.012298
+Sembawang 38,always had a station,1.45025,103.81851,136,33,161,0.009468
+Sembawang 38,always had a station,1.45025,103.81851,136,34,153,0.004683
+Sembawang 38,always had a station,1.45025,103.81851,136,35,162,0.003701
+Sembawang 38,always had a station,1.45025,103.81851,136,36,163,0.008507
+Sembawang 38,always had a station,1.45025,103.81851,136,37,165,0.017211
+Sembawang 38,always had a station,1.45025,103.81851,136,38,163,0.007159
+Sembawang 38,always had a station,1.45025,103.81851,136,39,168,0.003045
+Sembawang 38,always had a station,1.45025,103.81851,136,40,144,0.00121
+Sembawang 38,always had a station,1.45025,103.81851,136,41,166,-0.005651
+Punggol 39,always had a station,1.40029,103.90005,126,0,85,0.023786
+Punggol 39,always had a station,1.40029,103.90005,126,1,54,0.014851
+Punggol 39,always had a station,1.40029,103.90005,126,2,70,0.00881
+Punggol 39,always had a station,1.40029,103.90005,126,3,109,-0.012541
+Punggol 39,always had a station,1.40029,103.90005,126,4,75,0.02367
+Punggol 39,always had a station,1.40029,103.90005,126,5,110,-0.001479
+Punggol 39,always had a station,1.40029,103.90005,126,6,92,0.0159
+Punggol 39,always had a station,1.40029,103.90005,126,7,155,0.006575
+Punggol 39,always had a station,1.40029,103.90005,126,8,112,0.020369
+Punggol 39,always had a station,1.40029,103.90005,126,9,113,0.025871
+Punggol 39,always had a station,1.40029,103.90005,126,10,126,0.04415
+Punggol 39,always had a station,1.40029,103.90005,126,11,93,0.042903
+Punggol 39,always had a station,1.40029,103.90005,126,12,106,0.042583
+Punggol 39,always had a station,1.40029,103.90005,126,13,118,0.034863
+Punggol 39,always had a station,1.40029,103.90005,126,14,66,0.044162
+Punggol 39,always had a station,1.40029,103.90005,126,15,55,0.039665
+Punggol 39,always had a station,1.40029,103.90005,126,16,38,0.021884
+Punggol 39,always had a station,1.40029,103.90005,126,17,58,0.013692
+Punggol 39,always had a station,1.40029,103.90005,126,18,72,0.005623
+Punggol 39,always had a station,1.40029,103.90005,126,19,73,-0.018718
+Punggol 39,always had a station,1.40029,103.90005,126,20,69,-0.014041
+Punggol 39,always had a station,1.40029,103.90005,126,21,133,-0.014457
+Punggol 39,always had a station,1.40029,103.90005,126,22,200,-0.014099
+Punggol 39,always had a station,1.40029,103.90005,126,23,270,-0.013704
+Punggol 39,always had a station,1.40029,103.90005,126,24,304,-0.021398
+Punggol 39,always had a station,1.40029,103.90005,126,25,376,0.012087
+Punggol 39,always had a station,1.40029,103.90005,126,26,271,0.011252
+Punggol 39,always had a station,1.40029,103.90005,126,27,252,0.005165
+Punggol 39,always had a station,1.40029,103.90005,126,28,163,-0.013191
+Punggol 39,always had a station,1.40029,103.90005,126,29,309,-0.025179
+Punggol 39,always had a station,1.40029,103.90005,126,30,269,-0.029178
+Punggol 39,always had a station,1.40029,103.90005,126,31,357,-0.025407
+Punggol 39,always had a station,1.40029,103.90005,126,32,319,-0.016015
+Punggol 39,always had a station,1.40029,103.90005,126,33,289,-0.011379
+Punggol 39,always had a station,1.40029,103.90005,126,34,297,-0.006994
+Punggol 39,always had a station,1.40029,103.90005,126,35,249,-0.000196
+Punggol 39,always had a station,1.40029,103.90005,126,36,271,0.004941
+Punggol 39,always had a station,1.40029,103.90005,126,37,271,0.00533
+Punggol 39,always had a station,1.40029,103.90005,126,38,215,0.00744
+Punggol 39,always had a station,1.40029,103.90005,126,39,203,0.012439
+Punggol 39,always had a station,1.40029,103.90005,126,40,207,0.002098
+Punggol 39,always had a station,1.40029,103.90005,126,41,185,0.009394
+Woodlands 40,always had a station,1.43955,103.80074,124,0,245,0.033741
+Woodlands 40,always had a station,1.43955,103.80074,124,1,253,0.019605
+Woodlands 40,always had a station,1.43955,103.80074,124,2,207,0.016096
+Woodlands 40,always had a station,1.43955,103.80074,124,3,241,-0.01365
+Woodlands 40,always had a station,1.43955,103.80074,124,4,217,-0.014731
+Woodlands 40,always had a station,1.43955,103.80074,124,5,219,-0.011983
+Woodlands 40,always had a station,1.43955,103.80074,124,6,227,0.001088
+Woodlands 40,always had a station,1.43955,103.80074,124,7,259,-0.005659
+Woodlands 40,always had a station,1.43955,103.80074,124,8,284,0.002482
+Woodlands 40,always had a station,1.43955,103.80074,124,9,288,-0.010309
+Woodlands 40,always had a station,1.43955,103.80074,124,10,190,-0.009415
+Woodlands 40,always had a station,1.43955,103.80074,124,11,153,-0.006377
+Woodlands 40,always had a station,1.43955,103.80074,124,12,170,-0.010008
+Woodlands 40,always had a station,1.43955,103.80074,124,13,205,-0.010967
+Woodlands 40,always had a station,1.43955,103.80074,124,14,126,-0.001646
+Woodlands 40,always had a station,1.43955,103.80074,124,15,131,-0.003549
+Woodlands 40,always had a station,1.43955,103.80074,124,16,88,-0.004669
+Woodlands 40,always had a station,1.43955,103.80074,124,17,136,-0.012183
+Woodlands 40,always had a station,1.43955,103.80074,124,18,97,-0.005344
+Woodlands 40,always had a station,1.43955,103.80074,124,19,149,-0.00144
+Woodlands 40,always had a station,1.43955,103.80074,124,20,140,-0.0095
+Woodlands 40,always had a station,1.43955,103.80074,124,21,134,-0.01053
+Woodlands 40,always had a station,1.43955,103.80074,124,22,121,-0.01885
+Woodlands 40,always had a station,1.43955,103.80074,124,23,162,-0.030242
+Woodlands 40,always had a station,1.43955,103.80074,124,24,116,-0.052392
+Woodlands 40,always had a station,1.43955,103.80074,124,25,164,-0.05095
+Woodlands 40,always had a station,1.43955,103.80074,124,26,144,-0.045377
+Woodlands 40,always had a station,1.43955,103.80074,124,27,126,-0.034242
+Woodlands 40,always had a station,1.43955,103.80074,124,28,108,-0.033067
+Woodlands 40,always had a station,1.43955,103.80074,124,29,92,-0.014134
+Woodlands 40,always had a station,1.43955,103.80074,124,30,111,0.006452
+Woodlands 40,always had a station,1.43955,103.80074,124,31,135,0.024113
+Woodlands 40,always had a station,1.43955,103.80074,124,32,136,0.021013
+Woodlands 40,always had a station,1.43955,103.80074,124,33,200,0.021071
+Woodlands 40,always had a station,1.43955,103.80074,124,34,255,0.022723
+Woodlands 40,always had a station,1.43955,103.80074,124,35,196,0.026209
+Woodlands 40,always had a station,1.43955,103.80074,124,36,177,0.032765
+Woodlands 40,always had a station,1.43955,103.80074,124,37,176,0.033272
+Woodlands 40,always had a station,1.43955,103.80074,124,38,180,0.025668
+Woodlands 40,always had a station,1.43955,103.80074,124,39,152,0.019639
+Woodlands 40,always had a station,1.43955,103.80074,124,40,177,0.016674
+Woodlands 40,always had a station,1.43955,103.80074,124,41,153,0.013791
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,0,182,0.049386
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,1,173,0.046142
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,2,237,0.03826
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,3,255,0.026884
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,4,232,0.043112
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,5,262,0.030959
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,6,213,0.044721
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,7,372,0.036218
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,8,309,0.051292
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,9,238,0.037519
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,10,162,0.036478
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,11,132,0.037778
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,12,187,0.030788
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,13,165,0.027018
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,14,123,0.029707
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,15,86,0.020842
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,16,65,0.012778
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,17,88,0.005502
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,18,108,-0.011732
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,19,154,-0.034714
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,20,154,-0.037499
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,21,135,-0.042964
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,22,140,-0.050594
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,23,122,-0.052677
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,24,135,-0.074044
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,25,176,-0.072707
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,26,155,-0.089834
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,27,140,-0.059796
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,28,102,-0.04752
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,29,123,-0.053131
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,30,113,-0.019745
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,31,134,-0.004055
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,32,140,-0.002032
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,33,136,-0.011834
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,34,114,-0.014862
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,35,133,-0.031091
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,36,136,-0.030467
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,37,143,-0.033995
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,38,139,-0.036472
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,39,125,-0.031365
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,40,108,-0.037767
+Choa Chu Kang 41,always had a station,1.40047,103.74779,117,41,135,-0.04383
+Yishun 42,always had a station,1.41823,103.83608,160,0,203,0.002951
+Yishun 42,always had a station,1.41823,103.83608,160,1,198,0.009907
+Yishun 42,always had a station,1.41823,103.83608,160,2,181,0.003265
+Yishun 42,always had a station,1.41823,103.83608,160,3,194,-0.015
+Yishun 42,always had a station,1.41823,103.83608,160,4,186,-0.024432
+Yishun 42,always had a station,1.41823,103.83608,160,5,206,-0.00814
+Yishun 42,always had a station,1.41823,103.83608,160,6,176,0.00645
+Yishun 42,always had a station,1.41823,103.83608,160,7,198,0.020674
+Yishun 42,always had a station,1.41823,103.83608,160,8,260,0.017678
+Yishun 42,always had a station,1.41823,103.83608,160,9,208,0.02164
+Yishun 42,always had a station,1.41823,103.83608,160,10,173,0.013144
+Yishun 42,always had a station,1.41823,103.83608,160,11,173,0.017993
+Yishun 42,always had a station,1.41823,103.83608,160,12,180,0.022284
+Yishun 42,always had a station,1.41823,103.83608,160,13,142,0.017722
+Yishun 42,always had a station,1.41823,103.83608,160,14,116,0.016935
+Yishun 42,always had a station,1.41823,103.83608,160,15,114,0.017637
+Yishun 42,always had a station,1.41823,103.83608,160,16,122,-0.007109
+Yishun 42,always had a station,1.41823,103.83608,160,17,132,-0.021706
+Yishun 42,always had a station,1.41823,103.83608,160,18,131,-0.024106
+Yishun 42,always had a station,1.41823,103.83608,160,19,117,-0.01191
+Yishun 42,always had a station,1.41823,103.83608,160,20,118,-0.014438
+Yishun 42,always had a station,1.41823,103.83608,160,21,116,-0.027336
+Yishun 42,always had a station,1.41823,103.83608,160,22,156,-0.041193
+Yishun 42,always had a station,1.41823,103.83608,160,23,138,-0.042927
+Yishun 42,always had a station,1.41823,103.83608,160,24,111,-0.04578
+Yishun 42,always had a station,1.41823,103.83608,160,25,144,-0.04679
+Yishun 42,always had a station,1.41823,103.83608,160,26,112,-0.053436
+Yishun 42,always had a station,1.41823,103.83608,160,27,146,-0.044489
+Yishun 42,always had a station,1.41823,103.83608,160,28,118,-0.03532
+Yishun 42,always had a station,1.41823,103.83608,160,29,129,-0.023081
+Yishun 42,always had a station,1.41823,103.83608,160,30,116,0.002749
+Yishun 42,always had a station,1.41823,103.83608,160,31,179,0.016044
+Yishun 42,always had a station,1.41823,103.83608,160,32,195,0.026018
+Yishun 42,always had a station,1.41823,103.83608,160,33,206,0.014617
+Yishun 42,always had a station,1.41823,103.83608,160,34,171,0.013444
+Yishun 42,always had a station,1.41823,103.83608,160,35,155,0.013696
+Yishun 42,always had a station,1.41823,103.83608,160,36,160,0.024815
+Yishun 42,always had a station,1.41823,103.83608,160,37,146,0.02505
+Yishun 42,always had a station,1.41823,103.83608,160,38,155,0.026793
+Yishun 42,always had a station,1.41823,103.83608,160,39,117,0.01616
+Yishun 42,always had a station,1.41823,103.83608,160,40,113,0.017577
+Yishun 42,always had a station,1.41823,103.83608,160,41,166,0.008213
+Bukit Batok 43,always had a station,1.36185,103.74883,108,0,146,0.022426
+Bukit Batok 43,always had a station,1.36185,103.74883,108,1,186,0.010661
+Bukit Batok 43,always had a station,1.36185,103.74883,108,2,169,0.01377
+Bukit Batok 43,always had a station,1.36185,103.74883,108,3,155,-0.005592
+Bukit Batok 43,always had a station,1.36185,103.74883,108,4,251,0.01178
+Bukit Batok 43,always had a station,1.36185,103.74883,108,5,202,0.022878
+Bukit Batok 43,always had a station,1.36185,103.74883,108,6,211,0.022649
+Bukit Batok 43,always had a station,1.36185,103.74883,108,7,281,0.020616
+Bukit Batok 43,always had a station,1.36185,103.74883,108,8,281,0.007953
+Bukit Batok 43,always had a station,1.36185,103.74883,108,9,248,0.016885
+Bukit Batok 43,always had a station,1.36185,103.74883,108,10,167,0.01381
+Bukit Batok 43,always had a station,1.36185,103.74883,108,11,149,0.015955
+Bukit Batok 43,always had a station,1.36185,103.74883,108,12,195,0.012736
+Bukit Batok 43,always had a station,1.36185,103.74883,108,13,186,0.01105
+Bukit Batok 43,always had a station,1.36185,103.74883,108,14,92,0.016647
+Bukit Batok 43,always had a station,1.36185,103.74883,108,15,88,0.020811
+Bukit Batok 43,always had a station,1.36185,103.74883,108,16,92,0.015076
+Bukit Batok 43,always had a station,1.36185,103.74883,108,17,98,-0.000378
+Bukit Batok 43,always had a station,1.36185,103.74883,108,18,119,0.003304
+Bukit Batok 43,always had a station,1.36185,103.74883,108,19,134,-0.002136
+Bukit Batok 43,always had a station,1.36185,103.74883,108,20,119,-0.014619
+Bukit Batok 43,always had a station,1.36185,103.74883,108,21,143,-0.015595
+Bukit Batok 43,always had a station,1.36185,103.74883,108,22,103,-0.019674
+Bukit Batok 43,always had a station,1.36185,103.74883,108,23,110,-0.018656
+Bukit Batok 43,always had a station,1.36185,103.74883,108,24,123,-0.022207
+Bukit Batok 43,always had a station,1.36185,103.74883,108,25,148,-0.03945
+Bukit Batok 43,always had a station,1.36185,103.74883,108,26,142,-0.043644
+Bukit Batok 43,always had a station,1.36185,103.74883,108,27,113,-0.039653
+Bukit Batok 43,always had a station,1.36185,103.74883,108,28,87,-0.029245
+Bukit Batok 43,always had a station,1.36185,103.74883,108,29,119,-0.016024
+Bukit Batok 43,always had a station,1.36185,103.74883,108,30,89,7.4e-05
+Bukit Batok 43,always had a station,1.36185,103.74883,108,31,107,0.007875
+Bukit Batok 43,always had a station,1.36185,103.74883,108,32,97,0.004489
+Bukit Batok 43,always had a station,1.36185,103.74883,108,33,107,0.010545
+Bukit Batok 43,always had a station,1.36185,103.74883,108,34,116,-0.005747
+Bukit Batok 43,always had a station,1.36185,103.74883,108,35,118,0.002895
+Bukit Batok 43,always had a station,1.36185,103.74883,108,36,123,-0.007083
+Bukit Batok 43,always had a station,1.36185,103.74883,108,37,140,-0.020328
+Bukit Batok 43,always had a station,1.36185,103.74883,108,38,130,-0.007578
+Bukit Batok 43,always had a station,1.36185,103.74883,108,39,90,-0.016978
+Bukit Batok 43,always had a station,1.36185,103.74883,108,40,111,-0.038051
+Bukit Batok 43,always had a station,1.36185,103.74883,108,41,138,-0.037814
+Sengkang 44,always had a station,1.39314,103.88917,108,0,141,0.007244
+Sengkang 44,always had a station,1.39314,103.88917,108,1,162,0.014065
+Sengkang 44,always had a station,1.39314,103.88917,108,2,129,0.01762
+Sengkang 44,always had a station,1.39314,103.88917,108,3,153,0.018632
+Sengkang 44,always had a station,1.39314,103.88917,108,4,126,0.040705
+Sengkang 44,always had a station,1.39314,103.88917,108,5,163,0.013789
+Sengkang 44,always had a station,1.39314,103.88917,108,6,136,0.020024
+Sengkang 44,always had a station,1.39314,103.88917,108,7,208,0.016015
+Sengkang 44,always had a station,1.39314,103.88917,108,8,160,0.028082
+Sengkang 44,always had a station,1.39314,103.88917,108,9,160,0.024146
+Sengkang 44,always had a station,1.39314,103.88917,108,10,100,0.035422
+Sengkang 44,always had a station,1.39314,103.88917,108,11,122,0.029283
+Sengkang 44,always had a station,1.39314,103.88917,108,12,119,0.032885
+Sengkang 44,always had a station,1.39314,103.88917,108,13,119,0.030719
+Sengkang 44,always had a station,1.39314,103.88917,108,14,85,0.029545
+Sengkang 44,always had a station,1.39314,103.88917,108,15,41,0.028189
+Sengkang 44,always had a station,1.39314,103.88917,108,16,71,0.015673
+Sengkang 44,always had a station,1.39314,103.88917,108,17,71,-0.001362
+Sengkang 44,always had a station,1.39314,103.88917,108,18,81,-0.006877
+Sengkang 44,always had a station,1.39314,103.88917,108,19,89,-0.022492
+Sengkang 44,always had a station,1.39314,103.88917,108,20,99,-0.03174
+Sengkang 44,always had a station,1.39314,103.88917,108,21,94,-0.014908
+Sengkang 44,always had a station,1.39314,103.88917,108,22,80,-0.03203
+Sengkang 44,always had a station,1.39314,103.88917,108,23,98,-0.025793
+Sengkang 44,always had a station,1.39314,103.88917,108,24,90,-0.012689
+Sengkang 44,always had a station,1.39314,103.88917,108,25,106,-0.00751
+Sengkang 44,always had a station,1.39314,103.88917,108,26,135,-0.005722
+Sengkang 44,always had a station,1.39314,103.88917,108,27,210,-0.008233
+Sengkang 44,always had a station,1.39314,103.88917,108,28,155,-0.016134
+Sengkang 44,always had a station,1.39314,103.88917,108,29,237,-0.024769
+Sengkang 44,always had a station,1.39314,103.88917,108,30,232,-0.028216
+Sengkang 44,always had a station,1.39314,103.88917,108,31,226,-0.037606
+Sengkang 44,always had a station,1.39314,103.88917,108,32,170,-0.031192
+Sengkang 44,always had a station,1.39314,103.88917,108,33,158,-0.016015
+Sengkang 44,always had a station,1.39314,103.88917,108,34,132,-0.022254
+Sengkang 44,always had a station,1.39314,103.88917,108,35,181,-0.007878
+Sengkang 44,always had a station,1.39314,103.88917,108,36,172,-0.00816
+Sengkang 44,always had a station,1.39314,103.88917,108,37,194,-0.005207
+Sengkang 44,always had a station,1.39314,103.88917,108,38,202,0.00509
+Sengkang 44,always had a station,1.39314,103.88917,108,39,153,0.011967
+Sengkang 44,always had a station,1.39314,103.88917,108,40,128,0.006588
+Sengkang 44,always had a station,1.39314,103.88917,108,41,190,0.007255
+Clementi 45,always had a station,1.31517,103.76725,99,0,142,-0.00955
+Clementi 45,always had a station,1.31517,103.76725,99,1,179,0.004903
+Clementi 45,always had a station,1.31517,103.76725,99,2,159,0.015723
+Clementi 45,always had a station,1.31517,103.76725,99,3,155,0.035387
+Clementi 45,always had a station,1.31517,103.76725,99,4,138,0.031199
+Clementi 45,always had a station,1.31517,103.76725,99,5,144,0.022639
+Clementi 45,always had a station,1.31517,103.76725,99,6,164,0.006148
+Clementi 45,always had a station,1.31517,103.76725,99,7,198,0.003304
+Clementi 45,always had a station,1.31517,103.76725,99,8,165,0.013066
+Clementi 45,always had a station,1.31517,103.76725,99,9,180,0.002803
+Clementi 45,always had a station,1.31517,103.76725,99,10,97,0.00132
+Clementi 45,always had a station,1.31517,103.76725,99,11,99,-0.002306
+Clementi 45,always had a station,1.31517,103.76725,99,12,133,-0.005263
+Clementi 45,always had a station,1.31517,103.76725,99,13,109,-0.007822
+Clementi 45,always had a station,1.31517,103.76725,99,14,89,-0.001031
+Clementi 45,always had a station,1.31517,103.76725,99,15,78,0.000414
+Clementi 45,always had a station,1.31517,103.76725,99,16,91,0.001926
+Clementi 45,always had a station,1.31517,103.76725,99,17,97,-0.004284
+Clementi 45,always had a station,1.31517,103.76725,99,18,105,0.014707
+Clementi 45,always had a station,1.31517,103.76725,99,19,104,0.018991
+Clementi 45,always had a station,1.31517,103.76725,99,20,99,0.035525
+Clementi 45,always had a station,1.31517,103.76725,99,21,111,0.02909
+Clementi 45,always had a station,1.31517,103.76725,99,22,107,0.043722
+Clementi 45,always had a station,1.31517,103.76725,99,23,90,0.0472
+Clementi 45,always had a station,1.31517,103.76725,99,24,105,0.043749
+Clementi 45,always had a station,1.31517,103.76725,99,25,111,0.023933
+Clementi 45,always had a station,1.31517,103.76725,99,26,104,0.044892
+Clementi 45,always had a station,1.31517,103.76725,99,27,104,0.036376
+Clementi 45,always had a station,1.31517,103.76725,99,28,106,0.040335
+Clementi 45,always had a station,1.31517,103.76725,99,29,195,0.013172
+Clementi 45,always had a station,1.31517,103.76725,99,30,156,-0.002808
+Clementi 45,always had a station,1.31517,103.76725,99,31,196,-0.016377
+Clementi 45,always had a station,1.31517,103.76725,99,32,156,-0.027711
+Clementi 45,always had a station,1.31517,103.76725,99,33,137,-0.038713
+Clementi 45,always had a station,1.31517,103.76725,99,34,169,-0.039354
+Clementi 45,always had a station,1.31517,103.76725,99,35,121,-0.035359
+Clementi 45,always had a station,1.31517,103.76725,99,36,134,-0.049235
+Clementi 45,always had a station,1.31517,103.76725,99,37,141,-0.042339
+Clementi 45,always had a station,1.31517,103.76725,99,38,127,-0.050339
+Clementi 45,always had a station,1.31517,103.76725,99,39,148,-0.044266
+Clementi 45,always had a station,1.31517,103.76725,99,40,149,-0.033594
+Clementi 45,always had a station,1.31517,103.76725,99,41,136,-0.032787
+Woodlands 46,always had a station,1.43399,103.77799,123,0,125,-0.006987
+Woodlands 46,always had a station,1.43399,103.77799,123,1,133,-0.018747
+Woodlands 46,always had a station,1.43399,103.77799,123,2,133,-0.035261
+Woodlands 46,always had a station,1.43399,103.77799,123,3,178,-0.062375
+Woodlands 46,always had a station,1.43399,103.77799,123,4,126,-0.059779
+Woodlands 46,always had a station,1.43399,103.77799,123,5,125,-0.051159
+Woodlands 46,always had a station,1.43399,103.77799,123,6,149,-0.034043
+Woodlands 46,always had a station,1.43399,103.77799,123,7,143,-0.026619
+Woodlands 46,always had a station,1.43399,103.77799,123,8,179,-0.023298
+Woodlands 46,always had a station,1.43399,103.77799,123,9,202,-0.021636
+Woodlands 46,always had a station,1.43399,103.77799,123,10,133,-0.007215
+Woodlands 46,always had a station,1.43399,103.77799,123,11,137,-0.006078
+Woodlands 46,always had a station,1.43399,103.77799,123,12,170,0.011526
+Woodlands 46,always had a station,1.43399,103.77799,123,13,108,0.017652
+Woodlands 46,always had a station,1.43399,103.77799,123,14,111,0.016708
+Woodlands 46,always had a station,1.43399,103.77799,123,15,99,0.028373
+Woodlands 46,always had a station,1.43399,103.77799,123,16,98,0.020487
+Woodlands 46,always had a station,1.43399,103.77799,123,17,84,0.016882
+Woodlands 46,always had a station,1.43399,103.77799,123,18,71,0.006595
+Woodlands 46,always had a station,1.43399,103.77799,123,19,98,0.009522
+Woodlands 46,always had a station,1.43399,103.77799,123,20,82,0.006227
+Woodlands 46,always had a station,1.43399,103.77799,123,21,90,0.016352
+Woodlands 46,always had a station,1.43399,103.77799,123,22,80,0.016102
+Woodlands 46,always had a station,1.43399,103.77799,123,23,94,-0.000895
+Woodlands 46,always had a station,1.43399,103.77799,123,24,91,-0.014195
+Woodlands 46,always had a station,1.43399,103.77799,123,25,141,-0.011257
+Woodlands 46,always had a station,1.43399,103.77799,123,26,97,-0.034894
+Woodlands 46,always had a station,1.43399,103.77799,123,27,115,-0.028314
+Woodlands 46,always had a station,1.43399,103.77799,123,28,69,-0.019631
+Woodlands 46,always had a station,1.43399,103.77799,123,29,108,0.006965
+Woodlands 46,always had a station,1.43399,103.77799,123,30,94,0.019645
+Woodlands 46,always had a station,1.43399,103.77799,123,31,113,0.0327
+Woodlands 46,always had a station,1.43399,103.77799,123,32,102,0.027862
+Woodlands 46,always had a station,1.43399,103.77799,123,33,107,0.036822
+Woodlands 46,always had a station,1.43399,103.77799,123,34,119,0.019981
+Woodlands 46,always had a station,1.43399,103.77799,123,35,133,0.019818
+Woodlands 46,always had a station,1.43399,103.77799,123,36,206,0.028347
+Woodlands 46,always had a station,1.43399,103.77799,123,37,165,0.037691
+Woodlands 46,always had a station,1.43399,103.77799,123,38,125,0.039778
+Woodlands 46,always had a station,1.43399,103.77799,123,39,118,0.038908
+Woodlands 46,always had a station,1.43399,103.77799,123,40,142,0.029528
+Woodlands 46,always had a station,1.43399,103.77799,123,41,122,0.022339
+Bukit Batok 47,always had a station,1.34909,103.74605,103,0,152,0.060263
+Bukit Batok 47,always had a station,1.34909,103.74605,103,1,161,0.056075
+Bukit Batok 47,always had a station,1.34909,103.74605,103,2,127,0.051538
+Bukit Batok 47,always had a station,1.34909,103.74605,103,3,142,0.05359
+Bukit Batok 47,always had a station,1.34909,103.74605,103,4,138,0.081134
+Bukit Batok 47,always had a station,1.34909,103.74605,103,5,164,0.07845
+Bukit Batok 47,always had a station,1.34909,103.74605,103,6,136,0.065311
+Bukit Batok 47,always had a station,1.34909,103.74605,103,7,183,0.057261
+Bukit Batok 47,always had a station,1.34909,103.74605,103,8,163,0.045831
+Bukit Batok 47,always had a station,1.34909,103.74605,103,9,162,0.048484
+Bukit Batok 47,always had a station,1.34909,103.74605,103,10,119,0.021434
+Bukit Batok 47,always had a station,1.34909,103.74605,103,11,94,0.018043
+Bukit Batok 47,always had a station,1.34909,103.74605,103,12,101,0.010281
+Bukit Batok 47,always had a station,1.34909,103.74605,103,13,104,0.007486
+Bukit Batok 47,always had a station,1.34909,103.74605,103,14,71,0.010385
+Bukit Batok 47,always had a station,1.34909,103.74605,103,15,65,0.016335
+Bukit Batok 47,always had a station,1.34909,103.74605,103,16,72,0.004506
+Bukit Batok 47,always had a station,1.34909,103.74605,103,17,73,0.002293
+Bukit Batok 47,always had a station,1.34909,103.74605,103,18,93,0.005543
+Bukit Batok 47,always had a station,1.34909,103.74605,103,19,77,0.00561
+Bukit Batok 47,always had a station,1.34909,103.74605,103,20,87,0.005604
+Bukit Batok 47,always had a station,1.34909,103.74605,103,21,96,-0.000904
+Bukit Batok 47,always had a station,1.34909,103.74605,103,22,88,-0.019441
+Bukit Batok 47,always had a station,1.34909,103.74605,103,23,90,-0.015478
+Bukit Batok 47,always had a station,1.34909,103.74605,103,24,85,-0.026269
+Bukit Batok 47,always had a station,1.34909,103.74605,103,25,102,-0.056971
+Bukit Batok 47,always had a station,1.34909,103.74605,103,26,138,-0.05008
+Bukit Batok 47,always had a station,1.34909,103.74605,103,27,107,-0.049619
+Bukit Batok 47,always had a station,1.34909,103.74605,103,28,66,-0.045663
+Bukit Batok 47,always had a station,1.34909,103.74605,103,29,103,-0.04103
+Bukit Batok 47,always had a station,1.34909,103.74605,103,30,93,-0.029734
+Bukit Batok 47,always had a station,1.34909,103.74605,103,31,138,-0.020812
+Bukit Batok 47,always had a station,1.34909,103.74605,103,32,119,-0.026671
+Bukit Batok 47,always had a station,1.34909,103.74605,103,33,114,-0.034293
+Bukit Batok 47,always had a station,1.34909,103.74605,103,34,128,-0.027608
+Bukit Batok 47,always had a station,1.34909,103.74605,103,35,188,-0.035259
+Bukit Batok 47,always had a station,1.34909,103.74605,103,36,162,-0.054377
+Bukit Batok 47,always had a station,1.34909,103.74605,103,37,182,-0.048646
+Bukit Batok 47,always had a station,1.34909,103.74605,103,38,142,-0.054368
+Bukit Batok 47,always had a station,1.34909,103.74605,103,39,119,-0.057296
+Bukit Batok 47,always had a station,1.34909,103.74605,103,40,123,-0.060366
+Bukit Batok 47,always had a station,1.34909,103.74605,103,41,133,-0.057722
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,0,141,0.012978
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,1,132,0.031637
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,2,117,0.033422
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,3,136,0.047252
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,4,140,0.046587
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,5,143,0.044369
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,6,126,0.026532
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,7,158,0.012985
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,8,164,0.003147
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,9,137,0.006057
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,10,102,-0.012335
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,11,118,-0.024631
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,12,90,-0.020676
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,13,84,-0.022874
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,14,78,-0.014882
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,15,65,-0.032221
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,16,73,-0.012185
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,17,81,-0.00673
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,18,83,0.009314
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,19,79,0.002228
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,20,87,0.004732
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,21,82,0.012468
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,22,89,0.028299
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,23,102,0.010762
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,24,98,0.012346
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,25,131,-0.009902
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,26,83,-0.006235
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,27,96,-0.019297
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,28,80,-0.013943
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,29,122,-0.007401
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,30,94,-0.012271
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,31,107,-0.026134
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,32,86,-0.039471
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,33,90,-0.023898
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,34,108,-0.009852
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,35,122,-0.031802
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,36,115,-0.013274
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,37,95,-0.009675
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,38,107,-0.028685
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,39,92,-0.014853
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,40,71,-0.00387
+Ang Mo Kio 48,always had a station,1.37046,103.84938,71,41,106,-0.030583
+Bedok 49,always had a station,1.32726,103.92607,66,0,141,0.003554
+Bedok 49,always had a station,1.32726,103.92607,66,1,127,0.003959
+Bedok 49,always had a station,1.32726,103.92607,66,2,125,-0.008107
+Bedok 49,always had a station,1.32726,103.92607,66,3,115,-0.012425
+Bedok 49,always had a station,1.32726,103.92607,66,4,91,-0.028059
+Bedok 49,always had a station,1.32726,103.92607,66,5,113,-0.022142
+Bedok 49,always had a station,1.32726,103.92607,66,6,123,-0.026943
+Bedok 49,always had a station,1.32726,103.92607,66,7,119,-0.016797
+Bedok 49,always had a station,1.32726,103.92607,66,8,156,-0.016596
+Bedok 49,always had a station,1.32726,103.92607,66,9,153,-0.000738
+Bedok 49,always had a station,1.32726,103.92607,66,10,99,-0.003665
+Bedok 49,always had a station,1.32726,103.92607,66,11,91,-0.003797
+Bedok 49,always had a station,1.32726,103.92607,66,12,92,-0.006189
+Bedok 49,always had a station,1.32726,103.92607,66,13,101,-0.006777
+Bedok 49,always had a station,1.32726,103.92607,66,14,89,-0.012277
+Bedok 49,always had a station,1.32726,103.92607,66,15,89,-0.012641
+Bedok 49,always had a station,1.32726,103.92607,66,16,71,-0.011714
+Bedok 49,always had a station,1.32726,103.92607,66,17,74,0.003212
+Bedok 49,always had a station,1.32726,103.92607,66,18,101,-0.018319
+Bedok 49,always had a station,1.32726,103.92607,66,19,95,-0.008
+Bedok 49,always had a station,1.32726,103.92607,66,20,98,-0.013441
+Bedok 49,always had a station,1.32726,103.92607,66,21,63,-0.004187
+Bedok 49,always had a station,1.32726,103.92607,66,22,85,0.012005
+Bedok 49,always had a station,1.32726,103.92607,66,23,110,0.021853
+Bedok 49,always had a station,1.32726,103.92607,66,24,54,0.048269
+Bedok 49,always had a station,1.32726,103.92607,66,25,82,0.027973
+Bedok 49,always had a station,1.32726,103.92607,66,26,79,0.037038
+Bedok 49,always had a station,1.32726,103.92607,66,27,70,0.03227
+Bedok 49,always had a station,1.32726,103.92607,66,28,76,0.020819
+Bedok 49,always had a station,1.32726,103.92607,66,29,146,0.029522
+Bedok 49,always had a station,1.32726,103.92607,66,30,137,0.031731
+Bedok 49,always had a station,1.32726,103.92607,66,31,147,0.00598
+Bedok 49,always had a station,1.32726,103.92607,66,32,116,-0.002308
+Bedok 49,always had a station,1.32726,103.92607,66,33,123,-0.005102
+Bedok 49,always had a station,1.32726,103.92607,66,34,102,-0.006587
+Bedok 49,always had a station,1.32726,103.92607,66,35,91,-0.010266
+Bedok 49,always had a station,1.32726,103.92607,66,36,99,0.006688
+Bedok 49,always had a station,1.32726,103.92607,66,37,96,0.004808
+Bedok 49,always had a station,1.32726,103.92607,66,38,98,-0.008037
+Bedok 49,always had a station,1.32726,103.92607,66,39,75,-0.005269
+Bedok 49,always had a station,1.32726,103.92607,66,40,106,0.009635
+Bedok 49,always had a station,1.32726,103.92607,66,41,109,0.003532
+Tampines 50,always had a station,1.34649,103.95073,70,0,153,0.028792
+Tampines 50,always had a station,1.34649,103.95073,70,1,146,0.033515
+Tampines 50,always had a station,1.34649,103.95073,70,2,126,0.038532
+Tampines 50,always had a station,1.34649,103.95073,70,3,107,0.045286
+Tampines 50,always had a station,1.34649,103.95073,70,4,143,0.054838
+Tampines 50,always had a station,1.34649,103.95073,70,5,143,0.043767
+Tampines 50,always had a station,1.34649,103.95073,70,6,121,0.025876
+Tampines 50,always had a station,1.34649,103.95073,70,7,175,0.024884
+Tampines 50,always had a station,1.34649,103.95073,70,8,203,0.009709
+Tampines 50,always had a station,1.34649,103.95073,70,9,150,0.011277
+Tampines 50,always had a station,1.34649,103.95073,70,10,111,-0.003381
+Tampines 50,always had a station,1.34649,103.95073,70,11,73,-0.002273
+Tampines 50,always had a station,1.34649,103.95073,70,12,105,-0.011882
+Tampines 50,always had a station,1.34649,103.95073,70,13,106,-0.018401
+Tampines 50,always had a station,1.34649,103.95073,70,14,66,-0.02624
+Tampines 50,always had a station,1.34649,103.95073,70,15,69,-0.025484
+Tampines 50,always had a station,1.34649,103.95073,70,16,74,-0.015396
+Tampines 50,always had a station,1.34649,103.95073,70,17,82,-0.017216
+Tampines 50,always had a station,1.34649,103.95073,70,18,78,-0.038438
+Tampines 50,always had a station,1.34649,103.95073,70,19,89,-0.028575
+Tampines 50,always had a station,1.34649,103.95073,70,20,98,-0.027536
+Tampines 50,always had a station,1.34649,103.95073,70,21,83,-0.025543
+Tampines 50,always had a station,1.34649,103.95073,70,22,89,-0.002797
+Tampines 50,always had a station,1.34649,103.95073,70,23,84,0.009299
+Tampines 50,always had a station,1.34649,103.95073,70,24,84,0.031487
+Tampines 50,always had a station,1.34649,103.95073,70,25,88,0.021495
+Tampines 50,always had a station,1.34649,103.95073,70,26,77,0.023946
+Tampines 50,always had a station,1.34649,103.95073,70,27,91,0.014752
+Tampines 50,always had a station,1.34649,103.95073,70,28,60,0.015027
+Tampines 50,always had a station,1.34649,103.95073,70,29,122,-0.018079
+Tampines 50,always had a station,1.34649,103.95073,70,30,89,-0.047465
+Tampines 50,always had a station,1.34649,103.95073,70,31,135,-0.031132
+Tampines 50,always had a station,1.34649,103.95073,70,32,85,-0.042966
+Tampines 50,always had a station,1.34649,103.95073,70,33,91,-0.028944
+Tampines 50,always had a station,1.34649,103.95073,70,34,102,-0.021049
+Tampines 50,always had a station,1.34649,103.95073,70,35,96,-0.02544
+Tampines 50,always had a station,1.34649,103.95073,70,36,86,-0.031427
+Tampines 50,always had a station,1.34649,103.95073,70,37,110,-0.027431
+Tampines 50,always had a station,1.34649,103.95073,70,38,92,-0.020607
+Tampines 50,always had a station,1.34649,103.95073,70,39,75,-0.021259
+Tampines 50,always had a station,1.34649,103.95073,70,40,70,-0.010537
+Tampines 50,always had a station,1.34649,103.95073,70,41,99,-0.018261
+Hougang 51,always had a station,1.37134,103.89472,107,0,122,-0.040975
+Hougang 51,always had a station,1.37134,103.89472,107,1,129,-0.033438
+Hougang 51,always had a station,1.37134,103.89472,107,2,133,-0.014365
+Hougang 51,always had a station,1.37134,103.89472,107,3,136,0.004057
+Hougang 51,always had a station,1.37134,103.89472,107,4,141,0.012508
+Hougang 51,always had a station,1.37134,103.89472,107,5,137,-0.001493
+Hougang 51,always had a station,1.37134,103.89472,107,6,136,-0.017591
+Hougang 51,always had a station,1.37134,103.89472,107,7,117,-0.01599
+Hougang 51,always had a station,1.37134,103.89472,107,8,142,-0.013785
+Hougang 51,always had a station,1.37134,103.89472,107,9,151,-0.006029
+Hougang 51,always had a station,1.37134,103.89472,107,10,95,-0.000685
+Hougang 51,always had a station,1.37134,103.89472,107,11,98,0.003348
+Hougang 51,always had a station,1.37134,103.89472,107,12,80,-0.001992
+Hougang 51,always had a station,1.37134,103.89472,107,13,98,-0.007801
+Hougang 51,always had a station,1.37134,103.89472,107,14,75,0.007733
+Hougang 51,always had a station,1.37134,103.89472,107,15,68,0.015685
+Hougang 51,always had a station,1.37134,103.89472,107,16,71,0.001775
+Hougang 51,always had a station,1.37134,103.89472,107,17,68,-0.004094
+Hougang 51,always had a station,1.37134,103.89472,107,18,97,0.009965
+Hougang 51,always had a station,1.37134,103.89472,107,19,78,0.005284
+Hougang 51,always had a station,1.37134,103.89472,107,20,92,-0.011108
+Hougang 51,always had a station,1.37134,103.89472,107,21,90,-0.010953
+Hougang 51,always had a station,1.37134,103.89472,107,22,97,0.004093
+Hougang 51,always had a station,1.37134,103.89472,107,23,95,-0.000181
+Hougang 51,always had a station,1.37134,103.89472,107,24,72,0.022035
+Hougang 51,always had a station,1.37134,103.89472,107,25,112,0.018477
+Hougang 51,always had a station,1.37134,103.89472,107,26,68,0.027071
+Hougang 51,always had a station,1.37134,103.89472,107,27,69,0.023621
+Hougang 51,always had a station,1.37134,103.89472,107,28,46,0.01347
+Hougang 51,always had a station,1.37134,103.89472,107,29,98,0.009665
+Hougang 51,always had a station,1.37134,103.89472,107,30,88,-0.014368
+Hougang 51,always had a station,1.37134,103.89472,107,31,129,-0.007264
+Hougang 51,always had a station,1.37134,103.89472,107,32,139,-0.002683
+Hougang 51,always had a station,1.37134,103.89472,107,33,94,0.01446
+Hougang 51,always had a station,1.37134,103.89472,107,34,100,0.001781
+Hougang 51,always had a station,1.37134,103.89472,107,35,93,-0.006436
+Hougang 51,always had a station,1.37134,103.89472,107,36,117,0.013366
+Hougang 51,always had a station,1.37134,103.89472,107,37,97,0.006489
+Hougang 51,always had a station,1.37134,103.89472,107,38,87,0.010921
+Hougang 51,always had a station,1.37134,103.89472,107,39,82,0.015994
+Hougang 51,always had a station,1.37134,103.89472,107,40,88,0.01583
+Hougang 51,always had a station,1.37134,103.89472,107,41,90,0.030592
+Queenstown 52,always had a station,1.29338,103.80815,68,0,73,-0.028242
+Queenstown 52,always had a station,1.29338,103.80815,68,1,63,0.000579
+Queenstown 52,always had a station,1.29338,103.80815,68,2,77,0.004412
+Queenstown 52,always had a station,1.29338,103.80815,68,3,81,0.071549
+Queenstown 52,always had a station,1.29338,103.80815,68,4,114,0.072076
+Queenstown 52,always had a station,1.29338,103.80815,68,5,75,0.035507
+Queenstown 52,always had a station,1.29338,103.80815,68,6,70,-0.014781
+Queenstown 52,always had a station,1.29338,103.80815,68,7,122,-0.002091
+Queenstown 52,always had a station,1.29338,103.80815,68,8,119,-0.014262
+Queenstown 52,always had a station,1.29338,103.80815,68,9,125,-0.022384
+Queenstown 52,always had a station,1.29338,103.80815,68,10,89,-0.032116
+Queenstown 52,always had a station,1.29338,103.80815,68,11,62,-0.028136
+Queenstown 52,always had a station,1.29338,103.80815,68,12,82,-0.021831
+Queenstown 52,always had a station,1.29338,103.80815,68,13,60,-0.03296
+Queenstown 52,always had a station,1.29338,103.80815,68,14,42,-0.013094
+Queenstown 52,always had a station,1.29338,103.80815,68,15,37,-0.004726
+Queenstown 52,always had a station,1.29338,103.80815,68,16,31,-0.020072
+Queenstown 52,always had a station,1.29338,103.80815,68,17,54,0.018784
+Queenstown 52,always had a station,1.29338,103.80815,68,18,49,0.030879
+Queenstown 52,always had a station,1.29338,103.80815,68,19,56,0.042156
+Queenstown 52,always had a station,1.29338,103.80815,68,20,62,0.040629
+Queenstown 52,always had a station,1.29338,103.80815,68,21,70,0.027743
+Queenstown 52,always had a station,1.29338,103.80815,68,22,66,0.053256
+Queenstown 52,always had a station,1.29338,103.80815,68,23,63,0.053817
+Queenstown 52,always had a station,1.29338,103.80815,68,24,64,0.063615
+Queenstown 52,always had a station,1.29338,103.80815,68,25,82,0.057137
+Queenstown 52,always had a station,1.29338,103.80815,68,26,72,0.054595
+Queenstown 52,always had a station,1.29338,103.80815,68,27,69,0.044025
+Queenstown 52,always had a station,1.29338,103.80815,68,28,80,0.048932
+Queenstown 52,always had a station,1.29338,103.80815,68,29,214,0.020521
+Queenstown 52,always had a station,1.29338,103.80815,68,30,238,0.00331
+Queenstown 52,always had a station,1.29338,103.80815,68,31,218,-0.024577
+Queenstown 52,always had a station,1.29338,103.80815,68,32,146,-0.025838
+Queenstown 52,always had a station,1.29338,103.80815,68,33,106,-0.043854
+Queenstown 52,always had a station,1.29338,103.80815,68,34,85,-0.049082
+Queenstown 52,always had a station,1.29338,103.80815,68,35,90,-0.037405
+Queenstown 52,always had a station,1.29338,103.80815,68,36,86,-0.038024
+Queenstown 52,always had a station,1.29338,103.80815,68,37,93,-0.030228
+Queenstown 52,always had a station,1.29338,103.80815,68,38,125,-0.029012
+Queenstown 52,always had a station,1.29338,103.80815,68,39,115,-0.043823
+Queenstown 52,always had a station,1.29338,103.80815,68,40,150,-0.029872
+Queenstown 52,always had a station,1.29338,103.80815,68,41,182,-8.4e-05
+Hougang 53,always had a station,1.3626,103.89102,63,0,104,-0.022529
+Hougang 53,always had a station,1.3626,103.89102,63,1,118,-0.033913
+Hougang 53,always had a station,1.3626,103.89102,63,2,91,-0.028167
+Hougang 53,always had a station,1.3626,103.89102,63,3,85,-0.026652
+Hougang 53,always had a station,1.3626,103.89102,63,4,89,-0.036709
+Hougang 53,always had a station,1.3626,103.89102,63,5,85,-0.025673
+Hougang 53,always had a station,1.3626,103.89102,63,6,76,-0.036117
+Hougang 53,always had a station,1.3626,103.89102,63,7,78,-0.037368
+Hougang 53,always had a station,1.3626,103.89102,63,8,105,-0.030807
+Hougang 53,always had a station,1.3626,103.89102,63,9,121,-0.019808
+Hougang 53,always had a station,1.3626,103.89102,63,10,90,-0.018042
+Hougang 53,always had a station,1.3626,103.89102,63,11,63,-0.005057
+Hougang 53,always had a station,1.3626,103.89102,63,12,77,-0.013204
+Hougang 53,always had a station,1.3626,103.89102,63,13,76,0.000118
+Hougang 53,always had a station,1.3626,103.89102,63,14,52,-0.00446
+Hougang 53,always had a station,1.3626,103.89102,63,15,56,0.002834
+Hougang 53,always had a station,1.3626,103.89102,63,16,54,0.00605
+Hougang 53,always had a station,1.3626,103.89102,63,17,61,0.015439
+Hougang 53,always had a station,1.3626,103.89102,63,18,62,0.000755
+Hougang 53,always had a station,1.3626,103.89102,63,19,64,0.006862
+Hougang 53,always had a station,1.3626,103.89102,63,20,63,-0.029978
+Hougang 53,always had a station,1.3626,103.89102,63,21,75,-0.023951
+Hougang 53,always had a station,1.3626,103.89102,63,22,62,-0.017975
+Hougang 53,always had a station,1.3626,103.89102,63,23,54,-0.014629
+Hougang 53,always had a station,1.3626,103.89102,63,24,47,-0.009319
+Hougang 53,always had a station,1.3626,103.89102,63,25,64,0.015429
+Hougang 53,always had a station,1.3626,103.89102,63,26,59,0.00795
+Hougang 53,always had a station,1.3626,103.89102,63,27,56,0.001316
+Hougang 53,always had a station,1.3626,103.89102,63,28,56,0.005641
+Hougang 53,always had a station,1.3626,103.89102,63,29,78,0.010699
+Hougang 53,always had a station,1.3626,103.89102,63,30,78,0.011274
+Hougang 53,always had a station,1.3626,103.89102,63,31,76,0.011863
+Hougang 53,always had a station,1.3626,103.89102,63,32,64,0.015457
+Hougang 53,always had a station,1.3626,103.89102,63,33,81,0.031358
+Hougang 53,always had a station,1.3626,103.89102,63,34,64,0.035511
+Hougang 53,always had a station,1.3626,103.89102,63,35,72,0.013398
+Hougang 53,always had a station,1.3626,103.89102,63,36,96,0.044192
+Hougang 53,always had a station,1.3626,103.89102,63,37,56,0.051219
+Hougang 53,always had a station,1.3626,103.89102,63,38,81,0.04921
+Hougang 53,always had a station,1.3626,103.89102,63,39,65,0.055609
+Hougang 53,always had a station,1.3626,103.89102,63,40,80,0.048314
+Hougang 53,always had a station,1.3626,103.89102,63,41,90,0.06006
+Tampines 54,always had a station,1.35499,103.94631,56,0,105,0.01538
+Tampines 54,always had a station,1.35499,103.94631,56,1,90,0.017319
+Tampines 54,always had a station,1.35499,103.94631,56,2,87,0.03222
+Tampines 54,always had a station,1.35499,103.94631,56,3,86,0.039544
+Tampines 54,always had a station,1.35499,103.94631,56,4,93,0.020745
+Tampines 54,always had a station,1.35499,103.94631,56,5,95,0.022933
+Tampines 54,always had a station,1.35499,103.94631,56,6,92,0.006576
+Tampines 54,always had a station,1.35499,103.94631,56,7,113,-0.000506
+Tampines 54,always had a station,1.35499,103.94631,56,8,99,-0.001442
+Tampines 54,always had a station,1.35499,103.94631,56,9,104,-0.009826
+Tampines 54,always had a station,1.35499,103.94631,56,10,76,-0.021305
+Tampines 54,always had a station,1.35499,103.94631,56,11,67,-0.031721
+Tampines 54,always had a station,1.35499,103.94631,56,12,84,-0.033303
+Tampines 54,always had a station,1.35499,103.94631,56,13,89,-0.024667
+Tampines 54,always had a station,1.35499,103.94631,56,14,49,-0.026868
+Tampines 54,always had a station,1.35499,103.94631,56,15,47,-0.029867
+Tampines 54,always had a station,1.35499,103.94631,56,16,51,-0.016042
+Tampines 54,always had a station,1.35499,103.94631,56,17,66,-0.018608
+Tampines 54,always had a station,1.35499,103.94631,56,18,73,-0.007102
+Tampines 54,always had a station,1.35499,103.94631,56,19,74,-0.00967
+Tampines 54,always had a station,1.35499,103.94631,56,20,63,-0.005293
+Tampines 54,always had a station,1.35499,103.94631,56,21,54,0.009251
+Tampines 54,always had a station,1.35499,103.94631,56,22,56,0.009878
+Tampines 54,always had a station,1.35499,103.94631,56,23,63,0.017753
+Tampines 54,always had a station,1.35499,103.94631,56,24,48,0.042804
+Tampines 54,always had a station,1.35499,103.94631,56,25,61,0.038028
+Tampines 54,always had a station,1.35499,103.94631,56,26,68,0.054324
+Tampines 54,always had a station,1.35499,103.94631,56,27,65,0.04027
+Tampines 54,always had a station,1.35499,103.94631,56,28,40,0.029544
+Tampines 54,always had a station,1.35499,103.94631,56,29,87,0.015575
+Tampines 54,always had a station,1.35499,103.94631,56,30,72,-0.007746
+Tampines 54,always had a station,1.35499,103.94631,56,31,87,-0.018833
+Tampines 54,always had a station,1.35499,103.94631,56,32,73,-0.031423
+Tampines 54,always had a station,1.35499,103.94631,56,33,74,-0.015301
+Tampines 54,always had a station,1.35499,103.94631,56,34,75,-0.024963
+Tampines 54,always had a station,1.35499,103.94631,56,35,67,-0.026699
+Tampines 54,always had a station,1.35499,103.94631,56,36,74,-0.019324
+Tampines 54,always had a station,1.35499,103.94631,56,37,62,-0.009423
+Tampines 54,always had a station,1.35499,103.94631,56,38,54,-0.032359
+Tampines 54,always had a station,1.35499,103.94631,56,39,74,-0.006605
+Tampines 54,always had a station,1.35499,103.94631,56,40,71,0.004961
+Tampines 54,always had a station,1.35499,103.94631,56,41,75,-0.000127
+Pasir Ris 55,always had a station,1.37061,103.9502,90,0,72,0.002936
+Pasir Ris 55,always had a station,1.37061,103.9502,90,1,54,-0.00865
+Pasir Ris 55,always had a station,1.37061,103.9502,90,2,85,0.00261
+Pasir Ris 55,always had a station,1.37061,103.9502,90,3,48,0.021966
+Pasir Ris 55,always had a station,1.37061,103.9502,90,4,63,0.039059
+Pasir Ris 55,always had a station,1.37061,103.9502,90,5,85,0.026364
+Pasir Ris 55,always had a station,1.37061,103.9502,90,6,70,0.027335
+Pasir Ris 55,always had a station,1.37061,103.9502,90,7,96,0.013267
+Pasir Ris 55,always had a station,1.37061,103.9502,90,8,99,0.013119
+Pasir Ris 55,always had a station,1.37061,103.9502,90,9,73,0.007774
+Pasir Ris 55,always had a station,1.37061,103.9502,90,10,53,0.007085
+Pasir Ris 55,always had a station,1.37061,103.9502,90,11,47,-0.015891
+Pasir Ris 55,always had a station,1.37061,103.9502,90,12,63,-0.007945
+Pasir Ris 55,always had a station,1.37061,103.9502,90,13,69,-0.011036
+Pasir Ris 55,always had a station,1.37061,103.9502,90,14,35,-0.008928
+Pasir Ris 55,always had a station,1.37061,103.9502,90,15,37,-0.022303
+Pasir Ris 55,always had a station,1.37061,103.9502,90,16,28,-0.040098
+Pasir Ris 55,always had a station,1.37061,103.9502,90,17,39,0.000918
+Pasir Ris 55,always had a station,1.37061,103.9502,90,18,31,0.006487
+Pasir Ris 55,always had a station,1.37061,103.9502,90,19,47,-0.014131
+Pasir Ris 55,always had a station,1.37061,103.9502,90,20,48,-0.017514
+Pasir Ris 55,always had a station,1.37061,103.9502,90,21,40,-0.005285
+Pasir Ris 55,always had a station,1.37061,103.9502,90,22,55,-0.022758
+Pasir Ris 55,always had a station,1.37061,103.9502,90,23,39,0.022186
+Pasir Ris 55,always had a station,1.37061,103.9502,90,24,40,0.021131
+Pasir Ris 55,always had a station,1.37061,103.9502,90,25,56,0.021399
+Pasir Ris 55,always had a station,1.37061,103.9502,90,26,43,0.026954
+Pasir Ris 55,always had a station,1.37061,103.9502,90,27,95,0.019987
+Pasir Ris 55,always had a station,1.37061,103.9502,90,28,126,0.010525
+Pasir Ris 55,always had a station,1.37061,103.9502,90,29,190,-0.008261
+Pasir Ris 55,always had a station,1.37061,103.9502,90,30,147,-0.002341
+Pasir Ris 55,always had a station,1.37061,103.9502,90,31,162,-0.012054
+Pasir Ris 55,always had a station,1.37061,103.9502,90,32,105,-0.018303
+Pasir Ris 55,always had a station,1.37061,103.9502,90,33,84,-0.021111
+Pasir Ris 55,always had a station,1.37061,103.9502,90,34,79,-0.024383
+Pasir Ris 55,always had a station,1.37061,103.9502,90,35,74,-0.001917
+Pasir Ris 55,always had a station,1.37061,103.9502,90,36,92,-0.005848
+Pasir Ris 55,always had a station,1.37061,103.9502,90,37,81,-0.005764
+Pasir Ris 55,always had a station,1.37061,103.9502,90,38,67,-0.003144
+Pasir Ris 55,always had a station,1.37061,103.9502,90,39,84,-0.006123
+Pasir Ris 55,always had a station,1.37061,103.9502,90,40,104,-0.006014
+Pasir Ris 55,always had a station,1.37061,103.9502,90,41,95,0.005701
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,0,100,0.03268
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,1,86,0.024767
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,2,101,0.026667
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,3,90,0.004164
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,4,79,0.023199
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,5,97,0.001967
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,6,76,0.033907
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,7,122,0.031073
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,8,105,0.03909
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,9,103,0.034698
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,10,76,0.033168
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,11,66,0.04286
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,12,68,0.037125
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,13,83,0.041548
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,14,37,0.021794
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,15,34,0.024094
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,16,37,0.004781
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,17,36,0.014779
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,18,45,-0.021218
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,19,51,-0.023132
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,20,66,-0.013505
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,21,71,-0.045724
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,22,45,-0.057657
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,23,54,-0.033423
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,24,57,-0.062348
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,25,82,-0.047404
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,26,72,-0.064019
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,27,103,-0.048322
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,28,55,-0.03998
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,29,73,-0.030637
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,30,68,-0.006107
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,31,85,-0.000986
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,32,68,0.020255
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,33,66,-0.000858
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,34,60,-0.005126
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,35,56,-0.010777
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,36,75,-0.018093
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,37,56,-0.01487
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,38,70,-0.007944
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,39,43,-0.01195
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,40,58,-0.015589
+Choa Chu Kang 56,always had a station,1.39288,103.7449,93,41,77,-0.023442
+Queenstown 57,always had a station,1.30886,103.78502,34,0,46,-0.031846
+Queenstown 57,always had a station,1.30886,103.78502,34,1,47,-0.036535
+Queenstown 57,always had a station,1.30886,103.78502,34,2,54,0.006733
+Queenstown 57,always had a station,1.30886,103.78502,34,3,46,0.068469
+Queenstown 57,always had a station,1.30886,103.78502,34,4,55,0.050259
+Queenstown 57,always had a station,1.30886,103.78502,34,5,61,0.03711
+Queenstown 57,always had a station,1.30886,103.78502,34,6,48,0.036578
+Queenstown 57,always had a station,1.30886,103.78502,34,7,87,0.026944
+Queenstown 57,always had a station,1.30886,103.78502,34,8,58,0.036056
+Queenstown 57,always had a station,1.30886,103.78502,34,9,50,0.035584
+Queenstown 57,always had a station,1.30886,103.78502,34,10,41,0.02371
+Queenstown 57,always had a station,1.30886,103.78502,34,11,30,0.027126
+Queenstown 57,always had a station,1.30886,103.78502,34,12,40,0.007958
+Queenstown 57,always had a station,1.30886,103.78502,34,13,36,0.018232
+Queenstown 57,always had a station,1.30886,103.78502,34,14,30,0.011847
+Queenstown 57,always had a station,1.30886,103.78502,34,15,35,0.041982
+Queenstown 57,always had a station,1.30886,103.78502,34,16,23,0.044062
+Queenstown 57,always had a station,1.30886,103.78502,34,17,37,0.030263
+Queenstown 57,always had a station,1.30886,103.78502,34,18,49,0.040259
+Queenstown 57,always had a station,1.30886,103.78502,34,19,60,0.036373
+Queenstown 57,always had a station,1.30886,103.78502,34,20,58,0.044644
+Queenstown 57,always had a station,1.30886,103.78502,34,21,52,0.034852
+Queenstown 57,always had a station,1.30886,103.78502,34,22,63,0.029964
+Queenstown 57,always had a station,1.30886,103.78502,34,23,71,0.046625
+Queenstown 57,always had a station,1.30886,103.78502,34,24,73,0.036118
+Queenstown 57,always had a station,1.30886,103.78502,34,25,76,0.039348
+Queenstown 57,always had a station,1.30886,103.78502,34,26,53,0.037024
+Queenstown 57,always had a station,1.30886,103.78502,34,27,59,0.050156
+Queenstown 57,always had a station,1.30886,103.78502,34,28,37,0.059534
+Queenstown 57,always had a station,1.30886,103.78502,34,29,66,0.02482
+Queenstown 57,always had a station,1.30886,103.78502,34,30,64,0.016684
+Queenstown 57,always had a station,1.30886,103.78502,34,31,79,-0.005645
+Queenstown 57,always had a station,1.30886,103.78502,34,32,79,-0.034135
+Queenstown 57,always had a station,1.30886,103.78502,34,33,137,-0.039353
+Queenstown 57,always had a station,1.30886,103.78502,34,34,91,-0.048902
+Queenstown 57,always had a station,1.30886,103.78502,34,35,94,-0.058303
+Queenstown 57,always had a station,1.30886,103.78502,34,36,102,-0.049253
+Queenstown 57,always had a station,1.30886,103.78502,34,37,107,-0.063056
+Queenstown 57,always had a station,1.30886,103.78502,34,38,80,-0.076605
+Queenstown 57,always had a station,1.30886,103.78502,34,39,76,-0.062941
+Queenstown 57,always had a station,1.30886,103.78502,34,40,75,-0.058272
+Queenstown 57,always had a station,1.30886,103.78502,34,41,79,-0.047367
+Queenstown 58,always had a station,1.29972,103.79912,42,0,84,-0.024169
+Queenstown 58,always had a station,1.29972,103.79912,42,1,89,-0.034086
+Queenstown 58,always had a station,1.29972,103.79912,42,2,92,-0.043667
+Queenstown 58,always had a station,1.29972,103.79912,42,3,95,-0.012436
+Queenstown 58,always had a station,1.29972,103.79912,42,4,90,-0.022187
+Queenstown 58,always had a station,1.29972,103.79912,42,5,68,-0.013358
+Queenstown 58,always had a station,1.29972,103.79912,42,6,70,-0.007328
+Queenstown 58,always had a station,1.29972,103.79912,42,7,85,0.009288
+Queenstown 58,always had a station,1.29972,103.79912,42,8,123,-0.005929
+Queenstown 58,always had a station,1.29972,103.79912,42,9,88,0.010313
+Queenstown 58,always had a station,1.29972,103.79912,42,10,78,-0.000247
+Queenstown 58,always had a station,1.29972,103.79912,42,11,62,-0.012754
+Queenstown 58,always had a station,1.29972,103.79912,42,12,81,-0.016846
+Queenstown 58,always had a station,1.29972,103.79912,42,13,82,-0.024426
+Queenstown 58,always had a station,1.29972,103.79912,42,14,63,-0.018587
+Queenstown 58,always had a station,1.29972,103.79912,42,15,68,-0.01216
+Queenstown 58,always had a station,1.29972,103.79912,42,16,64,0.001407
+Queenstown 58,always had a station,1.29972,103.79912,42,17,37,0.009646
+Queenstown 58,always had a station,1.29972,103.79912,42,18,29,0.020598
+Queenstown 58,always had a station,1.29972,103.79912,42,19,39,0.032292
+Queenstown 58,always had a station,1.29972,103.79912,42,20,35,0.032379
+Queenstown 58,always had a station,1.29972,103.79912,42,21,27,0.049342
+Queenstown 58,always had a station,1.29972,103.79912,42,22,28,0.064928
+Queenstown 58,always had a station,1.29972,103.79912,42,23,34,0.039227
+Queenstown 58,always had a station,1.29972,103.79912,42,24,50,0.069119
+Queenstown 58,always had a station,1.29972,103.79912,42,25,59,0.056158
+Queenstown 58,always had a station,1.29972,103.79912,42,26,55,0.051951
+Queenstown 58,always had a station,1.29972,103.79912,42,27,50,0.07212
+Queenstown 58,always had a station,1.29972,103.79912,42,28,28,0.073564
+Queenstown 58,always had a station,1.29972,103.79912,42,29,46,0.034152
+Queenstown 58,always had a station,1.29972,103.79912,42,30,51,0.027303
+Queenstown 58,always had a station,1.29972,103.79912,42,31,53,0.014666
+Queenstown 58,always had a station,1.29972,103.79912,42,32,29,-0.021624
+Queenstown 58,always had a station,1.29972,103.79912,42,33,37,-0.036399
+Queenstown 58,always had a station,1.29972,103.79912,42,34,37,-0.03256
+Queenstown 58,always had a station,1.29972,103.79912,42,35,28,-0.021881
+Queenstown 58,always had a station,1.29972,103.79912,42,36,38,-0.007382
+Queenstown 58,always had a station,1.29972,103.79912,42,37,50,-0.026584
+Queenstown 58,always had a station,1.29972,103.79912,42,38,43,-0.000974
+Queenstown 58,always had a station,1.29972,103.79912,42,39,37,-0.013526
+Queenstown 58,always had a station,1.29972,103.79912,42,40,39,-0.026108
+Queenstown 58,always had a station,1.29972,103.79912,42,41,53,-0.020833
+Serangoon 59,always had a station,1.35467,103.87303,42,0,87,-0.077585
+Serangoon 59,always had a station,1.35467,103.87303,42,1,61,-0.07055
+Serangoon 59,always had a station,1.35467,103.87303,42,2,62,-0.050395
+Serangoon 59,always had a station,1.35467,103.87303,42,3,65,-0.031707
+Serangoon 59,always had a station,1.35467,103.87303,42,4,83,-0.04753
+Serangoon 59,always had a station,1.35467,103.87303,42,5,66,-0.025615
+Serangoon 59,always had a station,1.35467,103.87303,42,6,73,-0.042949
+Serangoon 59,always had a station,1.35467,103.87303,42,7,87,-0.03776
+Serangoon 59,always had a station,1.35467,103.87303,42,8,78,-0.016536
+Serangoon 59,always had a station,1.35467,103.87303,42,9,88,-0.004339
+Serangoon 59,always had a station,1.35467,103.87303,42,10,51,-0.012688
+Serangoon 59,always had a station,1.35467,103.87303,42,11,68,-0.020866
+Serangoon 59,always had a station,1.35467,103.87303,42,12,54,-0.015908
+Serangoon 59,always had a station,1.35467,103.87303,42,13,54,-0.014217
+Serangoon 59,always had a station,1.35467,103.87303,42,14,43,-0.008922
+Serangoon 59,always had a station,1.35467,103.87303,42,15,47,0.004889
+Serangoon 59,always had a station,1.35467,103.87303,42,16,57,0.016057
+Serangoon 59,always had a station,1.35467,103.87303,42,17,38,0.028404
+Serangoon 59,always had a station,1.35467,103.87303,42,18,60,0.022991
+Serangoon 59,always had a station,1.35467,103.87303,42,19,48,0.049261
+Serangoon 59,always had a station,1.35467,103.87303,42,20,43,0.026441
+Serangoon 59,always had a station,1.35467,103.87303,42,21,49,0.035547
+Serangoon 59,always had a station,1.35467,103.87303,42,22,53,0.026992
+Serangoon 59,always had a station,1.35467,103.87303,42,23,46,0.040565
+Serangoon 59,always had a station,1.35467,103.87303,42,24,38,0.0641
+Serangoon 59,always had a station,1.35467,103.87303,42,25,49,0.061738
+Serangoon 59,always had a station,1.35467,103.87303,42,26,43,0.080825
+Serangoon 59,always had a station,1.35467,103.87303,42,27,46,0.073583
+Serangoon 59,always had a station,1.35467,103.87303,42,28,28,0.071515
+Serangoon 59,always had a station,1.35467,103.87303,42,29,68,0.035825
+Serangoon 59,always had a station,1.35467,103.87303,42,30,54,0.008239
+Serangoon 59,always had a station,1.35467,103.87303,42,31,64,0.003747
+Serangoon 59,always had a station,1.35467,103.87303,42,32,40,-0.006944
+Serangoon 59,always had a station,1.35467,103.87303,42,33,61,-3.7e-05
+Serangoon 59,always had a station,1.35467,103.87303,42,34,38,-0.008775
+Serangoon 59,always had a station,1.35467,103.87303,42,35,57,0.013858
+Serangoon 59,always had a station,1.35467,103.87303,42,36,49,-0.003214
+Serangoon 59,always had a station,1.35467,103.87303,42,37,59,0.005667
+Serangoon 59,always had a station,1.35467,103.87303,42,38,45,0.025472
+Serangoon 59,always had a station,1.35467,103.87303,42,39,55,0.016375
+Serangoon 59,always had a station,1.35467,103.87303,42,40,46,0.034865
+Serangoon 59,always had a station,1.35467,103.87303,42,41,39,0.011563
+Bukit Merah 60,always had a station,1.28705,103.8193,41,0,63,-0.013257
+Bukit Merah 60,always had a station,1.28705,103.8193,41,1,44,0.006082
+Bukit Merah 60,always had a station,1.28705,103.8193,41,2,55,0.009616
+Bukit Merah 60,always had a station,1.28705,103.8193,41,3,46,0.060839
+Bukit Merah 60,always had a station,1.28705,103.8193,41,4,42,0.030896
+Bukit Merah 60,always had a station,1.28705,103.8193,41,5,42,0.034012
+Bukit Merah 60,always had a station,1.28705,103.8193,41,6,27,0.016938
+Bukit Merah 60,always had a station,1.28705,103.8193,41,7,71,0.009616
+Bukit Merah 60,always had a station,1.28705,103.8193,41,8,62,0.009953
+Bukit Merah 60,always had a station,1.28705,103.8193,41,9,71,-0.014526
+Bukit Merah 60,always had a station,1.28705,103.8193,41,10,66,-0.032798
+Bukit Merah 60,always had a station,1.28705,103.8193,41,11,60,-0.040676
+Bukit Merah 60,always had a station,1.28705,103.8193,41,12,65,-0.044091
+Bukit Merah 60,always had a station,1.28705,103.8193,41,13,42,-0.039002
+Bukit Merah 60,always had a station,1.28705,103.8193,41,14,36,-0.022836
+Bukit Merah 60,always had a station,1.28705,103.8193,41,15,41,-0.021222
+Bukit Merah 60,always had a station,1.28705,103.8193,41,16,38,-0.003495
+Bukit Merah 60,always had a station,1.28705,103.8193,41,17,40,0.024407
+Bukit Merah 60,always had a station,1.28705,103.8193,41,18,30,0.049113
+Bukit Merah 60,always had a station,1.28705,103.8193,41,19,43,0.055139
+Bukit Merah 60,always had a station,1.28705,103.8193,41,20,37,0.049557
+Bukit Merah 60,always had a station,1.28705,103.8193,41,21,35,0.059583
+Bukit Merah 60,always had a station,1.28705,103.8193,41,22,47,0.067084
+Bukit Merah 60,always had a station,1.28705,103.8193,41,23,45,0.060356
+Bukit Merah 60,always had a station,1.28705,103.8193,41,24,36,0.058128
+Bukit Merah 60,always had a station,1.28705,103.8193,41,25,69,0.069883
+Bukit Merah 60,always had a station,1.28705,103.8193,41,26,49,0.058722
+Bukit Merah 60,always had a station,1.28705,103.8193,41,27,59,0.074813
+Bukit Merah 60,always had a station,1.28705,103.8193,41,28,21,0.079311
+Bukit Merah 60,always had a station,1.28705,103.8193,41,29,48,0.029625
+Bukit Merah 60,always had a station,1.28705,103.8193,41,30,61,0.001783
+Bukit Merah 60,always had a station,1.28705,103.8193,41,31,67,-0.019329
+Bukit Merah 60,always had a station,1.28705,103.8193,41,32,64,-0.019017
+Bukit Merah 60,always had a station,1.28705,103.8193,41,33,64,-0.019223
+Bukit Merah 60,always had a station,1.28705,103.8193,41,34,54,-0.040051
+Bukit Merah 60,always had a station,1.28705,103.8193,41,35,71,-0.028974
+Bukit Merah 60,always had a station,1.28705,103.8193,41,36,66,-0.052286
+Bukit Merah 60,always had a station,1.28705,103.8193,41,37,76,-0.053041
+Bukit Merah 60,always had a station,1.28705,103.8193,41,38,64,-0.079107
+Bukit Merah 60,always had a station,1.28705,103.8193,41,39,53,-0.042981
+Bukit Merah 60,always had a station,1.28705,103.8193,41,40,57,-0.046675
+Bukit Merah 60,always had a station,1.28705,103.8193,41,41,59,-0.031232
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,0,46,-0.041587
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,1,41,-0.024151
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,2,38,-0.013738
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,3,59,0.00105
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,4,45,0.01023
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,5,51,-0.001393
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,6,54,-0.015159
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,7,47,-0.024601
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,8,46,-0.019352
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,9,59,-0.036887
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,10,28,-0.02035
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,11,32,-0.050392
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,12,28,-0.024708
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,13,27,-0.036713
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,14,31,-0.024332
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,15,31,-0.015181
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,16,28,-0.020127
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,17,25,-0.011037
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,18,31,0.017883
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,19,15,0.005303
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,20,22,0.042852
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,21,24,0.030795
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,22,30,0.031232
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,23,43,0.012945
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,24,17,0.042047
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,25,37,0.05754
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,26,29,0.092265
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,27,25,0.087904
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,28,23,0.044077
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,29,33,0.054839
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,30,37,0.029382
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,31,48,0.015977
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,32,44,-0.007023
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,33,29,0.00549
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,34,38,-0.012494
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,35,25,-0.007441
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,36,27,-0.000211
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,37,32,-0.033058
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,38,31,-0.010262
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,39,29,-0.011473
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,40,26,-0.00702
+Kallang/Whampoa 61,always had a station,1.31618,103.8519,31,41,46,0.009756
+Geylang 62,always had a station,1.32096,103.90246,18,0,21,-0.018226
+Geylang 62,always had a station,1.32096,103.90246,18,1,19,-0.02293
+Geylang 62,always had a station,1.32096,103.90246,18,2,20,-0.01454
+Geylang 62,always had a station,1.32096,103.90246,18,3,16,-0.000715
+Geylang 62,always had a station,1.32096,103.90246,18,4,27,0.006042
+Geylang 62,always had a station,1.32096,103.90246,18,5,23,0.01265
+Geylang 62,always had a station,1.32096,103.90246,18,6,20,-0.014149
+Geylang 62,always had a station,1.32096,103.90246,18,7,26,-0.013359
+Geylang 62,always had a station,1.32096,103.90246,18,8,26,-0.030393
+Geylang 62,always had a station,1.32096,103.90246,18,9,30,-0.027249
+Geylang 62,always had a station,1.32096,103.90246,18,10,44,-0.047058
+Geylang 62,always had a station,1.32096,103.90246,18,11,39,-0.095922
+Geylang 62,always had a station,1.32096,103.90246,18,12,33,-0.081791
+Geylang 62,always had a station,1.32096,103.90246,18,13,22,-0.054693
+Geylang 62,always had a station,1.32096,103.90246,18,14,29,-0.062105
+Geylang 62,always had a station,1.32096,103.90246,18,15,17,-0.0415
+Geylang 62,always had a station,1.32096,103.90246,18,16,25,-0.027097
+Geylang 62,always had a station,1.32096,103.90246,18,17,15,-0.021395
+Geylang 62,always had a station,1.32096,103.90246,18,18,29,0.014098
+Geylang 62,always had a station,1.32096,103.90246,18,19,28,0.012932
+Geylang 62,always had a station,1.32096,103.90246,18,20,24,0.012967
+Geylang 62,always had a station,1.32096,103.90246,18,21,23,0.014536
+Geylang 62,always had a station,1.32096,103.90246,18,22,16,0.035197
+Geylang 62,always had a station,1.32096,103.90246,18,23,30,0.037182
+Geylang 62,always had a station,1.32096,103.90246,18,24,25,0.091574
+Geylang 62,always had a station,1.32096,103.90246,18,25,20,0.068796
+Geylang 62,always had a station,1.32096,103.90246,18,26,26,0.069409
+Geylang 62,always had a station,1.32096,103.90246,18,27,29,0.065188
+Geylang 62,always had a station,1.32096,103.90246,18,28,14,0.066099
+Geylang 62,always had a station,1.32096,103.90246,18,29,26,0.053854
+Geylang 62,always had a station,1.32096,103.90246,18,30,26,0.025656
+Geylang 62,always had a station,1.32096,103.90246,18,31,27,-0.003018
+Geylang 62,always had a station,1.32096,103.90246,18,32,27,-0.009432
+Geylang 62,always had a station,1.32096,103.90246,18,33,28,-0.003402
+Geylang 62,always had a station,1.32096,103.90246,18,34,32,-0.009718
+Geylang 62,always had a station,1.32096,103.90246,18,35,30,-0.001581
+Geylang 62,always had a station,1.32096,103.90246,18,36,17,-0.005251
+Geylang 62,always had a station,1.32096,103.90246,18,37,20,0.020421
+Geylang 62,always had a station,1.32096,103.90246,18,38,28,0.018252
+Geylang 62,always had a station,1.32096,103.90246,18,39,19,0.022835
+Geylang 62,always had a station,1.32096,103.90246,18,40,26,0.033785
+Geylang 62,always had a station,1.32096,103.90246,18,41,28,0.047235

@@ -1,0 +1,106 @@
+place,question,effect,fake_low,fake_high,chance,setting
+Woodlands,announcement,4.3751,-3.5052,3.535,0.1053,Main: mix of places
+Ang Mo Kio,announcement,2.6945,-3.6003,3.6704,0.2632,Main: mix of places
+Bishan and Thomson,announcement,10.7045,-3.6003,3.6704,0.0263,Main: mix of places
+Marine Parade,announcement,2.2044,-3.4736,4.6409,0.4474,Main: mix of places
+Average of four,announcement,4.9409,-2.1746,1.9247,0.0,Main: mix of places
+Woodlands,opening,5.0818,-2.954,4.2611,0.0789,Main: mix of places
+Ang Mo Kio,opening,1.5194,-3.6747,4.1016,0.5789,Main: mix of places
+Bishan and Thomson,opening,3.9211,-3.6747,4.1016,0.1316,Main: mix of places
+Marine Parade,opening,-1.1804,-2.8345,3.0493,0.5526,Main: mix of places
+Average of four,opening,2.3071,-1.5852,2.1483,0.05,Main: mix of places
+Woodlands,total,7.2719,-5.1301,4.793,0.0526,Main: mix of places
+Ang Mo Kio,total,3.9738,-5.6547,5.4566,0.2895,Main: mix of places
+Bishan and Thomson,total,19.6353,-5.6547,5.4566,0.0263,Main: mix of places
+Marine Parade,total,-1.5785,-5.8672,5.9821,0.7368,Main: mix of places
+Average of four,total,7.0508,-2.7404,3.1767,0.0,Main: mix of places
+Woodlands,announcement,4.1899,-3.965,3.7984,0.1053,"Mix, spread wider (penalty 1)"
+Ang Mo Kio,announcement,2.6741,-4.0811,3.8855,0.3684,"Mix, spread wider (penalty 1)"
+Bishan and Thomson,announcement,10.6355,-4.0811,3.8855,0.0263,"Mix, spread wider (penalty 1)"
+Marine Parade,announcement,1.5776,-3.7252,4.2709,0.6579,"Mix, spread wider (penalty 1)"
+Average of four,announcement,4.7116,-2.3308,1.9126,0.0,"Mix, spread wider (penalty 1)"
+Woodlands,opening,5.7503,-2.754,4.317,0.0526,"Mix, spread wider (penalty 1)"
+Ang Mo Kio,opening,1.9686,-3.5442,4.2849,0.3947,"Mix, spread wider (penalty 1)"
+Bishan and Thomson,opening,3.8977,-3.5442,4.2849,0.1579,"Mix, spread wider (penalty 1)"
+Marine Parade,opening,-0.9575,-2.734,3.0038,0.6579,"Mix, spread wider (penalty 1)"
+Average of four,opening,2.6346,-1.5579,2.1379,0.0243,"Mix, spread wider (penalty 1)"
+Woodlands,total,7.693,-5.2465,5.0899,0.0526,"Mix, spread wider (penalty 1)"
+Ang Mo Kio,total,4.1132,-5.5731,5.3157,0.2632,"Mix, spread wider (penalty 1)"
+Bishan and Thomson,total,19.1379,-5.5731,5.3157,0.0263,"Mix, spread wider (penalty 1)"
+Marine Parade,total,-0.9862,-5.6979,5.8037,0.8684,"Mix, spread wider (penalty 1)"
+Average of four,total,7.2407,-3.0299,3.0859,0.0,"Mix, spread wider (penalty 1)"
+Woodlands,announcement,3.8691,-3.8685,3.9198,0.1842,"Mix, spread wider still (penalty 5)"
+Ang Mo Kio,announcement,2.6495,-4.3626,4.0487,0.3421,"Mix, spread wider still (penalty 5)"
+Bishan and Thomson,announcement,11.1741,-4.3626,4.0487,0.0263,"Mix, spread wider still (penalty 5)"
+Marine Parade,announcement,1.2685,-4.5194,3.9297,0.8158,"Mix, spread wider still (penalty 5)"
+Average of four,announcement,4.672,-2.4565,1.8787,0.0001,"Mix, spread wider still (penalty 5)"
+Woodlands,opening,6.4857,-3.2269,4.2552,0.0263,"Mix, spread wider still (penalty 5)"
+Ang Mo Kio,opening,2.3346,-3.6298,4.5005,0.3684,"Mix, spread wider still (penalty 5)"
+Bishan and Thomson,opening,4.2195,-3.6298,4.5005,0.1316,"Mix, spread wider still (penalty 5)"
+Marine Parade,opening,-0.5649,-3.2205,3.0129,0.8684,"Mix, spread wider still (penalty 5)"
+Average of four,opening,3.0862,-1.5591,2.2121,0.0096,"Mix, spread wider still (penalty 5)"
+Woodlands,total,8.4825,-4.8076,5.1435,0.0526,"Mix, spread wider still (penalty 5)"
+Ang Mo Kio,total,4.1203,-5.0215,5.4893,0.2368,"Mix, spread wider still (penalty 5)"
+Bishan and Thomson,total,19.0194,-5.0215,5.4893,0.0263,"Mix, spread wider still (penalty 5)"
+Marine Parade,total,-1.0756,-5.6256,6.3773,0.9474,"Mix, spread wider still (penalty 5)"
+Average of four,total,7.3876,-3.0761,3.0013,0.0,"Mix, spread wider still (penalty 5)"
+Woodlands,announcement,2.6325,-4.2095,4.6635,0.3684,Plain average of all places
+Ang Mo Kio,announcement,2.4094,-4.2221,4.8291,0.4474,Plain average of all places
+Bishan and Thomson,announcement,11.9229,-4.2221,4.8291,0.0263,Plain average of all places
+Marine Parade,announcement,0.6337,-4.5504,5.2444,0.8421,Plain average of all places
+Average of four,announcement,4.309,-2.4058,2.2318,0.0011,Plain average of all places
+Woodlands,opening,6.8559,-5.0322,7.1812,0.1053,Plain average of all places
+Ang Mo Kio,opening,2.9289,-4.608,6.0126,0.4474,Plain average of all places
+Bishan and Thomson,opening,-1.1491,-4.608,6.0126,0.7632,Plain average of all places
+Marine Parade,opening,-0.1311,-3.4555,3.5219,0.9737,Plain average of all places
+Average of four,opening,2.079,-1.8235,3.6078,0.2572,Plain average of all places
+Woodlands,total,10.0731,-5.1745,6.4959,0.0263,Plain average of all places
+Ang Mo Kio,total,5.0255,-6.038,7.4684,0.3421,Plain average of all places
+Bishan and Thomson,total,16.1992,-6.038,7.4684,0.0263,Plain average of all places
+Marine Parade,total,-3.0298,-7.1565,7.1318,0.5526,Plain average of all places
+Average of four,total,6.8327,-2.7683,3.877,0.0001,Plain average of all places
+Woodlands,announcement,3.6012,-5.1236,6.2228,0.2895,Five nearest places
+Ang Mo Kio,announcement,1.7071,-5.6244,6.5338,0.6053,Five nearest places
+Bishan and Thomson,announcement,12.6866,-5.6244,6.5338,0.0263,Five nearest places
+Marine Parade,announcement,-1.3258,-6.2094,6.3973,0.7632,Five nearest places
+Average of four,announcement,4.0395,-2.6966,3.0562,0.0214,Five nearest places
+Woodlands,opening,0.4749,-2.8387,4.8832,0.8421,Five nearest places
+Ang Mo Kio,opening,2.8507,-3.1125,5.9496,0.3421,Five nearest places
+Bishan and Thomson,opening,-1.1387,-3.1125,5.9496,0.6316,Five nearest places
+Marine Parade,opening,-2.4139,-2.5636,2.2439,0.1053,Five nearest places
+Average of four,opening,-0.076,-1.0307,2.8415,0.966,Five nearest places
+Woodlands,total,6.5965,-5.238,7.144,0.1842,Five nearest places
+Ang Mo Kio,total,4.2568,-5.3586,7.1971,0.3421,Five nearest places
+Bishan and Thomson,total,17.9079,-5.3586,7.1971,0.0263,Five nearest places
+Marine Parade,total,-6.1748,-5.7454,7.0467,0.1316,Five nearest places
+Average of four,total,5.2998,-2.2133,4.4709,0.0201,Five nearest places
+Woodlands,announcement,4.3823,-2.7014,5.0276,0.1053,"Mix, only places that never had a station"
+Ang Mo Kio,announcement,3.01,-2.8728,4.9284,0.1842,"Mix, only places that never had a station"
+Bishan and Thomson,announcement,11.8094,-2.8728,4.9284,0.0263,"Mix, only places that never had a station"
+Marine Parade,announcement,2.7861,-3.3647,5.1726,0.3947,"Mix, only places that never had a station"
+Average of four,announcement,5.4338,-1.8902,2.5382,0.0001,"Mix, only places that never had a station"
+Woodlands,opening,5.1647,-4.0839,3.6833,0.1053,"Mix, only places that never had a station"
+Ang Mo Kio,opening,1.4408,-4.0449,3.5493,0.5789,"Mix, only places that never had a station"
+Bishan and Thomson,opening,3.9708,-4.0449,3.5493,0.1579,"Mix, only places that never had a station"
+Marine Parade,opening,-1.004,-2.471,3.2159,0.6842,"Mix, only places that never had a station"
+Average of four,opening,2.3654,-2.1788,1.7511,0.0556,"Mix, only places that never had a station"
+Woodlands,total,7.2882,-5.566,5.3583,0.0526,"Mix, only places that never had a station"
+Ang Mo Kio,total,4.0572,-5.986,5.6977,0.3421,"Mix, only places that never had a station"
+Bishan and Thomson,total,18.7777,-5.986,5.6977,0.0263,"Mix, only places that never had a station"
+Marine Parade,total,-3.0843,-6.0671,5.9752,0.6053,"Mix, only places that never had a station"
+Average of four,total,6.4727,-3.093,3.285,0.0002,"Mix, only places that never had a station"
+Woodlands,announcement,3.4689,-4.9376,2.1305,0.3158,"Mix, only places that always had a station"
+Ang Mo Kio,announcement,0.4897,-5.0581,2.1489,0.8684,"Mix, only places that always had a station"
+Bishan and Thomson,announcement,9.3342,-5.0581,2.1489,0.0263,"Mix, only places that always had a station"
+Marine Parade,announcement,0.6509,-4.0762,4.3779,0.8947,"Mix, only places that always had a station"
+Average of four,announcement,3.4251,-3.2322,1.0196,0.0425,"Mix, only places that always had a station"
+Woodlands,opening,5.0789,-3.3739,4.7166,0.1053,"Mix, only places that always had a station"
+Ang Mo Kio,opening,2.1518,-3.971,4.6537,0.3684,"Mix, only places that always had a station"
+Bishan and Thomson,opening,3.8117,-3.971,4.6537,0.1842,"Mix, only places that always had a station"
+Marine Parade,opening,-1.1933,-3.1546,2.1499,0.6316,"Mix, only places that always had a station"
+Average of four,opening,2.435,-1.5128,2.3053,0.0498,"Mix, only places that always had a station"
+Woodlands,total,6.652,-5.735,5.5529,0.0789,"Mix, only places that always had a station"
+Ang Mo Kio,total,3.5071,-6.034,6.4161,0.3947,"Mix, only places that always had a station"
+Bishan and Thomson,total,20.1981,-6.034,6.4161,0.0263,"Mix, only places that always had a station"
+Marine Parade,total,-0.2811,-6.4908,5.8375,0.9737,"Mix, only places that always had a station"
+Average of four,total,7.2515,-3.4171,2.6605,0.0,"Mix, only places that always had a station"

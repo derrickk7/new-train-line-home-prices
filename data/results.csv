@@ -1,0 +1,16 @@
+place,question,effect,fake_low,fake_high,chance
+Woodlands,announcement,4.3751,-3.5052,3.535,0.1053
+Ang Mo Kio,announcement,2.6945,-3.6003,3.6704,0.2632
+Bishan and Thomson,announcement,10.7045,-3.6003,3.6704,0.0263
+Marine Parade,announcement,2.2044,-3.4736,4.6409,0.4474
+Average of four,announcement,4.9409,-2.1746,1.9247,0.0
+Woodlands,opening,5.0818,-2.954,4.2611,0.0789
+Ang Mo Kio,opening,1.5194,-3.6747,4.1016,0.5789
+Bishan and Thomson,opening,3.9211,-3.6747,4.1016,0.1316
+Marine Parade,opening,-1.1804,-2.8345,3.0493,0.5526
+Average of four,opening,2.3071,-1.5852,2.1483,0.05
+Woodlands,total,7.2719,-5.1301,4.793,0.0526
+Ang Mo Kio,total,3.9738,-5.6547,5.4566,0.2895
+Bishan and Thomson,total,19.6353,-5.6547,5.4566,0.0263
+Marine Parade,total,-1.5785,-5.8672,5.9821,0.7368
+Average of four,total,7.0508,-2.7404,3.1767,0.0

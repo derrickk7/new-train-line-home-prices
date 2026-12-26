@@ -1,0 +1,8 @@
+setting,announcement,opening,total
+Main: mix of places,2.59,2.34,3.8
+"Mix, spread wider (penalty 1)",2.69,2.31,3.93
+"Mix, spread wider still (penalty 5)",2.77,2.36,3.9
+Plain average of all places,2.93,3.5,4.25
+Five nearest places,3.61,2.6,4.31
+"Mix, only places that never had a station",2.78,2.47,4.06
+"Mix, only places that always had a station",3.0,2.49,3.95
