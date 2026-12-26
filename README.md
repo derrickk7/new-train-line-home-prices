@@ -6,6 +6,12 @@
 
 ![Four small charts. In each one, the price gap near the new stations is flat until the announcement and then rises, compared with 37 fake stations](charts/four_places.png)
 
+## What this means
+
+- **If you plan to buy near a future station:** in these four areas, most of the average rise came before opening. Waiting for opening day may mean paying more. It isn't guaranteed: Marine Parade gained, then lost it again.
+- **If you want to measure what a new station does:** start counting from the announcement. Starting from opening day misses most of the change.
+- **If you use before-and-after comparisons at work:** try the same test where nothing happened first. If it still "finds" something, don't trust it yet.
+
 ## Why this is harder than it looks
 
 The usual method compares flats near a new station with flats a little further away, before and after it opens. I tried it first, and it reported "clear" effects in all four areas.
@@ -18,6 +24,19 @@ So I used a different method, and judged every result against these fake station
 
 ## What I found
 
+| Average of four areas | Change in price | Where 90% of fake stations landed |
+|---|---|---|
+| Announcement to opening | **+4.9%** | -2.2% to +1.9% |
+| Extra change after opening | +2.3% | -1.6% to +2.1% |
+| Announcement to today | **+7.1%** | -2.7% to +3.2% |
+
+- **The average rise after the announcement is hard to explain by luck.** Fewer than 1 in 1,000 random sets of four fakes matched it. It stays if any one area is left out, though without Bishan and Thomson it is smaller, about 3%.
+- **The effect of the opening itself is not settled.** The average is right at the edge of luck, and one reasonable setting makes it vanish.
+- **Areas differ a lot.** Marine Parade gained until 2019 and then lost it. I do not know why.
+
+<details>
+<summary><b>See the results for each area</b></summary>
+
 | Area | Announcement to opening | Extra change after opening | Announcement to today |
 |---|---|---|---|
 | **Average of four** | **+4.9%** (fakes: -2.2% to +1.9%) | +2.3% (fakes: -1.6% to +2.1%) | **+7.1%** (fakes: -2.7% to +3.2%) |
@@ -28,9 +47,7 @@ So I used a different method, and judged every result against these fake station
 
 The brackets show where 90% of the fake stations landed.
 
-- **The average rise after the announcement is hard to explain by luck.** Fewer than 1 in 1,000 random sets of four fakes matched it. It stays if any one area is left out, though without Bishan and Thomson it is smaller, about 3%.
-- **The effect of the opening itself is not settled.** The average is right at the edge of luck, and one reasonable setting makes it vanish.
-- **Areas differ a lot.** Marine Parade gained until 2019 and then lost it. I do not know why.
+</details>
 
 ## How it works
 
