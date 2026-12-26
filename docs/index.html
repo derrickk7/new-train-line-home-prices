@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Did a new train line raise home prices in Singapore?</title>
+<meta name="description" content="One million flat sales, seven new stations and 37 fake ones: what a new train line really did to home prices nearby.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--page:#fff;--ink:#17191c;--soft:#5c636b;--rule:#dde0e4;--fake:#bfc5cc;--line:#9d5b25;--wash:#f3f5f7}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#16181b;--ink:#eef0f2;--soft:#a3abb4;--rule:#33383e;--fake:#4f575f;--line:#cf8a4c;--wash:#1f2226}}
+*,*::before{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.6 Overpass,"Segoe UI",sans-serif}
+main{max-width:1040px;margin:0 auto;padding:56px 24px 80px}
+h1{font-weight:800;font-size:clamp(2.1rem,5.2vw,3.7rem);line-height:1.08;letter-spacing:-.022em;margin:0 0 20px;max-width:17ch;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(1.5rem,3vw,2.05rem);line-height:1.2;letter-spacing:-.012em;margin:88px 0 12px;max-width:26ch;text-wrap:balance}
+p,li{max-width:66ch}p{margin:0 0 16px}ul{padding-left:1.1em;margin:0 0 16px}li{margin-bottom:8px}
+.lead{font-size:1.2rem;line-height:1.5}
+a{color:inherit;text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--line);outline-offset:3px}
+/* the train line that works as the picker */
+.stops{display:grid;grid-template-columns:repeat(4,1fr);margin:44px 0 8px;position:relative;border:0;padding:0}
+.stops::before{content:"";position:absolute;left:0;right:0;top:15px;height:6px;background:var(--line)}
+.stop{position:relative;background:none;border:0;padding:46px 10px 8px 0;text-align:left;font:inherit;line-height:1.25;color:var(--soft);cursor:pointer}
+.stop::before{content:"";position:absolute;left:0;top:4px;width:28px;height:28px;border-radius:50%;background:var(--page);border:6px solid var(--line);transition:background .15s}
+.stop[aria-pressed=true]{color:var(--ink);font-weight:800}
+.stop[aria-pressed=true]::before{background:var(--line);box-shadow:inset 0 0 0 4px var(--page)}
+.say{min-height:3.2em;margin:18px 0 6px;font-size:1.1rem;line-height:1.45;max-width:62ch}
+.plot{position:relative;touch-action:pan-y}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--soft);font:400 14px Overpass,"Segoe UI",sans-serif}
+.tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:var(--page);padding:8px 12px;font-size:.86rem;line-height:1.4;border-radius:3px;width:200px;opacity:0}
+.key{display:flex;flex-wrap:wrap;gap:6px 26px;color:var(--soft);font-size:.92rem;margin:6px 0 0;padding:0;list-style:none}
+.key li{display:flex;align-items:center;gap:9px;margin:0}.key i{width:24px;height:4px;background:var(--line)}.key .f{background:var(--fake)}.key .d{width:10px;height:10px;border-radius:50%}
+.try{font:600 1rem Overpass,"Segoe UI",sans-serif;background:var(--line);color:var(--page);border:0;border-radius:3px;padding:13px 20px 11px;cursor:pointer;margin:6px 0 14px}
+.try:active{transform:translateY(1px)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:1rem;margin:20px 0 14px}
+th,td{padding:11px 14px 9px 0;border-bottom:1px solid var(--rule);text-align:right;vertical-align:top}th:first-child,td:first-child{text-align:left}
+thead th{font-weight:600;color:var(--soft);line-height:1.3}tbody tr:first-child{font-weight:800}
+td small{display:block;font-weight:400;color:var(--soft);font-size:.82rem}
+.scroll{overflow-x:auto}
+footer{margin-top:88px;padding-top:22px;border-top:1px solid var(--rule);color:var(--soft);font-size:.95rem}
+@media(max-width:620px){main{padding-top:36px}.stop{font-size:.88rem;padding-right:6px}h2{margin-top:64px}table{font-size:.9rem}thead th{font-size:.7rem}th,td{padding-right:8px}td small{font-size:.74rem}td small span{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Home prices rose years before the trains came</h1>
+<p class="lead">Singapore opened a new train line in stages from 2020. I used public housing sales from 2006 to 2026 to ask what it did to prices nearby. On average, prices near the new stations pulled ahead by about <b>5%</b> between the announcement and the opening. After the trains started running, there was no clear extra jump.</p>
+
+<div class="stops" id="stops" role="group" aria-label="Choose an area"></div>
+<p class="say" id="say" aria-live="polite"></p>
+<div class="plot" id="plot"></div>
+<ul class="key"><li><i></i>Near the new stations</li><li><i class="f"></i>37 fake stations, where nothing opened</li></ul>
+
+<h2>Why I needed fake stations</h2>
+<p>The usual test compares flats near a new station with flats a little further away, before and after it opens. It looked convincing: three of the four areas seemed to gain 1% to 3%, and Marine Parade seemed to lose 5%. All four counted as clear results.</p>
+<p>Then I ran the same test in places where <b>no station opened at all</b>. Try it.</p>
+<button class="try" id="try" type="button">Test a fake station</button>
+<p class="say" id="fakesay" aria-live="polite">Each dot is one test in a place where nothing opened. The right answer is always 0%.</p>
+<div class="plot" id="dots"></div>
+<ul class="key"><li><i class="d"></i>Wrongly reported a real effect</li><li><i class="f d"></i>Correctly found nothing</li></ul>
+<p style="margin-top:22px">The usual test was fooled <b id="share"></b> of the time. So I judged every result against the fakes instead: a rise only counts if it is bigger than what fake stations show by luck.</p>
+
+<h2>What the numbers say</h2>
+<div class="scroll"><table id="table"><thead><tr><th scope="col">Area</th><th scope="col">Announcement<br>to opening</th><th scope="col">Extra change<br>after opening</th><th scope="col">Announcement<br>to today</th></tr></thead><tbody></tbody></table></div>
+<p>Small print shows where 90% of the fake stations landed. Outside that range is hard to explain by luck.</p>
+<ul>
+<li><b>The average rise after the announcement is solid.</b> Four random fakes together almost never match it, and it is still there if any one area is left out.</li>
+<li><b>The opening itself is not settled.</b> The average is right at the edge of luck, and it disappears under some other reasonable settings.</li>
+<li><b>Areas differ a lot.</b> Bishan and Thomson rose so much that the train is probably not the only reason. Marine Parade gained until 2019, then lost it all.</li>
+</ul>
+
+<h2>How it works</h2>
+<ul>
+<li><b>Make prices fair to compare.</b> A big flat on a high floor costs more, so I took out the effect of size, floor, flat type, age of the lease, block and month.</li>
+<li><b>Build a twin.</b> For each area I mixed other neighbourhoods until the mix moved just like it before the announcement. After that, any gap is what I measure. This is called synthetic control.</li>
+<li><b>Compare with fakes.</b> I repeated all of it for 37 neighbourhoods where train access never changed.</li>
+</ul>
+
+<h2>What this cannot tell you</h2>
+<ul>
+<li>Only four areas had enough sales and no earlier station, so one unusual area can sway the average.</li>
+<li>Something else could have lifted these areas at the same time. For example, Bright Hill was named as a stop on a second new line, the Cross Island Line, in January 2019.</li>
+<li>The first idea of this line was public in January 2008. I count from the day the station locations were announced, so any earlier rise is missed.</li>
+<li>Distances are straight lines, not walking routes.</li>
+<li>It covers public housing resale flats only, and it is not advice on buying a home.</li>
+</ul>
+
+<footer>
+<p>By Derrick Harlison Yeo, Business Analytics student at the National University of Singapore. Code, data and all checks are on <a href="https://github.com/derrick2509/new-train-line-home-prices">GitHub</a>.</p>
+<p>Contains information from HDB Resale Flat Prices, HDB Existing Building and LTA MRT Station Exit, accessed on 26 and 27 December 2026 from data.gov.sg, made available under the <a href="https://data.gov.sg/open-data-licence">Open Data Licence</a>. Built with Claude, an artificial intelligence assistant.</p>
+</footer>
+</main>
+<script>
+const $=s=>document.querySelector(s),pct=(v,d=1)=>(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(d)+"%";
+const smooth=g=>g.map((v,i)=>i?(v+g[i-1])/2:v);
+const NOTE={"Woodlands":"Prices began to pull ahead about two years after the announcement and were roughly 7% ahead in recent years.",
+"Ang Mo Kio":"A small, steady gain of about 4%. Several fake stations did just as well, so on its own this could be luck.",
+"Bishan and Thomson":"By far the biggest rise. No fake station comes close, though the train is probably not the only reason.",
+"Marine Parade":"Prices pulled ahead until 2019, then the gain disappeared before the station even opened."};
+fetch("data.json").then(r=>r.json()).then(D=>{
+  const small=innerWidth<620,W=small?420:1000,H=small?330:430,L=small?46:58,R=10,T=26,B=34,x=v=>L+(v-2006)/21*(W-L-R),y=v=>T+(25-v)/37*(H-T-B),path=g=>"M"+g.map((v,i)=>x(D.years[i]).toFixed(1)+","+y(Math.max(-12,Math.min(25,v))).toFixed(1)).join("L");
+  const names=Object.keys(D.places);let now=names[0];
+  $("#stops").innerHTML=names.map(n=>`<button class="stop" type="button" aria-pressed="false">${n}</button>`).join("");
+  const buttons=[...document.querySelectorAll(".stop")];buttons.forEach((b,i)=>b.onclick=()=>draw(names[i]));
+  function draw(n){now=n;buttons.forEach((b,i)=>b.setAttribute("aria-pressed",names[i]===n));const p=D.places[n];$("#say").textContent=NOTE[n];
+    const grid=[-10,0,10,20].map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(${v?"--rule":"--soft"})"/><text x="${L-10}" y="${y(v)+5}" text-anchor="end">${v?pct(v,0):"0%"}</text>`).join("");
+    const yrs=(small?[2006,2012,2018,2024]:[2006,2010,2014,2018,2022,2026]).map(v=>`<text x="${x(v)}" y="${H-6}" text-anchor="${v==2006?"start":"middle"}">${v}</text>`).join("");
+    const mark=(v,w)=>`<line x1="${x(v)}" x2="${x(v)}" y1="${T-6}" y2="${H-B}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="6 4"/><text x="${x(v)-8}" y="${T+8}" text-anchor="end" style="fill:var(--ink);font-weight:600">${w}</text>`;
+    $("#plot").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Price gap for ${n} from 2006 to 2026, compared with 37 fake stations">${grid}${yrs}${p.fakes.map(f=>`<path d="${path(smooth(f))}" fill="none" stroke="var(--fake)" stroke-width="1"/>`).join("")}${mark(p.announced,"Announced")}${mark(p.opened,"Opened")}<path d="${path(smooth(p.real))}" fill="none" stroke="var(--line)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><g id="cur" opacity="0"><line y1="${T}" y2="${H-B}" stroke="var(--soft)"/><circle r="7" fill="var(--line)" stroke="var(--page)" stroke-width="3"/></g></svg><div class="tip" id="tip"></div>`;}
+  function hover(e){const box=$("#plot svg").getBoundingClientRect(),p=D.places[now],g=smooth(p.real);let i=Math.round(((e.clientX-box.left)/box.width*W-L)/(W-L-R)*21*2-.5);i=Math.max(0,Math.min(41,i));
+    const c=$("#cur"),t=$("#tip"),X=x(D.years[i]),above=p.fakes.filter(f=>smooth(f)[i]>=g[i]).length;c.setAttribute("opacity",1);c.children[0].setAttribute("x1",X);c.children[0].setAttribute("x2",X);c.children[1].setAttribute("cx",X);c.children[1].setAttribute("cy",y(g[i]));
+    t.innerHTML=`<b>${i%2?"Second":"First"} half of ${2006+(i>>1)}</b><br>${pct(g[i])} against its twin<br>${above} of 37 fakes were higher`;t.style.opacity=1;const px=X/W*box.width;t.style.left=Math.max(0,Math.min(box.width-200,px>box.width/2?px-214:px+14))+"px";t.style.top=(y(g[i])<H*.5?box.height*.66:26)+"px";}
+  $("#plot").addEventListener("pointermove",hover);$("#plot").addEventListener("pointerdown",hover);$("#plot").addEventListener("pointerleave",()=>{$("#cur").setAttribute("opacity",0);$("#tip").style.opacity=0});
+  draw(names[0]);
+  // fake tests as a stack of dots
+  const S=D.simple,bin={},h=small?230:270,step=small?.5:.25,bx=v=>16+(v+8.5)/17*(W-32),pts=S.effects.map(([v,k],i)=>[v,k,i]).sort((a,b)=>a[1]-b[1]).map(([v,k,i])=>{const b=Math.round(v/step)*step;bin[b]=(bin[b]||0)+1;return{v,k,i,b,n:bin[b]}});
+  const top=Math.max(...Object.values(bin)),st=Math.min(9,(h-50)/top);
+  $("#dots").innerHTML=`<svg viewBox="0 0 ${W} ${h}" role="img" aria-label="Results of ${S.tests} tests in places where no station opened">${pts.map(p=>`<circle data-i="${p.i}" cx="${bx(p.b)}" cy="${h-38-p.n*st}" r="${st/2-.4}" fill="var(${p.k?"--line":"--fake"})"/>`).join("")}<line x1="16" x2="${W-16}" y1="${h-34}" y2="${h-34}" stroke="var(--soft)"/>${[-8,-4,0,4,8].map(v=>`<text x="${bx(v)}" y="${h-10}" text-anchor="middle">${v?pct(v,0):"0%"}</text>`).join("")}<circle id="pick" r="9" fill="none" stroke="var(--ink)" stroke-width="3" opacity="0"/></svg>`;
+  $("#share").textContent=Math.round(S.share*100)+"%";let tries=0,wrong=0;
+  $("#try").onclick=()=>{const p=pts[Math.floor(Math.random()*pts.length)],c=$(`#dots [data-i="${p.i}"]`),k=$("#pick");k.setAttribute("cx",c.getAttribute("cx"));k.setAttribute("cy",c.getAttribute("cy"));k.setAttribute("opacity",1);tries++;wrong+=p.k;
+    $("#fakesay").textContent=(p.k?`The usual test says ${pct(p.v)}, and calls it a real effect. Nothing opened here.`:`The usual test says ${pct(p.v)}, and correctly calls it nothing.`)+` Fooled ${wrong} of ${tries} so far.`;$("#try").textContent="Test another one"};
+  const rows={};D.results.forEach(r=>(rows[r.place]??={})[r.question]=r);
+  $("#table tbody").innerHTML=["Average of four",...names].map(n=>`<tr><td>${n}</td>${["announcement","opening","total"].map(q=>{const r=rows[n][q];return`<td>${pct(r.effect)}<small><span>fakes: </span>${pct(r.fake_low)} to ${pct(r.fake_high)}</small></td>`}).join("")}</tr>`).join("");
+});
+</script>
+</body>
+</html>
