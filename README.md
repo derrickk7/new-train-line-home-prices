@@ -2,7 +2,7 @@
 
 **Yes on average, but years before the trains came.** Prices of public housing flats near the new Thomson-East Coast Line stations pulled ahead by about **5%** between the announcement and the opening. Once the trains were running, there was no clear extra jump.
 
-**[Open the interactive page](https://derrick2509.github.io/new-train-line-home-prices/)** or read the [step-by-step notebook](analysis.ipynb).
+**[Open the interactive page](https://derrickk7.github.io/new-train-line-home-prices/)** or read the [step-by-step notebook](analysis.ipynb).
 
 ![Four small charts. In each one, the price gap near the new stations is flat until the announcement and then rises, compared with 37 fake stations](charts/four_places.png)
 
